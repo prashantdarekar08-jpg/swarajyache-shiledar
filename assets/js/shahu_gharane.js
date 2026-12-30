@@ -11,7 +11,7 @@
 
   let data;
   try {
-    const res = await fetch(`${dataPath}?v=20261230v9`, { cache: 'no-store' });
+    const res = await fetch(`${dataPath}?v=20261230v10`, { cache: 'no-store' });
     if (!res.ok) throw new Error('HTTP ' + res.status);
     data = await res.json();
   } catch (err) {

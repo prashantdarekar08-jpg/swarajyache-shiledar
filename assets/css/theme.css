@@ -5,6 +5,8 @@
    - Display Font    : Noto Serif Devanagari (flawless Marathi conjuncts!)
    ===================================================================== */
 :root {
+  color-scheme: light only;
+  supported-color-schemes: light;
   /* Default tokens = Imperial Crimson & 24K Gold (Homepage) */
   --nav-bg-1: #130305;
   --nav-bg-2: #2D060B;
@@ -89,7 +91,8 @@ body.ss-subpage {
 
 * { box-sizing: border-box; }
 html, body {
-  margin: 0; padding: 0; width: 100%; max-width: 100%; overflow-x: hidden;
+  margin: 0; padding: 0; width: 100%; max-width: 100%; overflow-x: clip;
+  color-scheme: light only;
   font-family: var(--font-body);
   background:
     radial-gradient(ellipse at top center, var(--hero-glow), transparent 52%),
@@ -122,8 +125,9 @@ img { max-width: 100%; }
 }
 .ss-brand {
   display: flex; align-items: center; gap: 10px;
-  text-decoration: none; color: #FFF5D8; flex: 0 0 auto;
+  text-decoration: none; color: #FFF5D8; flex: 1 1 auto; min-width: 0;
 }
+.ss-brand-text { min-width: 0; }
 .ss-brand-badge {
   width: 46px; height: 46px; border-radius: 0;
   border: 0; background: transparent; padding: 0;
@@ -368,6 +372,9 @@ body.ss-subpage .shahu-tip-text strong { color: var(--accent-main); }
   display: grid; grid-template-columns: repeat(5, minmax(0, 1fr));
   gap: 13px; margin-bottom: 22px;
 }
+.kpi-grid.cols-3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
 .kpi {
   background: linear-gradient(180deg, var(--card-bg) 0%, var(--card-tint) 100%);
   border-radius: var(--radius); padding: 17px 14px; text-align: center;
@@ -560,7 +567,7 @@ body.ss-subpage .shahu-tip-text strong { color: var(--accent-main); }
 }
 
 /* ============ TABLES ============ */
-.tbl-wrap { overflow-x: auto; border: 1px solid var(--border-gold); border-radius: 10px; }
+.tbl-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; border: 1px solid var(--border-gold); border-radius: 10px; }
 table { width: 100%; border-collapse: collapse; font-size: 12.9px; min-width: 640px; }
 thead th {
   background: linear-gradient(180deg, var(--thead-1) 0%, var(--thead-2) 100%);
@@ -736,21 +743,43 @@ tbody tr:hover { background: var(--hover-row); }
   .hero-text-col { padding: 4px 4px 26px; }
 }
 @media (max-width: 720px) {
-  .ss-menu-btn { display: block; }
+  .ss-menu-btn { display: block; flex: 0 0 auto; }
+  .ss-nav-inner { padding: 8px 12px; gap: 8px; }
+  .ss-brand-badge, .ss-brand-badge img { width: 38px; height: 38px; }
+  .ss-brand-text strong { font-size: 16.5px; }
+  .ss-brand-text small { font-size: 9.8px; line-height: 1.25; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .donation-box { flex-direction: column; text-align: center; }
-  .donation-qr-btn { flex: 0 0 auto; width: 170px; }
+  .donation-qr-btn, .gal-item.donation-qr-btn { flex: 0 0 auto; width: 170px; }
   .ss-links { display: none; position: absolute; top: 100%; left: 0; right: 0; background: var(--nav-bg-1); flex-direction: column; align-items: stretch; padding: 10px 14px; border-bottom: 2px solid var(--gold); }
   .ss-links.open { display: flex; }
   .gharane-grid, .grid-3, .grid-2, .prev-next-nav { grid-template-columns: minmax(0, 1fr); }
   .pn-card.next { text-align: left; }
-  .kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; }
+  .kpi-grid, .kpi-grid.cols-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; }
   .kpi-grid .kpi:last-child { grid-column: span 2; }
   .hero { padding: 20px 12px 0; }
   body.ss-subpage .hero { padding: 22px 12px 20px; }
   body.ss-home .hero-frame, .hero-frame { padding: 16px 13px 0; }
   body.ss-subpage .hero-frame { padding: 16px 13px; }
+  .hero-cta-row { gap: 8px; margin-top: 16px; }
+  .hero-cta-row .btn-royal { padding: 9px 13px; font-size: 12.8px; }
   .wrap { padding: 0 11px 32px; }
-  .card { padding: 15px; }
+  .card { padding: 15px 13px; }
+  .royal-band { padding: 18px 14px; }
   .controls { flex-direction: column; align-items: stretch; }
   .ctrl-search, .ctrl-sel { width: 100%; max-width: 100%; flex: 1 1 auto; }
+  .ss-footer-credit { line-height: 1.9; font-size: 12.6px; }
+  .ss-footer-credit a.ss-wa-channel-link { margin-top: 6px; margin-left: 0; }
+}
+@media (max-width: 560px) {
+  .gallery-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .gal-item img { height: 145px; }
+  .gal-cap { padding: 7px 8px; font-size: 11.4px; }
+  .grant-bars { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 7px; }
+  .ss-brand-text strong { font-size: 15.8px; }
+  .kpi { padding: 13px 10px; }
+  .kpi-val { font-size: 24px; }
+  .kpi-lbl { font-size: 11.8px; }
+  .shahu-tip-banner { padding: 12px 13px; gap: 10px; }
+  .shahu-tip-text { font-size: 12.8px; line-height: 1.6; }
+  .hero-pill { font-size: 11.5px; padding: 4px 12px; }
 }
