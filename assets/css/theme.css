@@ -125,14 +125,14 @@ img { max-width: 100%; }
   text-decoration: none; color: #FFF5D8; flex: 0 0 auto;
 }
 .ss-brand-badge {
-  width: 42px; height: 42px; border-radius: 0;
+  width: 46px; height: 46px; border-radius: 0;
   border: 0; background: transparent; padding: 0;
   display: flex; align-items: center; justify-content: center;
   flex: 0 0 auto; box-shadow: none;
 }
 .ss-brand-badge img {
-  width: 42px; height: 42px; object-fit: contain; display: block;
-  filter: drop-shadow(0 2px 5px rgba(0,0,0,0.55)) drop-shadow(0 0 8px rgba(244,216,138,0.28));
+  width: 46px; height: 46px; object-fit: contain; display: block;
+  filter: drop-shadow(0 2px 6px rgba(0,0,0,0.58)) drop-shadow(0 0 8px rgba(244,216,138,0.28));
 }
 .ss-brand-text strong {
   display: block; font-family: var(--font-display);
@@ -637,6 +637,25 @@ tbody tr:hover { background: var(--hover-row); }
   border-bottom: 1px dashed rgba(244,216,138,0.55);
 }
 .ss-footer-credit a:hover { color: #FFFFFF; border-bottom-color: #FFFFFF; }
+.ss-footer-credit a.ss-wa-channel-link {
+  display: inline-block;
+  margin-left: 4px;
+  padding: 2px 12px;
+  border-radius: 999px;
+  border: 1px solid rgba(244,216,138,0.62);
+  background: rgba(31,106,59,0.34);
+  color: #FCE39A;
+  font-size: 12.6px;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background 0.15s ease, transform 0.15s ease;
+}
+.ss-footer-credit a.ss-wa-channel-link:hover {
+  background: rgba(31,106,59,0.62);
+  color: #FFFFFF;
+  transform: translateY(-1px);
+}
 .pdf-pages-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
