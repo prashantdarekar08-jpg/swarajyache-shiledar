@@ -11,7 +11,7 @@
 
   let data;
   try {
-    const res = await fetch(`${dataPath}?v=20261230v4`, { cache: 'no-store' });
+    const res = await fetch(`${dataPath}?v=20261230v5`, { cache: 'no-store' });
     if (!res.ok) throw new Error('HTTP ' + res.status);
     data = await res.json();
   } catch (err) {
@@ -171,7 +171,7 @@
     cloud.innerHTML = filtered.slice(0, limit).map(([n, c]) => `
       <button type="button" class="filter-chip ${state.sardar === n ? 'active' : ''}" data-sardar="${esc(n)}">
         ${esc(n)} <b>${toMarathiDigits(c)}</b>
-      </button>`).join('') || '<span style="color:#6A5242;font-size:12.5px;">जुळणारे नाव आढळले नाही.</span>';
+      </button>`).join('') || '<span style="color:#674E3E;font-size:12.5px;">जुळणारे नाव आढळले नाही.</span>';
     cloud.querySelectorAll('.filter-chip').forEach(btn => {
       btn.onclick = () => {
         const s = btn.dataset.sardar;
@@ -274,14 +274,14 @@
         <td>${esc(r.vi || '-')}</td>
         <td class="rec-summary-cell">${esc(r.t || '')}</td>
         <td class="tc">${r.u && r.u.startsWith('https://archive.org/') ? `<a class="ext-link" href="${esc(r.u)}" target="_blank" rel="noopener">पान n${esc(r.lf)} ↗</a>` : '-'}</td>
-      </tr>`).join('') : `<tr><td colspan="9" class="tc" style="padding:20px;color:#6A5242;">निवडलेल्या फिल्टरनुसार नोंद आढळली नाही.</td></tr>`;
+      </tr>`).join('') : `<tr><td colspan="9" class="tc" style="padding:20px;color:#674E3E;">निवडलेल्या फिल्टरनुसार नोंद आढळली नाही.</td></tr>`;
 
     const pager = document.getElementById('sgPager');
     if (totalPages > 1) {
       pager.innerHTML = `
         <button class="btn-sm" id="pgFirst" ${state.page === 1 ? 'disabled' : ''}>« पहिले</button>
         <button class="btn-sm" id="pgPrev" ${state.page === 1 ? 'disabled' : ''}>‹ मागील</button>
-        <span style="font-size:12.5px;font-weight:700;color:#4A1815;">पान ${toMarathiDigits(state.page)} / ${toMarathiDigits(totalPages)}</span>
+        <span style="font-size:12.5px;font-weight:700;color:#5D1C21;">पान ${toMarathiDigits(state.page)} / ${toMarathiDigits(totalPages)}</span>
         <button class="btn-sm" id="pgNext" ${state.page === totalPages ? 'disabled' : ''}>पुढील ›</button>
         <button class="btn-sm" id="pgLast" ${state.page === totalPages ? 'disabled' : ''}>शेवटचे »</button>`;
       const go = (p) => { state.page = p; renderTable(); document.getElementById('sgRecordsCard').scrollIntoView({ behavior: 'smooth', block: 'start' }); };

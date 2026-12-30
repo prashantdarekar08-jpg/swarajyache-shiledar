@@ -1,7 +1,7 @@
 /* =====================================================================
-   स्वराज्याचे शिलेदार — Royal Dual-Theme Heritage Design System
-   - body.ss-home    : Imperial Velvet Crimson & 24K Antique Gold (Main Page)
-   - body.ss-subpage : Royal Slate-Indigo & Antique Brass (All Subpages)
+   स्वराज्याचे शिलेदार — Unified Royal Crimson & Gold Heritage Design System
+   - body.ss-home    : Flagship Imperial Velvet Crimson & Bright 24K Gold
+   - body.ss-subpage : Harmonious Refined Royal Maroon & Antique Gold (Same Tone!)
    - Display Font    : Noto Serif Devanagari (flawless Marathi conjuncts!)
    ===================================================================== */
 :root {
@@ -51,38 +51,40 @@
   --font-body: 'Noto Sans Devanagari', -apple-system, BlinkMacSystemFont, sans-serif;
 }
 
-/* ============ DISTINCT SUBPAGE THEME: ROYAL SLATE-INDIGO & ANTIQUE BRASS ============ */
+/* ============ UNIFIED SUBPAGE THEME: REFINED ROYAL MAROON & ANTIQUE GOLD ============
+   Same warm crimson-gold brand family as the homepage, slightly softer archival tone
+   so the flagship homepage stands out as the grandest page. */
 body.ss-subpage {
-  --nav-bg-1: #0B1928;
-  --nav-bg-2: #16324B;
-  --hero-bg-1: #0B1A2A;
-  --hero-bg-2: #1B3D5A;
-  --hero-bg-3: #10273B;
-  --brand-dark: #0D1F30;
-  --accent-main: #183B58;
-  --accent-mid: #24537A;
-  --accent-warm: #8F5A1A;
-  --gold: #C49345;
-  --gold-bright: #E8C984;
-  --gold-pale: #EAEFF4;
-  --surface-bg: #EDF2F6;
-  --surface-bg-2: #E2E9EF;
-  --card-bg: #FFFFFF;
-  --card-tint: #F4F7FA;
-  --crumb-bg: #DFE7EE;
-  --ink: #1B2733;
-  --sepia: #4E6070;
-  --border-gold: #C6D1DC;
-  --line-soft: #E0E7EE;
-  --thead-1: #1C405E;
-  --thead-2: #112A3E;
-  --band-1: #102436;
-  --band-2: #1F4768;
-  --zebra: #F4F7FA;
-  --hover-row: #E7EEF5;
-  --hero-pill-bg: rgba(196,147,69,0.20);
-  --hero-frame-bg: rgba(9,22,35,0.38);
-  --hero-glow: rgba(110,168,214,0.22);
+  --nav-bg-1: #1B0709;
+  --nav-bg-2: #381115;
+  --hero-bg-1: #230A0C;
+  --hero-bg-2: #4B191C;
+  --hero-bg-3: #2E0E11;
+  --brand-dark: #280B0D;
+  --accent-main: #5D1C21;
+  --accent-mid: #7E292E;
+  --accent-warm: #9B3E1E;
+  --gold: #C89B48;
+  --gold-bright: #EAD192;
+  --gold-pale: #F6ECDA;
+  --surface-bg: #F7F1E5;
+  --surface-bg-2: #EFE5D3;
+  --card-bg: #FFFDF9;
+  --card-tint: #FBF4E7;
+  --crumb-bg: #EFE4CF;
+  --ink: #291B15;
+  --sepia: #674E3E;
+  --border-gold: #DCC69C;
+  --line-soft: #E9DEC8;
+  --thead-1: #54191D;
+  --thead-2: #350E11;
+  --band-1: #2D0C0F;
+  --band-2: #571A1E;
+  --zebra: #FAF3E6;
+  --hover-row: #F2E4C9;
+  --hero-pill-bg: rgba(200,155,72,0.18);
+  --hero-frame-bg: rgba(28,8,10,0.34);
+  --hero-glow: rgba(224,180,90,0.19);
 }
 
 * { box-sizing: border-box; }
@@ -99,7 +101,8 @@ html, body {
 }
 body.ss-subpage {
   background:
-    radial-gradient(ellipse at top center, rgba(28,64,94,0.09), transparent 50%),
+    radial-gradient(ellipse at top center, rgba(110,35,27,0.07), transparent 50%),
+    radial-gradient(ellipse at bottom right, rgba(200,155,72,0.08), transparent 52%),
     var(--surface-bg);
 }
 .serif, .display { font-family: var(--font-display); }
@@ -342,7 +345,7 @@ body.ss-home .hero h1 {
   color: #3D210B;
 }
 body.ss-subpage .shahu-tip-banner {
-  background: linear-gradient(135deg, #F6F9FC 0%, #E7EEF5 100%);
+  background: linear-gradient(135deg, #FFF8E8 0%, #F8EDD3 100%);
   border-color: var(--border-gold);
   border-left-color: var(--gold);
   color: var(--ink);
@@ -523,7 +526,7 @@ tbody tr:hover { background: var(--hover-row); }
 .lb-inner img { max-width: 92vw; max-height: 80vh; border-radius: 10px; border: 2px solid var(--gold); background: #14181E; }
 .lb-cap { color: #FFF3D1; margin-top: 10px; font-size: 14px; font-weight: 600; }
 .lb-close, .lb-prev, .lb-next {
-  position: fixed; background: rgba(24,59,88,0.92); color: var(--gold-bright);
+  position: fixed; background: rgba(60,18,22,0.92); color: var(--gold-bright);
   border: 1.5px solid var(--gold); border-radius: 50%; width: 42px; height: 42px;
   font-size: 20px; cursor: pointer; display: flex; align-items: center; justify-content: center;
 }
@@ -565,7 +568,7 @@ tbody tr:hover { background: var(--hover-row); }
 .g-bar-btn:hover { border-color: var(--gold); background: var(--gold-pale); }
 .g-bar-btn.active { border-color: var(--accent-main); background: var(--accent-main); color: #FFF5D8; }
 .g-bar-top { display: flex; justify-content: space-between; font-size: 12.2px; font-weight: 700; margin-bottom: 5px; }
-.g-bar-track { height: 7px; background: rgba(24,59,88,0.14); border-radius: 999px; overflow: hidden; }
+.g-bar-track { height: 7px; background: rgba(93,28,33,0.14); border-radius: 999px; overflow: hidden; }
 .g-bar-btn.active .g-bar-track { background: rgba(255,245,216,0.28); }
 .g-bar-fill { height: 100%; background: linear-gradient(90deg, var(--accent-main), var(--gold)); border-radius: 999px; }
 .g-bar-btn.active .g-bar-fill { background: var(--gold-bright); }

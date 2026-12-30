@@ -14,7 +14,7 @@
   let filtered = [];
 
   try {
-    const res = await fetch(`${dataUrl}?v=20261230v4`, { cache: 'no-store' });
+    const res = await fetch(`${dataUrl}?v=20261230v5`, { cache: 'no-store' });
     const json = await res.json();
     // Enforce strict https://archive.org/ guard!
     allItems = (json.items || []).filter(it => String(it.url || '').startsWith('https://archive.org/'));
@@ -53,10 +53,10 @@
     tbody.innerHTML = slice.length ? slice.map((it, idx) => `
       <tr>
         <td class="tc mono">${toMarathiDigits(start + idx + 1)}</td>
-        <td><strong>${esc(it.name)}</strong><div style="font-size:11.2px;color:#4E6070;margin-top:2px;"><code>archive.org/details/${esc(it.identifier)}</code></div></td>
+        <td><strong>${esc(it.name)}</strong><div style="font-size:11.2px;color:#674E3E;margin-top:2px;"><code>archive.org/details/${esc(it.identifier)}</code></div></td>
         <td><span class="src-chip">${esc(it.category_label)}</span></td>
         <td class="tc"><a class="ext-link" href="${esc(it.url)}" target="_blank" rel="noopener">Archive.org उघडा ↗</a></td>
-      </tr>`).join('') : `<tr><td colspan="4" class="tc" style="padding:24px;color:#4E6070;">या शोधाशी जुळणारा कोणताही ऑनलाइन संदर्भ आढळला नाही.</td></tr>`;
+      </tr>`).join('') : `<tr><td colspan="4" class="tc" style="padding:24px;color:#674E3E;">या शोधाशी जुळणारा कोणताही ऑनलाइन संदर्भ आढळला नाही.</td></tr>`;
 
     if (pagerEl) {
       pagerEl.innerHTML = totalPages > 1 ? `

@@ -19,9 +19,9 @@
 
   try {
     const [gRes, bRes, sRes] = await Promise.all([
-      fetch('data/gharanes_index.json?v=20261230v4', { cache: 'no-store' }),
-      fetch('data/books_catalog.json?v=20261230v4', { cache: 'no-store' }).catch(() => null),
-      fetch('data/sources_catalog.json?v=20261230v4', { cache: 'no-store' }).catch(() => null)
+      fetch('data/gharanes_index.json?v=20261230v5', { cache: 'no-store' }),
+      fetch('data/books_catalog.json?v=20261230v5', { cache: 'no-store' }).catch(() => null),
+      fetch('data/sources_catalog.json?v=20261230v5', { cache: 'no-store' }).catch(() => null)
     ]);
     const gJson = await gRes.json();
     gharanes = gJson.gharanes || [];
@@ -95,7 +95,7 @@
       if (grVal && !(g.counts && g.counts[grVal])) return false;
       if (q) {
         const hay = [
-          g.name, g.title, g.region, g.era, g.summary,
+          g.name, `सरदार ${g.name}`, g.title, g.region, g.era, g.summary,
           (g.top_persons || []).join(' '),
           (g.villages || []).join(' '),
           (g.tags || []).join(' ')
