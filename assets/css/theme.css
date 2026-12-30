@@ -515,6 +515,12 @@ body.ss-subpage .shahu-tip-text strong { color: var(--accent-main); }
   flex: 1 1 auto;
   min-width: 0;
 }
+.donation-pill-row {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 7px;
+}
 .donation-pill {
   display: inline-block;
   font-size: 11px;
@@ -524,7 +530,21 @@ body.ss-subpage .shahu-tip-text strong { color: var(--accent-main); }
   border: 1px solid rgba(244,216,138,0.55);
   border-radius: 999px;
   padding: 2px 10px;
-  margin-bottom: 7px;
+}
+@keyframes ssPointRight {
+  0%, 100% { transform: translateX(0); }
+  50%      { transform: translateX(9px); }
+}
+@keyframes ssPointDown {
+  0%, 100% { transform: rotate(90deg) translateX(0); }
+  50%      { transform: rotate(90deg) translateX(7px); }
+}
+.donation-pointer {
+  display: inline-block;
+  font-size: 20px;
+  line-height: 1;
+  filter: drop-shadow(0 0 6px rgba(244,216,138,0.45));
+  animation: ssPointRight 1.7s ease-in-out infinite;
 }
 .donation-copy p {
   margin: 0 0 6px;
@@ -881,7 +901,7 @@ body.ss-home .hero h1 {
   font-variant-numeric: tabular-nums;
 }
 @media (prefers-reduced-motion: reduce) {
-  .hero h1, .hero h1::after, .ss-h1-shine, .hero-tagline, .hero-portrait-aura, .hero-portrait-aura::before, .hero-portrait-aura::after, .kpi {
+  .hero h1, .hero h1::after, .ss-h1-shine, .hero-tagline, .hero-portrait-aura, .hero-portrait-aura::before, .hero-portrait-aura::after, .kpi, .donation-pointer {
     animation: none !important;
   }
 }
@@ -910,6 +930,8 @@ body.ss-home .hero h1 {
   .ss-brand-text strong { font-size: 16.5px; }
   .ss-brand-text small { font-size: 9.8px; line-height: 1.25; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .donation-box { flex-direction: column; text-align: center; }
+  .donation-pill-row { justify-content: center; }
+  .donation-pointer { animation: ssPointDown 1.7s ease-in-out infinite; }
   .donation-qr-btn, .gal-item.donation-qr-btn { flex: 0 0 auto; width: 170px; }
   .ss-links { display: none; position: absolute; top: 100%; left: 0; right: 0; background: var(--nav-bg-1); flex-direction: column; align-items: stretch; padding: 10px 14px; border-bottom: 2px solid var(--gold); }
   .ss-links.open { display: flex; }
