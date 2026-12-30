@@ -19,9 +19,9 @@
 
   try {
     const [gRes, bRes, sRes] = await Promise.all([
-      fetch('data/gharanes_index.json?v=20261230v11', { cache: 'no-store' }),
-      fetch('data/books_catalog.json?v=20261230v11', { cache: 'no-store' }).catch(() => null),
-      fetch('data/sources_catalog.json?v=20261230v11', { cache: 'no-store' }).catch(() => null)
+      fetch('data/gharanes_index.json?v=20261230v13', { cache: 'no-store' }),
+      fetch('data/books_catalog.json?v=20261230v13', { cache: 'no-store' }).catch(() => null),
+      fetch('data/sources_catalog.json?v=20261230v13', { cache: 'no-store' }).catch(() => null)
     ]);
     const gJson = await gRes.json();
     gharanes = gJson.gharanes || [];
@@ -36,7 +36,7 @@
     }
     bookStats = { total: bCount + sCount, bCount, sCount };
   } catch (err) {
-    tableWrap.innerHTML = `<div class="notice"><strong>सूचना:</strong> डेटा लोड करण्यासाठी कृपया <code>preview_website.command</code> द्वारे लोकल सर्व्हर सुरू करा (<code>http://localhost:8080</code>).</div>`;
+    tableWrap.innerHTML = `<div class="notice"><strong>सूचना:</strong> सध्या संपूर्ण यादी लोड करताना तांत्रिक अडचण आली आहे. कृपया पान रिफ्रेश करून पुन्हा प्रयत्न करा.</div>`;
     return;
   }
 
@@ -106,8 +106,8 @@
           (g.top_persons || []).join(' '),
           (g.villages || []).join(' '),
           (g.tags || []).join(' ')
-        ].join(' ').toLowerCase();
-        if (!hay.includes(q)) return false;
+        ].join(' ');
+        if (!window.SS.matchesSearch(hay, q)) return false;
       }
       return true;
     });

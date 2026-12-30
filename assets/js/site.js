@@ -23,6 +23,94 @@
     }
   };
 
+  // Bidirectional English (Roman) <-> Marathi (Devanagari) Phonetic Search
+  const DEV_MAP = {
+    'अ':'a','आ':'a','इ':'i','ई':'i','उ':'u','ऊ':'u','ऋ':'r',
+    'ए':'e','ऐ':'e','ओ':'o','औ':'o',
+    'क':'k','ख':'k','ग':'g','घ':'g','ङ':'n',
+    'च':'c','छ':'c','ज':'j','झ':'j','ञ':'n',
+    'ट':'t','ठ':'t','ड':'d','ढ':'d','ण':'n',
+    'त':'t','थ':'t','द':'d','ध':'d','न':'n',
+    'प':'p','फ':'p','ब':'b','भ':'b','म':'m',
+    'य':'y','र':'r','ल':'l','ळ':'l','व':'v',
+    'श':'s','ष':'s','स':'s','ह':'h',
+    'ा':'a','ि':'i','ी':'i','ु':'u','ू':'u','ृ':'r',
+    'े':'e','ै':'e','ो':'o','ौ':'o','्':'',
+    'ं':'n','ँ':'n','ः':'',
+    '०':'0','१':'1','२':'2','३':'3','४':'4','५':'5','६':'6','७':'7','८':'8','९':'9'
+  };
+  const keyCache = new Map();
+  const keyCacheNoN = new Map();
+  function normLatin(s) {
+    return s.toLowerCase()
+      .replace(/dny|gny|gy/g, 'dn')
+      .replace(/chh|ch/g, 'c')
+      .replace(/sh/g, 's')
+      .replace(/kh/g, 'k').replace(/gh/g, 'g').replace(/jh/g, 'j')
+      .replace(/th/g, 't').replace(/dh/g, 'd').replace(/ph/g, 'p').replace(/bh/g, 'b')
+      .replace(/wh|vh|w/g, 'v').replace(/f/g, 'p').replace(/z/g, 'j').replace(/q/g, 'k').replace(/x/g, 'ks')
+      .replace(/([bcdfghjklmnpqrstvwxyz])\1+/g, '$1');
+  }
+  function phoneticKey(tok, keepNasal) {
+    const cache = keepNasal ? keyCache : keyCacheNoN;
+    const cached = cache.get(tok);
+    if (cached !== undefined) return cached;
+    let t = String(tok).replace(/क्ष/g, 'ks').replace(/ज्ञ/g, 'dn').replace(/ळ/g, 'l');
+    let out = '';
+    for (let i = 0; i < t.length; i++) {
+      const ch = t[i];
+      out += DEV_MAP[ch] !== undefined ? DEV_MAP[ch] : ch;
+    }
+    let s = normLatin(out).replace(/[^a-z0-9]/g, '');
+    let res = '';
+    if (s) {
+      const head = s[0];
+      let rest = s.slice(1).replace(/[aeiouy]/g, '');
+      if (!keepNasal) rest = rest.replace(/[nm]/g, '');
+      res = (head + rest).replace(/(.)\1+/g, '$1');
+    }
+    if (cache.size < 15000) cache.set(tok, res);
+    return res;
+  }
+  window.SS.matchesSearch = function (hayText, rawQuery) {
+    const q = String(rawQuery || '').trim().toLowerCase();
+    if (!q) return true;
+    const hayL = String(hayText || '').toLowerCase();
+    if (hayL.includes(q)) return true;
+    const tokens = q.split(/\s+/).filter(Boolean);
+    const hayWords = hayL.split(/[\s,./•()\-:;।]+/).filter(Boolean);
+    let hayKeys = null;
+    let hayKeysNoN = null;
+    for (let i = 0; i < tokens.length; i++) {
+      const tok = tokens[i];
+      if (hayL.includes(tok)) continue;
+      if (!/[a-z]/.test(tok)) return false;
+      if (!hayKeys) {
+        hayKeys = hayWords.map(w => phoneticKey(w, true));
+      }
+      const tk = phoneticKey(tok, true);
+      let hit = false;
+      if (tk) {
+        for (let j = 0; j < hayKeys.length; j++) {
+          const hk = hayKeys[j];
+          if (hk && (hk.startsWith(tk) || (tk.length >= 3 && hk.includes(tk)))) { hit = true; break; }
+        }
+      }
+      if (!hit) {
+        const tkN = phoneticKey(tok, false);
+        if (tkN && tkN.length >= 3) {
+          if (!hayKeysNoN) hayKeysNoN = hayWords.map(w => phoneticKey(w, false));
+          for (let j = 0; j < hayKeysNoN.length; j++) {
+            const hk = hayKeysNoN[j];
+            if (hk && (hk.startsWith(tkN) || hk.includes(tkN))) { hit = true; break; }
+          }
+        }
+      }
+      if (!hit) return false;
+    }
+    return true;
+  };
+
   window.SS.bindLightbox = function () {
     const items = Array.from(document.querySelectorAll('.gal-item[data-full]'));
     if (!items.length) return;

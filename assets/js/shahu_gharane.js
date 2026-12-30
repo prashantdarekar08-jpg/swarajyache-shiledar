@@ -11,7 +11,7 @@
 
   let data;
   try {
-    const res = await fetch(`${dataPath}?v=20261230v11`, { cache: 'no-store' });
+    const res = await fetch(`${dataPath}?v=20261230v13`, { cache: 'no-store' });
     if (!res.ok) throw new Error('HTTP ' + res.status);
     data = await res.json();
   } catch (err) {
@@ -167,7 +167,7 @@
     if (!cloud) return;
     const all = data.all_persons || [];
     const q = (state.sardarQ || '').trim().toLowerCase();
-    const filtered = q ? all.filter(([n]) => n.toLowerCase().includes(q)) : all;
+    const filtered = q ? all.filter(([n]) => window.SS.matchesSearch(n, q)) : all;
     const limit = state.showAllSardars || q ? filtered.length : 40;
     cloud.innerHTML = filtered.slice(0, limit).map(([n, c]) => `
       <button type="button" class="filter-chip ${state.sardar === n ? 'active' : ''}" data-sardar="${esc(n)}">
@@ -229,8 +229,8 @@
       if (state.sardar && !(r.p || '').includes(state.sardar) && !(r.t || '').includes(state.sardar.split(' ')[0])) return false;
       if (state.village && !(r.vi || '').includes(state.village) && !(r.t || '').includes(state.village)) return false;
       if (q) {
-        const hay = `${r.p || ''} ${r.vi || ''} ${r.t || ''} ${r.dc || ''} ${r.y || ''} ${r.g || ''} दप्तर ${r.d} पुडके ${r.pu}`.toLowerCase();
-        if (!hay.includes(q)) return false;
+        const hay = `${r.p || ''} ${r.vi || ''} ${r.t || ''} ${r.dc || ''} ${r.y || ''} ${r.g || ''} दप्तर ${r.d} पुडके ${r.pu}`;
+        if (!window.SS.matchesSearch(hay, q)) return false;
       }
       return true;
     });

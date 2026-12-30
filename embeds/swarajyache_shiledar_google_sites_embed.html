@@ -3,12 +3,15 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light only">
+<meta name="supported-color-schemes" content="light">
 <title>स्वराज्याचे शिलेदार — ११६ सरदार घराण्यांचा ऐतिहासिक महाकोश</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Noto+Serif+Devanagari:wght@500;600;700;800&display=swap" rel="stylesheet">
 <style>
   :root {
+    color-scheme: light only; supported-color-schemes: light;
     --nav-1:#130305; --nav-2:#2D060B; --hero-1:#120204; --hero-2:#3A070D; --hero-3:#220408;
     --main:#520E14; --mid:#78171E; --gold:#D1A13A; --gold-b:#F4D88A; --gold-p:#FBF0D2;
     --bg:#F3E8D3; --card:#FFFDF8; --tint:#FAF1DE; --ink:#241610; --muted:#654C3B;
@@ -24,8 +27,9 @@
   }
   * { box-sizing:border-box; }
   html,body {
-    margin:0; padding:0; width:100%; overflow-x:hidden; font-family:var(--fb); color:var(--ink); line-height:1.65;
-    background:radial-gradient(ellipse at top center,var(--glow),transparent 52%),radial-gradient(ellipse at bottom left,rgba(82,14,20,.06),transparent 50%),var(--bg);
+    margin:0; padding:0; width:100%; overflow-x:clip; color-scheme:light only; -webkit-text-size-adjust:100%; font-family:var(--fb); color:var(--ink); line-height:1.65;
+    background-color:var(--bg);
+    background-image:radial-gradient(ellipse at top center,var(--glow),transparent 52%),radial-gradient(ellipse at bottom left,rgba(82,14,20,.06),transparent 50%);
   }
   body.detail-mode { background:radial-gradient(ellipse at top center,rgba(28,64,94,.09),transparent 50%),var(--bg); }
   .nav { position:sticky; top:0; z-index:99; background:linear-gradient(180deg,var(--nav-1),var(--nav-2)); border-bottom:2.5px solid var(--gold); box-shadow:0 5px 20px rgba(10,6,8,.34); }

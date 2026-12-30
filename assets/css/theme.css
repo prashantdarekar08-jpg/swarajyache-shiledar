@@ -761,8 +761,55 @@ tbody tr:hover { background: var(--hover-row); }
   0%   { opacity: 0; transform: translateY(16px) scale(0.96); }
   100% { opacity: 1; transform: translateY(0) scale(1); }
 }
+@keyframes ssSuryaRotate {
+  0%   { transform: translate(-50%, -50%) rotate(0deg); }
+  100% { transform: translate(-50%, -50%) rotate(360deg); }
+}
+@keyframes ssSuryaCorePulse {
+  0%, 100% { opacity: 0.88; transform: translate(-50%, -50%) scale(0.96); }
+  50%      { opacity: 1; transform: translate(-50%, -50%) scale(1.06); }
+}
 .hero-portrait-aura {
+  bottom: 42px;
+  width: 320px;
+  height: 320px;
+  background: radial-gradient(circle, rgba(255,232,148,0.44) 0%, rgba(235,172,62,0.22) 38%, transparent 72%);
+  border: 1.5px dashed rgba(244,216,138,0.34);
+  box-shadow: 0 0 46px rgba(244,198,84,0.26);
   animation: ssAuraPulse 5.2s ease-in-out infinite;
+}
+.hero-portrait-aura::before {
+  content: "";
+  position: absolute;
+  top: 50%; left: 50%;
+  width: 440px; height: 440px;
+  border-radius: 50%;
+  pointer-events: none;
+  background: repeating-conic-gradient(
+    from 0deg,
+    rgba(255,232,148,0.34) 0deg 5.5deg,
+    rgba(255,214,110,0.04) 5.5deg 15deg
+  );
+  -webkit-mask-image: radial-gradient(circle, rgba(0,0,0,0.95) 20%, rgba(0,0,0,0.68) 46%, rgba(0,0,0,0) 72%);
+  mask-image: radial-gradient(circle, rgba(0,0,0,0.95) 20%, rgba(0,0,0,0.68) 46%, rgba(0,0,0,0) 72%);
+  animation: ssSuryaRotate 36s linear infinite;
+}
+.hero-portrait-aura::after {
+  content: "";
+  position: absolute;
+  top: 50%; left: 50%;
+  width: 260px; height: 260px;
+  border-radius: 50%;
+  pointer-events: none;
+  background: radial-gradient(
+    circle,
+    rgba(255,248,214,0.72) 0%,
+    rgba(247,204,92,0.44) 34%,
+    rgba(214,132,32,0.16) 58%,
+    transparent 76%
+  );
+  filter: blur(4px);
+  animation: ssSuryaCorePulse 4.6s ease-in-out infinite;
 }
 .hero h1 {
   position: relative;
@@ -813,7 +860,7 @@ body.ss-home .hero h1 {
   font-variant-numeric: tabular-nums;
 }
 @media (prefers-reduced-motion: reduce) {
-  .hero h1, .hero h1::after, .hero-tagline, .hero-portrait-aura, .kpi {
+  .hero h1, .hero h1::after, .hero-tagline, .hero-portrait-aura, .hero-portrait-aura::before, .hero-portrait-aura::after, .kpi {
     animation: none !important;
   }
 }
@@ -830,7 +877,9 @@ body.ss-home .hero h1 {
   .hero-royal-grid { grid-template-columns: minmax(0, 1fr); justify-items: center; gap: 8px; }
   .hero-portrait-col { min-height: 250px; }
   .hero-shivaji-png { max-width: 220px; max-height: 280px; }
-  .hero-portrait-aura { width: 210px; height: 210px; bottom: 16px; }
+  .hero-portrait-aura { width: 225px; height: 225px; bottom: 24px; }
+  .hero-portrait-aura::before { width: 320px; height: 320px; }
+  .hero-portrait-aura::after { width: 185px; height: 185px; }
   .hero-text-col { padding: 4px 4px 26px; }
 }
 @media (max-width: 720px) {

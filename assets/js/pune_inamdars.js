@@ -10,7 +10,7 @@
 
   let data;
   try {
-    const res = await fetch('data/pune_inamdars.json?v=20261230v11', { cache: 'no-store' });
+    const res = await fetch('data/pune_inamdars.json?v=20261230v13', { cache: 'no-store' });
     if (!res.ok) throw new Error('HTTP ' + res.status);
     data = await res.json();
   } catch (err) {
@@ -55,8 +55,8 @@
     const list = allRows.filter(r => {
       if (selectedTaluka && r.talukaKey !== selectedTaluka) return false;
       if (q) {
-        const hay = `${r.talukaLabel} ${r.talukaKey} ${r.village} ${r.inamdar} ${r.note || ''}`.toLowerCase();
-        if (!hay.includes(q)) return false;
+        const hay = `${r.talukaLabel} ${r.talukaKey} ${r.village} ${r.inamdar} ${r.note || ''}`;
+        if (!window.SS.matchesSearch(hay, q)) return false;
       }
       return true;
     });
