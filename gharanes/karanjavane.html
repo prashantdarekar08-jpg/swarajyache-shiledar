@@ -397,9 +397,10 @@
   .tab-btn.active { background: #5D1C21 !important; color: #EAD192 !important; }
   thead th { background: linear-gradient(180deg, #54191D 0%, #350E11 100%) !important; }
   .card, .kpi { border-color: #DCC69C !important; }
-  @keyframes ssFlareSweep { 0% { transform: translateX(-125%) skewX(-22deg); opacity: 0; } 8% { opacity: 0.9; } 42% { transform: translateX(135%) skewX(-22deg); opacity: 0.9; } 48%, 100% { transform: translateX(135%) skewX(-22deg); opacity: 0; } }
-  .hero h1 { position: relative; overflow: hidden; }
-  .hero h1::after { content: ""; position: absolute; top: -15%; bottom: -15%; left: 0; width: 36%; pointer-events: none; background: linear-gradient(90deg, transparent, rgba(255,248,215,0.28), rgba(255,252,232,0.75), rgba(255,236,160,0.28), transparent); mix-blend-mode: screen; animation: ssFlareSweep 4.4s ease-in-out 0.55s infinite; }
+  @keyframes ssTextShimmer { 0% { background-position: 170% 0; } 45%, 100% { background-position: -70% 0; } }
+  .ss-h1-wrap { position: relative; display: inline-block; max-width: 100%; }
+  .ss-h1-base { display: block; }
+  .ss-h1-shine { position: absolute; inset: -0.26em -0.14em -0.16em -0.14em; padding: 0.26em 0.14em 0.16em 0.14em; pointer-events: none; user-select: none; color: transparent; -webkit-text-fill-color: transparent; text-shadow: none !important; background-image: linear-gradient(112deg, transparent 0%, transparent 38%, rgba(255,246,204,0.65) 45%, #FFFFFF 50%, rgba(255,240,175,0.65) 55%, transparent 62%, transparent 100%); background-size: 280% 100%; background-position: 170% 0; -webkit-background-clip: text; background-clip: text; animation: ssTextShimmer 4.2s cubic-bezier(0.4, 0, 0.2, 1) 0.55s infinite; }
 
   .ss-footer-credit { margin-top: 12px; padding-top: 10px; border-top: 1px solid rgba(234,209,146,0.32); font-size: 13.4px; color: #FFF4DC; }
   .ss-footer-credit strong { color: #FCE39A; }

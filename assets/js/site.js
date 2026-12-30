@@ -226,6 +226,28 @@
     }
   };
 
+  // Letter-only golden flare wipe layer for hero h1 (keeps base text unclipped)
+  function attachHeroFlare() {
+    document.querySelectorAll('.hero h1').forEach(h1 => {
+      if (h1.querySelector('.ss-h1-wrap')) return;
+      const txt = h1.textContent.trim();
+      if (!txt) return;
+      h1.textContent = '';
+      const wrap = document.createElement('span');
+      wrap.className = 'ss-h1-wrap';
+      const baseSpan = document.createElement('span');
+      baseSpan.className = 'ss-h1-base';
+      baseSpan.textContent = txt;
+      const shineSpan = document.createElement('span');
+      shineSpan.className = 'ss-h1-shine';
+      shineSpan.setAttribute('aria-hidden', 'true');
+      shineSpan.textContent = txt;
+      wrap.appendChild(baseSpan);
+      wrap.appendChild(shineSpan);
+      h1.appendChild(wrap);
+    });
+  }
+
   document.addEventListener('DOMContentLoaded', () => {
     const btn = document.querySelector('.ss-menu-btn');
     const links = document.querySelector('.ss-links');
@@ -233,6 +255,7 @@
       btn.addEventListener('click', () => links.classList.toggle('open'));
     }
     window.SS.bindLightbox();
+    attachHeroFlare();
     window.SS.animateKpis(document);
   });
 })();

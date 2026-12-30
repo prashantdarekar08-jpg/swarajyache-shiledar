@@ -245,11 +245,11 @@ body.ss-home .hero-frame {
 }
 .hero-portrait-aura {
   position: absolute;
-  bottom: 24px; left: 50%; transform: translateX(-50%);
+  bottom: 42px; left: 50%; transform: translateX(-50%);
   width: 280px; height: 280px; border-radius: 50%;
-  background: radial-gradient(circle, rgba(244,216,138,0.42) 0%, rgba(209,161,58,0.16) 44%, transparent 72%);
+  background: radial-gradient(circle, rgba(244,216,138,0.40) 0%, rgba(209,161,58,0.16) 44%, transparent 72%);
   pointer-events: none;
-  border: 1px dashed rgba(244,216,138,0.28);
+  border: none;
 }
 .hero-shivaji-png {
   position: relative; z-index: 2;
@@ -773,9 +773,9 @@ tbody tr:hover { background: var(--hover-row); }
   bottom: 42px;
   width: 320px;
   height: 320px;
-  background: radial-gradient(circle, rgba(255,232,148,0.44) 0%, rgba(235,172,62,0.22) 38%, transparent 72%);
-  border: 1.5px dashed rgba(244,216,138,0.34);
-  box-shadow: 0 0 46px rgba(244,198,84,0.26);
+  background: radial-gradient(circle, rgba(255,232,148,0.40) 0%, rgba(235,172,62,0.18) 38%, transparent 70%);
+  border: none;
+  box-shadow: none;
   animation: ssAuraPulse 5.2s ease-in-out infinite;
 }
 .hero-portrait-aura::before {
@@ -811,29 +811,50 @@ tbody tr:hover { background: var(--hover-row); }
   filter: blur(4px);
   animation: ssSuryaCorePulse 4.6s ease-in-out infinite;
 }
+/* Letter-ONLY liquid-gold flare wipe (zero rectangular strip, zero matra clipping!) */
+@keyframes ssTextShimmer {
+  0%   { background-position: 170% 0; }
+  45%  { background-position: -70% 0; }
+  100% { background-position: -70% 0; }
+}
 .hero h1 {
   position: relative;
-  overflow: hidden;
+  overflow: visible;
   animation: ssHeroRise 0.85s cubic-bezier(0.22, 1, 0.36, 1) both;
 }
-.hero h1::after {
-  content: "";
+.hero h1::after { content: none; display: none; }
+.ss-h1-wrap {
+  position: relative;
+  display: inline-block;
+  max-width: 100%;
+}
+.ss-h1-base {
+  display: block;
+}
+.ss-h1-shine {
   position: absolute;
-  top: -15%;
-  bottom: -15%;
-  left: 0;
-  width: 36%;
+  inset: -0.26em -0.14em -0.16em -0.14em;
+  padding: 0.26em 0.14em 0.16em 0.14em;
   pointer-events: none;
-  background: linear-gradient(
-    90deg,
-    rgba(255,248,215,0) 0%,
-    rgba(255,245,195,0.28) 32%,
-    rgba(255,252,232,0.78) 50%,
-    rgba(255,236,160,0.28) 68%,
-    rgba(255,248,215,0) 100%
+  user-select: none;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  text-shadow: none !important;
+  background-image: linear-gradient(
+    112deg,
+    transparent 0%,
+    transparent 38%,
+    rgba(255,246,204,0.65) 45%,
+    #FFFFFF 50%,
+    rgba(255,240,175,0.65) 55%,
+    transparent 62%,
+    transparent 100%
   );
-  mix-blend-mode: screen;
-  animation: ssFlareSweep 4.4s cubic-bezier(0.4, 0, 0.2, 1) 0.55s infinite;
+  background-size: 280% 100%;
+  background-position: 170% 0;
+  -webkit-background-clip: text;
+  background-clip: text;
+  animation: ssTextShimmer 4.2s cubic-bezier(0.4, 0, 0.2, 1) 0.55s infinite;
 }
 body.ss-home .hero h1 {
   animation:
@@ -860,7 +881,7 @@ body.ss-home .hero h1 {
   font-variant-numeric: tabular-nums;
 }
 @media (prefers-reduced-motion: reduce) {
-  .hero h1, .hero h1::after, .hero-tagline, .hero-portrait-aura, .hero-portrait-aura::before, .hero-portrait-aura::after, .kpi {
+  .hero h1, .hero h1::after, .ss-h1-shine, .hero-tagline, .hero-portrait-aura, .hero-portrait-aura::before, .hero-portrait-aura::after, .kpi {
     animation: none !important;
   }
 }
