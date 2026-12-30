@@ -1,0 +1,194 @@
+{
+  "generated": "2026-12-30",
+  "source": "फक्त ऑनलाइन Archive.org दुवे (कोणतीही लोकल PC फाईल नाही)",
+  "total_items": 20,
+  "categories": [
+    {
+      "key": "shahu_daftar",
+      "label": "शाहू दप्तर",
+      "count": 4
+    },
+    {
+      "key": "chitnis_daftar",
+      "label": "चिटणीसी व इतर दप्तरे",
+      "count": 4
+    },
+    {
+      "key": "purandare_daftar",
+      "label": "पुरंदरे, वैद्य व पेशवे दप्तर",
+      "count": 4
+    },
+    {
+      "key": "shivcharitra_sahitya",
+      "label": "शिवचरित्र साहित्य व मूळ कागदपत्रे",
+      "count": 6
+    },
+    {
+      "key": "modi_sadhane",
+      "label": "मोडी पत्रे व ऐतिहासिक साधने",
+      "count": 2
+    }
+  ],
+  "items": [
+    {
+      "name": "चिटणीसी दप्तरांतील कागदपत्रांची वर्णनात्मक सूची (भाग १)",
+      "identifier": "descriptive-list-of-documents-in-chitnis-archives",
+      "category_key": "chitnis_daftar",
+      "category_label": "चिटणीसी व इतर दप्तरे",
+      "source_host": "Archive.org",
+      "url": "https://archive.org/details/descriptive-list-of-documents-in-chitnis-archives"
+    },
+    {
+      "name": "चिटणीसी दप्तरांतील कागदपत्रांची वर्णनात्मक सूची (भाग २)",
+      "identifier": "descriptive-list-of-documents-in-chitnis-archives-vol2",
+      "category_key": "chitnis_daftar",
+      "category_label": "चिटणीसी व इतर दप्तरे",
+      "source_host": "Archive.org",
+      "url": "https://archive.org/details/descriptive-list-of-documents-in-chitnis-archives-vol2"
+    },
+    {
+      "name": "पूना अखबारात (खंड ३)",
+      "identifier": "2015.244581.4154-poona",
+      "category_key": "chitnis_daftar",
+      "category_label": "चिटणीसी व इतर दप्तरे",
+      "source_host": "Archive.org",
+      "url": "https://archive.org/details/2015.244581.4154-poona"
+    },
+    {
+      "name": "मराठी दप्तर — रुमाल २ (विनायक लक्ष्मण भावे)",
+      "identifier": "MarathiDaftar-rumal2",
+      "category_key": "chitnis_daftar",
+      "category_label": "चिटणीसी व इतर दप्तरे",
+      "source_host": "Archive.org",
+      "url": "https://archive.org/details/MarathiDaftar-rumal2"
+    },
+    {
+      "name": "महाराष्ट्राच्या इतिहासाची साधने (खंड २) — वा. सी. बेंद्रे",
+      "identifier": "2_20250623_20250623_1647",
+      "category_key": "modi_sadhane",
+      "category_label": "मोडी पत्रे व ऐतिहासिक साधने",
+      "source_host": "Archive.org",
+      "url": "https://archive.org/details/2_20250623_20250623_1647"
+    },
+    {
+      "name": "मोडी पत्रांचे विविध प्रकार (खंड १)",
+      "identifier": "1_20250622_20250622_1534",
+      "category_key": "modi_sadhane",
+      "category_label": "मोडी पत्रे व ऐतिहासिक साधने",
+      "source_host": "Archive.org",
+      "url": "https://archive.org/details/1_20250622_20250622_1534"
+    },
+    {
+      "name": "पुरंदरे दप्तर (भाग १) — कृष्णाजी वासुदेव पुरंदरे",
+      "identifier": "in.ernet.dli.2015.494993",
+      "category_key": "purandare_daftar",
+      "category_label": "पुरंदरे, वैद्य व पेशवे दप्तर",
+      "source_host": "Archive.org",
+      "url": "https://archive.org/details/in.ernet.dli.2015.494993"
+    },
+    {
+      "name": "पुरंदरे दप्तर भाग १ (१६९३–१७६१) — कृष्णाजी वासुदेव पुरंदरे",
+      "identifier": "20240319_20240319_0920",
+      "category_key": "purandare_daftar",
+      "category_label": "पुरंदरे, वैद्य व पेशवे दप्तर",
+      "source_host": "Archive.org",
+      "url": "https://archive.org/details/20240319_20240319_0920"
+    },
+    {
+      "name": "पेशवे दप्तर — माधवराव पेशवे काळ",
+      "identifier": "peshwa-daftar-madhav-rao",
+      "category_key": "purandare_daftar",
+      "category_label": "पुरंदरे, वैद्य व पेशवे दप्तर",
+      "source_host": "Archive.org",
+      "url": "https://archive.org/details/peshwa-daftar-madhav-rao"
+    },
+    {
+      "name": "वैद्य दप्तरांतून निवडलेले कागद — शंकर लक्ष्मण वैद्य",
+      "identifier": "in.ernet.dli.2015.366650",
+      "category_key": "purandare_daftar",
+      "category_label": "पुरंदरे, वैद्य व पेशवे दप्तर",
+      "source_host": "Archive.org",
+      "url": "https://archive.org/details/in.ernet.dli.2015.366650"
+    },
+    {
+      "name": "शाहू दप्तरांतील कागदपत्रांची वर्णनात्मक सूची (भाग १ — मराठी OCR आवृत्ती) — वि. गो. खोबरेकर",
+      "identifier": "1_20250719_20250719",
+      "category_key": "shahu_daftar",
+      "category_label": "शाहू दप्तर",
+      "source_host": "Archive.org",
+      "url": "https://archive.org/details/1_20250719_20250719"
+    },
+    {
+      "name": "शाहू दप्तरांतील कागदपत्रांची वर्णनात्मक सूची (भाग १) — वि. गो. खोबरेकर",
+      "identifier": "Descriptive_List_of_Documents_in_Shahu_Archives",
+      "category_key": "shahu_daftar",
+      "category_label": "शाहू दप्तर",
+      "source_host": "Archive.org",
+      "url": "https://archive.org/details/Descriptive_List_of_Documents_in_Shahu_Archives"
+    },
+    {
+      "name": "शाहू दप्तरांतील कागदपत्रांची वर्णनात्मक सूची (भाग २ — मराठी OCR आवृत्ती) — वि. गो. खोबरेकर",
+      "identifier": "2_20250719_20250719_1144",
+      "category_key": "shahu_daftar",
+      "category_label": "शाहू दप्तर",
+      "source_host": "Archive.org",
+      "url": "https://archive.org/details/2_20250719_20250719_1144"
+    },
+    {
+      "name": "शाहू दप्तरांतील कागदपत्रांची वर्णनात्मक सूची (भाग २) — वि. गो. खोबरेकर",
+      "identifier": "Descriptive_List_of_Documents_in_Shahu_Archives-Vol-2",
+      "category_key": "shahu_daftar",
+      "category_label": "शाहू दप्तर",
+      "source_host": "Archive.org",
+      "url": "https://archive.org/details/Descriptive_List_of_Documents_in_Shahu_Archives-Vol-2"
+    },
+    {
+      "name": "47 Records of the Shivaji Period — वि. गो. खोबरेकर",
+      "identifier": "47-record-of-the-shivaji-reriod",
+      "category_key": "shivcharitra_sahitya",
+      "category_label": "शिवचरित्र साहित्य व मूळ कागदपत्रे",
+      "source_host": "Archive.org",
+      "url": "https://archive.org/details/47-record-of-the-shivaji-reriod"
+    },
+    {
+      "name": "शिवचरित्र साहित्य (खंड १ व २) — कृष्णाजी वासुदेव पुरंदरे",
+      "identifier": "1_20250327_20250327_1818",
+      "category_key": "shivcharitra_sahitya",
+      "category_label": "शिवचरित्र साहित्य व मूळ कागदपत्रे",
+      "source_host": "Archive.org",
+      "url": "https://archive.org/details/1_20250327_20250327_1818"
+    },
+    {
+      "name": "शिवचरित्र साहित्य (खंड ३) — शंकर नारायण जोशी",
+      "identifier": "in.ernet.dli.2015.495002",
+      "category_key": "shivcharitra_sahitya",
+      "category_label": "शिवचरित्र साहित्य व मूळ कागदपत्रे",
+      "source_host": "Archive.org",
+      "url": "https://archive.org/details/in.ernet.dli.2015.495002"
+    },
+    {
+      "name": "शिवचरित्र साहित्य (खंड ८)",
+      "identifier": "in.ernet.dli.2015.310299",
+      "category_key": "shivcharitra_sahitya",
+      "category_label": "शिवचरित्र साहित्य व मूळ कागदपत्रे",
+      "source_host": "Archive.org",
+      "url": "https://archive.org/details/in.ernet.dli.2015.310299"
+    },
+    {
+      "name": "शिवचरित्र साहित्य (भाग १३)",
+      "identifier": "dli.mgs-cis.shivcharitrasahityabhag13",
+      "category_key": "shivcharitra_sahitya",
+      "category_label": "शिवचरित्र साहित्य व मूळ कागदपत्रे",
+      "source_host": "Archive.org",
+      "url": "https://archive.org/details/dli.mgs-cis.shivcharitrasahityabhag13"
+    },
+    {
+      "name": "संशोधनासाठी निवडलेले कागद (खंड १, भाग २)",
+      "identifier": "2_20250123_20250123",
+      "category_key": "shivcharitra_sahitya",
+      "category_label": "शिवचरित्र साहित्य व मूळ कागदपत्रे",
+      "source_host": "Archive.org",
+      "url": "https://archive.org/details/2_20250123_20250123"
+    }
+  ]
+}

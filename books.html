@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>संदर्भ ग्रंथ सूची (Archive.org) — स्वराज्याचे शिलेदार</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Noto+Serif+Devanagari:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/theme.css?v=20261230v4">
+</head>
+<body class="ss-subpage" data-catalog="data/books_catalog.json">
+
+<nav class="ss-nav">
+  <div class="ss-nav-inner">
+    <a class="ss-brand" href="index.html">
+      <span class="ss-brand-badge">🚩</span>
+      <span class="ss-brand-text"><strong>स्वराज्याचे शिलेदार</strong><small>ऑनलाइन Archive.org संदर्भ ग्रंथ</small></span>
+    </a>
+    <button class="ss-menu-btn" type="button" aria-label="मेनू उघडा">☰</button>
+    <div class="ss-links">
+      <a class="ss-link" href="index.html">मुख्य पृष्ठ</a>
+      <a class="ss-link" href="index.html#gharanes">सर्व घराणी (११६)</a>
+      <a class="ss-link active" href="books.html">संदर्भ ग्रंथ</a>
+      <a class="ss-link" href="sources.html">दप्तर व मोडी</a>
+    </div>
+  </div>
+</nav>
+
+<div class="ss-breadcrumb">
+  <div class="ss-breadcrumb-inner">
+    <div><a href="index.html">स्वराज्याचे शिलेदार</a> / <strong>संदर्भ ग्रंथ (फक्त ऑनलाइन Archive.org)</strong></div>
+    <div class="ss-quick-switch"><a class="ss-chip-link" href="sources.html">दप्तर व मूळ साधने →</a></div>
+  </div>
+</div>
+
+<header class="hero">
+  <div class="hero-frame">
+    <span class="hero-pill">फक्त ऑनलाइन Archive.org संदर्भ ग्रंथालय</span>
+    <h1>ऐतिहासिक संदर्भ ग्रंथ व बखरी</h1>
+    <p class="hero-tagline">छत्रपती चरित्रे, सभासद बखर, मराठा कुळांच्या वंशावळी, ऐतिहासिक लेख संग्रह व पोवाडे — सर्व थेट Archive.org वर</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="kpi-grid" style="grid-template-columns: repeat(3, minmax(0, 1fr));">
+    <div class="kpi"><div class="kpi-val" id="catalogTotal">—</div><div class="kpi-lbl">ऑनलाइन Archive.org ग्रंथ</div></div>
+    <div class="kpi gold"><div class="kpi-val" id="catalogCats">—</div><div class="kpi-lbl">ग्रंथ विभाग</div></div>
+    <div class="kpi green"><div class="kpi-val">Archive.org</div><div class="kpi-lbl">एकमेव ऑनलाइन स्रोत</div></div>
+  </section>
+
+  <section class="card royal-border">
+    <div class="notice info"><strong>सूचना:</strong> या पानावर केवळ <strong>ऑनलाइन Archive.org</strong> वर सार्वजनिकपणे उपलब्ध असलेलेच ग्रंथ दिले आहेत. कोणत्याही वैयक्तिक PC मधील किंवा लोकल PDF फायली येथे जोडलेल्या नाहीत.</div>
+    <div class="controls">
+      <input class="ctrl-search" id="searchCatalog" type="search" placeholder="ग्रंथाचे नाव, लेखक, बखर, वंशावळ किंवा पोवाडे शोधा...">
+      <select class="ctrl-sel" id="filterCategory"><option value="">सर्व ग्रंथ विभाग</option></select>
+      <button class="btn-sm" id="resetCatalog" type="button">रीसेट</button>
+    </div>
+    <div class="res-count" id="catalogCount"></div>
+    <div class="tbl-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th class="tc" style="width:52px;">#</th>
+            <th>ग्रंथाचे नाव व Archive.org आयडी</th>
+            <th style="width:240px;">विभाग</th>
+            <th class="tc" style="width:170px;">ऑनलाइन लिंक</th>
+          </tr>
+        </thead>
+        <tbody id="tbodyCatalog"></tbody>
+      </table>
+    </div>
+    <div class="pager" id="catalogPager"></div>
+  </section>
+
+  <footer class="ss-footer">
+    <div class="ss-footer-links"><a href="index.html">मुख्य पृष्ठ</a><a href="sources.html">दप्तर व मोडी (Archive.org)</a></div>
+    <div>✦ <strong>स्वराज्याचे शिलेदार</strong> • फक्त ऑनलाइन Archive.org प्रमाणित संदर्भ ✦</div>
+  </footer>
+</main>
+<script src="assets/js/site.js?v=20261230v4"></script>
+<script src="assets/js/books.js?v=20261230v4"></script>
+</body>
+</html>

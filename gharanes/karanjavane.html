@@ -1,0 +1,910 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>करंजावणे सरदार देशमुख, कर्यात मावळ — ऐतिहासिक गौरवगाथा व वतन अभिलेख (१६६८–१८९८)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Noto+Serif+Devanagari:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --maroon-deep: #241010;
+    --maroon: #4A1815;
+    --maroon-mid: #6E231B;
+    --bhagwa: #9A3412;
+    --gold: #C89B3C;
+    --gold-bright: #E6C575;
+    --gold-pale: #F7ECCF;
+    --parchment: #F4EDE0;
+    --parchment-2: #ECE1CC;
+    --ivory: #FFFCF5;
+    --ink: #2A1C14;
+    --sepia: #6A5242;
+    --border-gold: #D8C398;
+    --line-soft: #E5D9C3;
+    --green-bg: #E2F2E6; --green-fg: #185A2F;
+    --blue-bg: #E4EDF7;  --blue-fg: #1B4270;
+    --amber-bg: #FAF0D1; --amber-fg: #7D4E09;
+    --red-bg: #F9E3E1;   --red-fg: #87201B;
+    --purple-bg: #ECE6F6;--purple-fg: #4D247D;
+    --radius: 14px;
+    --shadow: 0 4px 18px rgba(42,28,20,0.08);
+    --shadow-lg: 0 12px 34px rgba(36,16,16,0.22);
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0; padding: 0; width: 100%; max-width: 100%; overflow-x: hidden;
+    font-family: 'Noto Sans Devanagari', -apple-system, BlinkMacSystemFont, sans-serif;
+    background:
+      radial-gradient(ellipse at top center, rgba(200,155,60,0.12), transparent 60%),
+      radial-gradient(ellipse at bottom left, rgba(110,35,27,0.08), transparent 55%),
+      var(--parchment);
+    color: var(--ink); line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+  .serif { font-family: 'Noto Serif Devanagari', 'Noto Sans Devanagari', Georgia, serif; }
+  .display { font-family: 'Noto Serif Devanagari', 'Noto Serif Devanagari', 'Noto Sans Devanagari', serif; }
+
+  /* ============ ROYAL MARATHA HERO ============ */
+  .hero {
+    position: relative;
+    background:
+      radial-gradient(circle at 50% 0%, rgba(200,155,60,0.22), transparent 62%),
+      linear-gradient(155deg, #1B0D0C 0%, var(--maroon) 48%, #341312 100%);
+    color: #FFF8E8;
+    border-top: 6px solid var(--gold);
+    border-bottom: 4px double var(--gold-bright);
+    padding: 36px 20px 30px;
+    margin-bottom: 20px;
+    box-shadow: var(--shadow-lg);
+    overflow: hidden;
+  }
+  .hero::before {
+    content: "";
+    position: absolute; inset: 0; opacity: 0.08; pointer-events: none;
+    background-image:
+      repeating-linear-gradient(45deg, var(--gold-bright) 0, var(--gold-bright) 1px, transparent 1px, transparent 26px),
+      repeating-linear-gradient(-45deg, var(--gold-bright) 0, var(--gold-bright) 1px, transparent 1px, transparent 26px);
+  }
+  .hero-frame {
+    position: relative; z-index: 1;
+    max-width: 1220px; margin: 0 auto; text-align: center;
+    padding: 18px 22px;
+    border: 1px solid rgba(230,197,117,0.35);
+    border-radius: 16px;
+    background: rgba(20,9,9,0.24);
+    backdrop-filter: blur(2px);
+  }
+  .crest-wrap { margin: 0 auto 10px; width: 72px; height: 72px; }
+  .hero-pill {
+    display: inline-block; padding: 4px 16px; border-radius: 999px;
+    border: 1px solid rgba(230,197,117,0.65); background: rgba(200,155,60,0.16);
+    color: var(--gold-bright); font-size: 12.5px; font-weight: 700; letter-spacing: 0.4px;
+    margin-bottom: 10px;
+  }
+  .hero h1 {
+    margin: 0 0 6px; font-family: 'Noto Serif Devanagari', 'Noto Serif Devanagari', serif;
+    font-size: clamp(24px, 4.4vw, 44px); font-weight: 400; line-height: 1.25;
+    color: #FFF3D1; text-shadow: 0 2px 12px rgba(0,0,0,0.45);
+    letter-spacing: 0.5px;
+  }
+  .hero-tagline {
+    margin: 0 auto 10px; font-family: 'Noto Serif Devanagari', serif;
+    font-size: clamp(14px, 1.9vw, 18px); color: var(--gold-bright); font-weight: 600;
+  }
+  .hero-rule {
+    display: flex; align-items: center; justify-content: center; gap: 12px; margin: 12px auto 12px; max-width: 420px;
+  }
+  .hero-rule span { flex: 1; height: 1px; background: linear-gradient(90deg, transparent, var(--gold-bright), transparent); }
+  .hero-rule i { color: var(--gold-bright); font-style: normal; font-size: 14px; }
+  .hero-sub {
+    margin: 0 auto; max-width: 860px; font-size: clamp(13px, 1.45vw, 15px); color: #EADBC0; line-height: 1.7;
+  }
+
+  .wrap { width: 100%; max-width: 1320px; margin: 0 auto; padding: 0 14px 44px; }
+  .kpi, .card, .story-card, .quote-card, .branch-card, .two-col > div { min-width: 0; }
+
+  /* ============ KPI RIBBON ============ */
+  .kpi-grid {
+    display: grid; grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 12px; margin-bottom: 18px;
+  }
+  .kpi {
+    position: relative; background: linear-gradient(180deg, var(--ivory) 0%, #FBF4E3 100%);
+    border-radius: var(--radius); padding: 15px 14px; text-align: center;
+    box-shadow: var(--shadow);
+    border: 1px solid var(--border-gold); border-top: 4px solid var(--maroon-mid);
+  }
+  .kpi.gold { border-top-color: var(--gold); }
+  .kpi.green { border-top-color: #1F6A3B; }
+  .kpi.bhagwa { border-top-color: var(--bhagwa); }
+  .kpi.purple { border-top-color: #5E2E85; }
+  .kpi-val { font-family: 'Noto Serif Devanagari', 'Noto Serif Devanagari', serif; font-size: clamp(22px, 2.5vw, 30px); color: var(--maroon); line-height: 1.15; }
+  .kpi-lbl { font-size: 12.5px; font-weight: 700; color: var(--ink); margin-top: 4px; }
+  .kpi-sub { font-size: 11px; color: var(--sepia); margin-top: 2px; }
+
+  /* ============ TABS BAR ============ */
+  .tabs-bar {
+    display: flex; gap: 6px; overflow-x: auto; padding: 7px;
+    background: linear-gradient(180deg, #3A1513 0%, #241010 100%);
+    border-radius: 13px; box-shadow: 0 6px 18px rgba(36,16,16,0.18);
+    margin-bottom: 20px; border: 1.5px solid var(--gold);
+    position: sticky; top: 4px; z-index: 40; scrollbar-width: thin;
+  }
+  .tab-btn {
+    flex: 0 0 auto; padding: 9px 15px; border: 1px solid transparent; border-radius: 9px;
+    background: transparent; color: #F5E6C8; font-family: inherit; font-size: 13px; font-weight: 700;
+    cursor: pointer; white-space: nowrap; transition: all 0.16s ease;
+  }
+  .tab-btn:hover { background: rgba(230,197,117,0.15); color: #FFF8E8; }
+  .tab-btn.active {
+    background: linear-gradient(180deg, var(--gold-bright) 0%, var(--gold) 100%);
+    color: var(--maroon-deep); box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+  }
+  .tab-btn .cnt {
+    display: inline-block; margin-left: 5px; padding: 0 7px; font-size: 11px; border-radius: 999px;
+    background: rgba(255,248,232,0.18); color: #FFF8E8; font-weight: 700;
+  }
+  .tab-btn.active .cnt { background: rgba(36,16,16,0.18); color: var(--maroon-deep); }
+
+  .panel { display: none; }
+  .panel.active { display: block; animation: fadeUp 0.22s ease; }
+  @keyframes fadeUp { from { opacity: 0; transform: translateY(5px); } to { opacity: 1; transform: translateY(0); } }
+
+  /* ============ ORNAMENTAL CARDS ============ */
+  .card {
+    position: relative; background: var(--ivory); border-radius: var(--radius);
+    box-shadow: var(--shadow); border: 1px solid var(--border-gold);
+    padding: 22px; margin-bottom: 18px;
+  }
+  .card.royal-border {
+    border: 1.5px solid var(--gold);
+    background:
+      linear-gradient(135deg, rgba(200,155,60,0.06) 0%, transparent 32%),
+      linear-gradient(315deg, rgba(110,35,27,0.05) 0%, transparent 32%),
+      var(--ivory);
+  }
+  .sec-title {
+    margin: 0 0 6px; font-family: 'Noto Serif Devanagari', serif;
+    font-size: clamp(18px, 2.2vw, 22px); font-weight: 700; color: var(--maroon);
+    display: flex; align-items: center; gap: 9px; flex-wrap: wrap;
+    padding-bottom: 8px; border-bottom: 2px solid var(--gold-pale);
+  }
+  .card .lead { margin: 0 0 14px; font-size: 13.5px; color: var(--sepia); }
+  .prose { font-family: 'Noto Serif Devanagari', serif; font-size: 15px; line-height: 1.85; color: #342117; }
+  .prose p { margin: 0 0 13px; }
+  .prose strong { color: var(--maroon); }
+  .dropcap::first-letter {
+    font-family: 'Noto Serif Devanagari', serif; font-size: 38px; float: left; line-height: 0.9;
+    padding: 4px 8px 0 0; color: var(--bhagwa);
+  }
+
+  /* ============ EDITORIAL QUOTE SCROLLS ============ */
+  .quote-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin-top: 8px; }
+  .quote-card {
+    position: relative; background: linear-gradient(160deg, #FDF6E5 0%, #F4E6C5 100%);
+    border: 1px solid var(--gold); border-left: 5px solid var(--maroon-mid);
+    border-radius: 12px; padding: 16px 18px 14px;
+    box-shadow: inset 0 0 24px rgba(139,90,43,0.08);
+  }
+  .quote-mark { font-family: Georgia, serif; font-size: 36px; line-height: 0.6; color: var(--gold); margin-bottom: 6px; }
+  .quote-text { font-family: 'Noto Serif Devanagari', serif; font-size: 14px; font-weight: 600; color: #2E1A12; line-height: 1.7; margin-bottom: 10px; }
+  .quote-src { font-size: 11.8px; color: var(--maroon-mid); font-weight: 700; border-top: 1px dashed rgba(110,35,27,0.3); padding-top: 6px; }
+
+  /* ============ 6 CHAPTER STORY CARDS ============ */
+  .story-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 15px; }
+  .story-card {
+    background: linear-gradient(180deg, #FFFDF8 0%, #F8EFDC 100%);
+    border: 1px solid var(--border-gold); border-top: 4px solid var(--maroon-mid);
+    border-radius: 12px; padding: 16px 17px; position: relative;
+    transition: transform 0.16s ease, box-shadow 0.16s ease;
+  }
+  .story-card:hover { transform: translateY(-2px); box-shadow: 0 8px 22px rgba(42,28,20,0.12); }
+  .story-era {
+    display: inline-block; padding: 2px 10px; border-radius: 999px;
+    background: var(--maroon); color: var(--gold-bright); font-size: 11.5px; font-weight: 700; margin-bottom: 7px;
+  }
+  .story-card h3 { margin: 0 0 7px; font-family: 'Noto Serif Devanagari', serif; font-size: 16px; color: var(--maroon-deep); }
+  .story-card p { margin: 0 0 8px; font-size: 13.3px; color: #3D281C; line-height: 1.7; }
+  .story-foot { font-size: 11.5px; color: var(--sepia); font-weight: 600; border-top: 1px solid var(--line-soft); padding-top: 7px; }
+
+  /* ============ INAM HIGHLIGHT TILES ============ */
+  .inam-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 13px; }
+  .inam-tile {
+    background: linear-gradient(145deg, #2D1211 0%, #4A1B16 100%);
+    color: #FFF4DC; border: 1.5px solid var(--gold); border-radius: 12px; padding: 16px;
+  }
+  .inam-tile .num { font-family: 'Noto Serif Devanagari', serif; font-size: 26px; color: var(--gold-bright); line-height: 1.2; }
+  .inam-tile h4 { margin: 4px 0 6px; font-size: 14.5px; color: #FFF8E8; }
+  .inam-tile p { margin: 0; font-size: 12.6px; color: #EAD7B7; line-height: 1.6; }
+
+  /* ============ BRANCH MINI-STRIP & CLOSING SEAL ============ */
+  .mini-branch-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 13px; margin: 14px 0 4px; }
+  .mini-branch {
+    background: linear-gradient(135deg, #FDF6E5 0%, #F4E6C5 100%);
+    border: 1px solid var(--gold); border-left: 5px solid var(--maroon);
+    border-radius: 10px; padding: 12px 15px; font-size: 13.2px; color: #342117;
+  }
+  .mini-branch.adhal { border-left-color: #1A5C48; }
+  .mini-branch strong { color: var(--maroon-deep); display: block; margin-bottom: 3px; font-family: 'Noto Serif Devanagari', serif; font-size: 14.5px; }
+  .closing-seal {
+    margin-top: 18px; padding: 20px 22px; text-align: center;
+    background: linear-gradient(155deg, #2D1211 0%, #4A1815 55%, #2D1211 100%);
+    color: #FFF4DC; border: 1.5px solid var(--gold); border-radius: var(--radius);
+    box-shadow: var(--shadow);
+  }
+  .closing-seal .seal-orn { color: var(--gold-bright); font-size: 15px; letter-spacing: 6px; margin-bottom: 6px; }
+  .closing-seal p { margin: 0 auto; max-width: 820px; font-family: 'Noto Serif Devanagari', serif; font-size: 15px; line-height: 1.8; color: #F5E6C8; }
+  .closing-seal strong { color: var(--gold-bright); }
+
+  /* ============ CTA JUMP ROW ============ */
+  .jump-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; justify-content: center; }
+  .btn-royal {
+    padding: 10px 18px; border-radius: 9px; border: 1.5px solid var(--gold);
+    background: linear-gradient(180deg, var(--maroon-mid) 0%, var(--maroon) 100%);
+    color: #FFF4D6; font-family: inherit; font-size: 13px; font-weight: 700; cursor: pointer;
+    box-shadow: 0 3px 10px rgba(74,24,21,0.2); transition: transform 0.14s ease;
+  }
+  .btn-royal:hover { transform: translateY(-1px); background: var(--maroon-deep); }
+  .btn-royal.outline { background: transparent; color: var(--maroon); border-color: var(--maroon-mid); box-shadow: none; }
+  .btn-royal.outline:hover { background: var(--gold-pale); }
+
+  /* ============ NOTICE, CONTROLS, TABLES ============ */
+  .notice {
+    background: var(--gold-pale); border-left: 4px solid var(--gold); padding: 12px 15px;
+    border-radius: 9px; font-size: 13px; color: #4B320B; margin-bottom: 14px;
+  }
+  .controls { display: flex; flex-wrap: wrap; gap: 9px; margin-bottom: 12px; align-items: center; }
+  .ctrl-search {
+    flex: 1 1 240px; padding: 9px 12px; border: 1px solid var(--border-gold); border-radius: 9px;
+    font-family: inherit; font-size: 13.5px; color: var(--ink); background: #FFFDF9;
+  }
+  .ctrl-sel {
+    padding: 9px 10px; border: 1px solid var(--border-gold); border-radius: 9px;
+    font-family: inherit; font-size: 13px; color: var(--ink); background: #FFFDF9; max-width: 240px;
+  }
+  .btn-sm {
+    padding: 8px 13px; border-radius: 9px; border: 1px solid var(--border-gold); background: #FBF4E3;
+    color: var(--maroon); font-family: inherit; font-size: 12.5px; font-weight: 700; cursor: pointer;
+  }
+  .btn-sm:hover { background: #F2E2BE; }
+  .res-count { font-size: 12.5px; font-weight: 700; color: var(--maroon-mid); margin-bottom: 8px; }
+
+  .tbl-wrap { overflow-x: auto; border: 1px solid var(--border-gold); border-radius: 10px; }
+  table { width: 100%; border-collapse: collapse; font-size: 12.8px; min-width: 680px; }
+  thead th {
+    background: linear-gradient(180deg, #4E1B16 0%, #381210 100%);
+    color: #FFF3D1; font-weight: 700; padding: 11px 9px; text-align: left;
+    white-space: nowrap; position: sticky; top: 0; border-bottom: 2px solid var(--gold);
+  }
+  tbody td { padding: 9px; border-bottom: 1px solid var(--line-soft); vertical-align: top; }
+  tbody tr:nth-child(even) { background: #FAF3E5; }
+  tbody tr:hover { background: #F2E5CB; }
+  .tc { text-align: center; } .tr { text-align: right; white-space: nowrap; }
+  .mono { font-variant-numeric: tabular-nums; }
+  .src-chip {
+    display: inline-block; padding: 2px 8px; border-radius: 6px; font-size: 11px; font-weight: 700;
+    background: #EFE1C4; color: var(--maroon-deep); white-space: nowrap; border: 1px solid #D9C08C;
+  }
+  .badge { display: inline-block; padding: 2px 9px; border-radius: 999px; font-size: 11px; font-weight: 700; white-space: nowrap; }
+  .b-green { background: var(--green-bg); color: var(--green-fg); }
+  .b-blue  { background: var(--blue-bg);  color: var(--blue-fg); }
+  .b-amber { background: var(--amber-bg); color: var(--amber-fg); }
+  .b-red   { background: var(--red-bg);   color: var(--red-fg); }
+  .b-purple{ background: var(--purple-bg);color: var(--purple-fg); }
+  .b-gray  { background: #EFE7DA; color: #4A382C; }
+  .ext-link {
+    display: inline-block; padding: 4px 10px; border-radius: 6px; font-size: 11.5px; font-weight: 700;
+    background: var(--maroon); color: var(--gold-bright); text-decoration: none; white-space: nowrap; border: 1px solid var(--gold);
+  }
+  .ext-link:hover { background: var(--maroon-deep); }
+  .note-txt { font-size: 11.8px; color: var(--sepia); margin-top: 4px; }
+
+  /* ============ CHARTS ============ */
+  .two-col { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 16px; }
+  .bar-row { margin-bottom: 11px; }
+  .bar-top { display: flex; justify-content: space-between; font-size: 12.6px; font-weight: 600; margin-bottom: 4px; gap: 8px; }
+  .bar-track { height: 12px; background: #E9DCC4; border-radius: 999px; overflow: hidden; border: 1px solid #D8C398; }
+  .bar-fill { height: 100%; border-radius: 999px; background: linear-gradient(90deg, var(--maroon), #A13A22); }
+  .bar-fill.gold { background: linear-gradient(90deg, #9A6B16, var(--gold-bright)); }
+  .bar-fill.green { background: linear-gradient(90deg, #16562E, #2E8A4F); }
+
+  /* ============ BRANCH CARDS ============ */
+  .branch-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 14px; margin-bottom: 18px; }
+  .branch-card {
+    background: linear-gradient(180deg, #FCF3DE 0%, #FFFDF8 100%);
+    border: 1.5px solid var(--gold); border-top: 5px solid var(--maroon); border-radius: var(--radius); padding: 16px;
+  }
+  .branch-card.adhal { border-top-color: #1A5C48; }
+  .branch-card.other { border-top-color: #5E2E85; }
+  .branch-card h3 { margin: 0 0 10px; font-family: 'Noto Serif Devanagari', serif; font-size: 16px; color: var(--maroon-deep); }
+  .gen-node {
+    background: #FFFCF5; border: 1px solid var(--border-gold); border-left: 4px solid var(--gold);
+    border-radius: 8px; padding: 8px 11px; font-size: 12.8px; margin-bottom: 6px;
+  }
+  .gen-arrow { text-align: center; color: var(--bhagwa); font-weight: 800; line-height: 1; margin: 2px 0; font-size: 15px; }
+
+  /* ============ TIMELINE ============ */
+  .timeline { position: relative; padding-left: 28px; margin-top: 10px; }
+  .timeline::before { content: ''; position: absolute; left: 10px; top: 4px; bottom: 4px; width: 3px; background: linear-gradient(180deg, var(--gold), var(--maroon-mid)); }
+  .tl-item { position: relative; margin-bottom: 14px; background: #FFFDF8; border: 1px solid var(--border-gold); border-radius: 10px; padding: 12px 15px; }
+  .tl-item::before {
+    content: ''; position: absolute; left: -24px; top: 16px; width: 13px; height: 13px;
+    border-radius: 50%; background: var(--maroon); border: 2.5px solid var(--gold-bright);
+  }
+  .tl-yr { font-size: 12px; font-weight: 800; color: var(--maroon-deep); background: var(--gold-pale); border: 1px solid var(--gold); display: inline-block; padding: 1px 9px; border-radius: 6px; margin-bottom: 4px; }
+  .tl-title { font-family: 'Noto Serif Devanagari', serif; font-size: 14.5px; font-weight: 700; color: var(--maroon); }
+  .tl-desc { font-size: 13px; color: #4A3628; margin-top: 3px; line-height: 1.65; }
+
+  /* ============ FOOTER ============ */
+  .footer {
+    margin-top: 26px; padding: 18px 20px;
+    background: linear-gradient(180deg, #321311 0%, #1B0D0C 100%);
+    color: #EADBC0; border-radius: var(--radius); font-size: 12.6px;
+    border-top: 3px double var(--gold-bright); text-align: center;
+  }
+  .footer strong { color: var(--gold-bright); }
+
+  /* ============ MOBILE ============ */
+  @media (max-width: 1020px) {
+    .quote-grid, .story-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  @media (max-width: 780px) {
+    .kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; }
+    .kpi-grid .kpi:last-child { grid-column: span 2; }
+  }
+  @media (max-width: 680px) {
+    .wrap { padding: 0 10px 30px; }
+    .hero { padding: 20px 11px 18px; }
+    .hero-frame { padding: 14px 12px; }
+    .hero h1 { font-size: 23px; overflow-wrap: anywhere; }
+    .card { padding: 14px; }
+    .prose { font-size: 14px; }
+    .controls { flex-direction: column; align-items: stretch; }
+    .ctrl-search, .ctrl-sel { width: 100%; max-width: 100%; flex: 1 1 auto; }
+    .two-col, .branch-grid, .quote-grid, .story-grid, .inam-grid, .mini-branch-grid { grid-template-columns: minmax(0, 1fr); }
+    .tab-btn { font-size: 12.2px; padding: 8px 11px; }
+  }
+</style>
+
+<style id="ss-wrapper-style">
+  /* Distinct Subpage Indigo-Brass Theme for wrapper & accent harmony */
+  body { background: #EDF2F6 !important; color: #1B2733 !important; }
+  .ss-nav { position: sticky; top: 0; z-index: 200; background: linear-gradient(180deg, #0B1928 0%, #16324B 100%); border-bottom: 2.5px solid #C49345; box-shadow: 0 4px 18px rgba(10,18,28,0.3); font-family: 'Noto Sans Devanagari', sans-serif; }
+  .ss-nav-inner { max-width: 1320px; margin: 0 auto; padding: 8px 16px; display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+  .ss-brand { display: flex; align-items: center; gap: 9px; text-decoration: none; color: #FFF5D8; }
+  .ss-brand-badge { width: 34px; height: 34px; border-radius: 50%; border: 1.5px solid #E8C984; background: #183B58; display: flex; align-items: center; justify-content: center; font-size: 16px; }
+  .ss-brand strong { font-family: 'Noto Serif Devanagari', serif; font-size: 17.5px; font-weight: 700; color: #FFF5D8; display: block; line-height: 1.2; }
+  .ss-brand small { font-size: 10px; color: #E8C984; display: block; }
+  .ss-links { display: flex; gap: 5px; flex-wrap: wrap; align-items: center; }
+  .ss-link { color: #F4E9CE; text-decoration: none; font-size: 12.5px; font-weight: 700; padding: 6px 10px; border-radius: 7px; white-space: nowrap; }
+  .ss-link:hover { background: rgba(232,201,132,0.16); color: #FFFFFF; }
+  .ss-link.active { background: linear-gradient(180deg, #E8C984 0%, #C49345 100%); color: #0D1F30; }
+  .ss-menu-btn { display: none; background: transparent; border: 1px solid #C49345; color: #FFF5D8; border-radius: 8px; padding: 5px 9px; font-size: 17px; cursor: pointer; }
+  .ss-breadcrumb { background: #DFE7EE; border-bottom: 1px solid #C6D1DC; font-size: 12px; color: #4E6070; padding: 6px 16px; font-family: 'Noto Sans Devanagari', sans-serif; }
+  .ss-breadcrumb-inner { max-width: 1320px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; }
+  .ss-breadcrumb a { color: #183B58; font-weight: 700; text-decoration: none; }
+  .ss-chip-link { font-size: 11px; padding: 2px 9px; border-radius: 999px; background: #FFFFFF; border: 1px solid #C6D1DC; color: #183B58; text-decoration: none; font-weight: 700; }
+  .hero { background: linear-gradient(150deg, #0B1A2A 0%, #1B3D5A 55%, #10273B 100%) !important; border-top-color: #C49345 !important; border-bottom-color: #E8C984 !important; }
+  .hero h1, .kpi-val, .brand-serif { font-family: 'Noto Serif Devanagari', serif !important; font-weight: 700 !important; }
+  .tabs-bar { top: 56px !important; border-bottom-color: #C49345 !important; }
+  .tab-btn.active { background: #183B58 !important; color: #E8C984 !important; }
+  thead th { background: linear-gradient(180deg, #1C405E 0%, #112A3E 100%) !important; }
+  .card, .kpi { border-color: #C6D1DC !important; }
+</style>
+
+</head>
+<body class="ss-subpage">
+
+<nav class="ss-nav" aria-label="मुख्य नेव्हिगेशन">
+  <div class="ss-nav-inner">
+    <a class="ss-brand" href="../index.html">
+      <span class="ss-brand-badge">🚩</span>
+      <span class="ss-brand-text"><strong>स्वराज्याचे शिलेदार</strong><small>सरदार घराणे अभिलेख</small></span>
+    </a>
+    <button class="ss-menu-btn" type="button" aria-label="मेनू उघडा">☰</button>
+    <div class="ss-links">
+      <a class="ss-link" href="../index.html">मुख्य पृष्ठ</a>
+      <a class="ss-link active" href="../index.html#gharanes">सर्व घराणी (११६)</a>
+      <a class="ss-link" href="../books.html">संदर्भ ग्रंथ</a>
+      <a class="ss-link" href="../sources.html">दप्तर व मोडी</a>
+    </div>
+  </div>
+</nav>
+<div class="ss-breadcrumb">
+  <div class="ss-breadcrumb-inner">
+    <div><a href="../index.html">स्वराज्याचे शिलेदार</a> / <strong>क्रम #७१ • करंजावणे देशमुख</strong></div>
+    <div><a class="ss-chip-link" href="../index.html#gharanes">← सर्व ११६ घराणी</a></div>
+  </div>
+</div>
+
+
+<header class="hero">
+  <div class="hero-frame">
+    <!-- Symbolic heritage emblem honoring the authentic 'निशाणी नांगर' seal attested in historical documents -->
+    <div class="crest-wrap" aria-hidden="true">
+      <svg viewBox="0 0 80 80" width="72" height="72" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="gGold" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#F5DC93"/>
+            <stop offset="50%" stop-color="#C89B3C"/>
+            <stop offset="100%" stop-color="#9A6B16"/>
+          </linearGradient>
+        </defs>
+        <circle cx="40" cy="40" r="37" fill="#3B1412" stroke="url(#gGold)" stroke-width="2.2"/>
+        <circle cx="40" cy="40" r="32" fill="none" stroke="url(#gGold)" stroke-width="1" stroke-dasharray="2.5 2.5"/>
+        <!-- Octagram / Maratha heritage star motif -->
+        <rect x="21" y="21" width="38" height="38" rx="2" fill="none" stroke="url(#gGold)" stroke-width="1.3" opacity="0.65"/>
+        <rect x="21" y="21" width="38" height="38" rx="2" fill="none" stroke="url(#gGold)" stroke-width="1.3" opacity="0.65" transform="rotate(45 40 40)"/>
+        <!-- Symbolic Plough ('निशाणी नांगर') motif -->
+        <path d="M27 50 Q41 48 53 33 M40 24 L40 49 M29 50 L25 56 M40 26 L54 24" fill="none" stroke="#F8E4A6" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="40" cy="24" r="2.2" fill="#F8E4A6"/>
+      </svg>
+    </div>
+    <span class="hero-pill">कर्यात मावळ • परगणे पुणे • ऐतिहासिक इनाम व वतन अभिलेख (इ.स. १६६८–१८९८)</span>
+    <h1>करंजावणे सरदार देशमुख घराणे</h1>
+    <p class="hero-tagline">‘भालेराव’ आणि ‘अढळराव (अदलराऊ)’ शाखांची २२८ वर्षांची प्रामाणिक ऐतिहासिक गौरवगाथा</p>
+    <div class="hero-rule"><span></span><i>✦ ◆ ✦</i><span></span></div>
+    <p class="hero-sub">छत्रपती शिवाजी महाराज, छत्रपती राजाराम महाराज, महाराणी ताराबाई, छत्रपती शाहू महाराज व पेशवेकालीन दरबारातील एकनिष्ठ देशमुख घराणे — <strong>शाहू दप्तर, पेशवे दप्तर (SPD), ताराबाईकालीन कागदपत्रे, वैद्य दप्तर, वडगाव खुर्द मोडी दप्तर</strong> आणि <strong>१८८८ ब्रिटिश वतन सनद क्र. ११४</strong> यांतील ४७ प्रामाणिक नोंदींवर आधारित संपूर्ण इतिहास.</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="kpi-grid" id="kpiStrip"></section>
+
+  <nav class="tabs-bar" role="tablist" aria-label="अभिलेख विभाग">
+    <button class="tab-btn active" data-tab="story" type="button">🏛️ ऐतिहासिक गौरवगाथा</button>
+    <button class="tab-btn" data-tab="records" type="button">संपूर्ण नोंदी <span class="cnt" id="cnt-records">0</span></button>
+    <button class="tab-btn" data-tab="analytics" type="button">सारांश व विश्लेषण</button>
+    <button class="tab-btn" data-tab="villages" type="button">गावे व हक्क <span class="cnt" id="cnt-villages">0</span></button>
+    <button class="tab-btn" data-tab="lineage" type="button">वंशावळ व कालखंड</button>
+    <button class="tab-btn" data-tab="archives" type="button">इतर दप्तर संदर्भ</button>
+  </nav>
+
+  <!-- TAB 0: RICH HISTORICAL NARRATIVE (DEFAULT LANDING PAGE) -->
+  <section class="panel active" id="panel-story">
+    <div class="card royal-border">
+      <h2 class="sec-title">📜 प्रस्तावना — कर्यात मावळचे अढळ देशमुख घराणे</h2>
+      <div class="prose">
+        <p class="dropcap">पुणे प्रांतातील सह्याद्रीच्या कुशीत वसलेला <strong>तर्फ कर्यात मावळ</strong> हा स्वराज्याच्या उभारणीपासूनच अत्यंत मोक्याचा व स्वाभिमानी प्रदेश राहिला. या अठरा गावांच्या (पुढील झडत्यांनुसार ५६ गावांच्या महालातील) देशमुखीचा मान <strong>करंजावणे (मूळ ऐतिहासिक लेखन: करजवणे / करंजवणे)</strong> आणि <strong>पायगुडे</strong> या दोन्ही प्राचीन घराण्यांकडे संयुक्तपणे चालत आला. ताराबाईकालीन कागदपत्रे (खंड १, पान ३१९) आणि पेशवे दप्तरातील महजरांमध्ये करंजावणे देशमुखांनी वापरलेली <strong>‘निशाणी नांगर’</strong> ही राजस मुद्रा त्यांच्या मातीशी असलेल्या अखंड नात्याची व वतनदारी अधिकाराची जिवंत साक्ष देते.</p>
+        <p>या पोर्टलवरील प्रत्येक ओळ कोणत्याही दंतकथेवर किंवा अंदाजावर नव्हे, तर <strong>इ.स. १६६८ ते १८९८</strong> या २२८ वर्षांच्या काळातील <strong>४७ ऐतिहासिक नोंदी आणि ९१ मूळ कागद/प्रतींच्या</strong> प्रत्यक्ष अभ्यासावर आधारित आहे. यात <strong>छत्रपती शिवाजी महाराज</strong>, <strong>छत्रपती राजाराम महाराज</strong>, <strong>महाराणी ताराबाई</strong>, <strong>छत्रपती शाहू महाराज</strong>, <strong>भोरचे चिमणाजी नारायण सचिव</strong>, <strong>पेशवे माधवराव बल्लाळ</strong> आणि <strong>इनाम कमिशन ते १८८८ ची ब्रिटिश वतन सनद क्र. ११४</strong> अशा अखंड पुराव्यांची मांडणी केली आहे.</p>
+      </div>
+      <div class="mini-branch-grid">
+        <div class="mini-branch"><strong>⚔️ भालेराव शाखा (निशाणी नांगर)</strong>जैतजी करजवणे → खंडोजी बिन जैतजी करजवणे भालेराव → धोंडजी व बहिरजी नाईक करंजवणे</div>
+        <div class="mini-branch adhal"><strong>🛡️ अढळराव / अदलराऊ शाखा (निशाणी नांगर)</strong>सूर्याजी करंजवणे → विसाजी बिन सूर्याजी → रखमाजी बिन विसाजी करजवणे अढळराव → सुभानजी बिन रखमाजी करजवणे अदलराऊ</div>
+      </div>
+      <div class="jump-row">
+        <button class="btn-royal" data-jump="records" type="button">📜 सर्व ४७ ऐतिहासिक नोंदी पहा</button>
+        <button class="btn-royal outline" data-jump="lineage" type="button">⚔️ भालेराव व अढळराव वंशावळ</button>
+        <button class="btn-royal outline" data-jump="villages" type="button">🗺️ २८ गावे व इनाम हक्क</button>
+      </div>
+    </div>
+
+    <!-- PRIMARY SOURCE VERBATIM QUOTES -->
+    <div class="card">
+      <h2 class="sec-title">✒️ अस्सल ऐतिहासिक दस्तऐवजांतील सुवर्ण उतारे</h2>
+      <p class="lead">मूळ मराठी–मोडी व छापील ऐतिहासिक ग्रंथांमधून जसेच्या तसे घेतलेले करंजावणे घराण्याचे थेट उल्लेख.</p>
+      <div class="quote-grid">
+        <div class="quote-card">
+          <div class="quote-mark">“</div>
+          <div class="quote-text">अज रख्तखानें राजश्री सिवाजी राजे साहेब दामदौलतहूं ताा पांयगुडे व करजवणे देसमुख व मोकदम व कुलकर्णी व रयां कर्याती मावल परगणे पुणा...</div>
+          <div class="quote-src">छत्रपती शिवाजी महाराज सनद • पेशवे दप्तर (SPD No. 185, एजंट रु. १९)</div>
+        </div>
+        <div class="quote-card">
+          <div class="quote-mark">“</div>
+          <div class="quote-text">खंडोजी बिन जैतजी करजवणे भालेराव देशमुख तर्फ मजकूर (निशाणी नांगर) &nbsp;•&nbsp; रखमाजी बिन विसाजी करजवणे अढळराव देशमुख तर्फ मजकूर (निशाणी नांगर)</div>
+          <div class="quote-src">ताराबाईकालीन कागदपत्रे, खंड १, पान ३१९ — दोन्ही शाखा व बिरुदांचा अस्सल पुरावा</div>
+        </div>
+        <div class="quote-card">
+          <div class="quote-mark">“</div>
+          <div class="quote-text">क्षत्रिय कुलावतंस श्री राजाराम छत्रपती याणी विसाजी बीन सूर्याजी करंजवणे... कर्नाटकातही सेवा एकनिष्ठपणे केली सबब नूतन इनाम मौजे वडगाव खुर्द देहे १ येक कुलबाब कुलकानू वंशपरंपरेने...</div>
+          <div class="quote-src">छ. राजाराम महाराज वृत्तीपत्र • राज्याभिषेक शके १८ (इ.स. १६९१)</div>
+        </div>
+        <div class="quote-card">
+          <div class="quote-mark">“</div>
+          <div class="quote-text">१०० बहिरजी करजवणे देशमुख कर्यात मावळे मिती माघ सुध ८ व्याज दरमाहे दरसदे शा २. (सदरहू खत श्रावण क्रोधन दिल्हे)</div>
+          <div class="quote-src">वैद्य दप्तरांतून निवडलेले कागद • पत्र क्र. २७ (इ.स. १७४४, शके १६६६)</div>
+        </div>
+        <div class="quote-card">
+          <div class="quote-mark">“</div>
+          <div class="quote-text">वतनाचे नाव: देशमुख करंजवणे तर्फ कर्यात मावल — जमिनीचा आकार ३९६-११ + नक्त नेमणूक २९६-५ = येकूण साहसे त्र्याणव रुपये (₹६९३) असेत.</div>
+          <div class="quote-src">१८८८ ब्रिटिश वतन सेटलमेंट सनद क्र. ११४ • कलेक्टर आल्फ्रेड कीसर, पुणे</div>
+        </div>
+        <div class="quote-card">
+          <div class="quote-mark">“</div>
+          <div class="quote-text">तेवख्ती हमराहा देसमुखानी करजवणे व पायेगुडे कर्याती मावल व मोरो विठल व रामचंद्र बावाजी देसपाडिये होनप... सिरपाव व कौल सरफराजी जाली.</div>
+          <div class="quote-src">तुळापूर महजर (३० सप्टें. १६८९) • पेशवे दप्तर (SPD No. 47 व 185)</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 6 CHAPTER HISTORICAL SAGA -->
+    <div class="card">
+      <h2 class="sec-title">📖 २२८ वर्षांचा ऐतिहासिक प्रवास — सहा सुवर्ण टप्पे</h2>
+      <p class="lead">शिवकाळापासून ब्रिटिश वतन सेटलमेंट व पुणे जिल्हा इनामदार यादीपर्यंतच्या प्रत्येक कालखंडाचा प्रामाणिक सारांश.</p>
+      <div class="story-grid">
+        <article class="story-card">
+          <span class="story-era">टप्पा १ • इ.स. १६६८–१६७०</span>
+          <h3>शिवकाळ व कोंढाण्याची साक्ष</h3>
+          <p>स्वराज्यात कर्यात मावळचे देशमुख म्हणून करंजावणे घराण्याचा मान अबाधित होता. छत्रपती शिवाजी महाराजांच्या पत्रातून <strong>सूर्याजी करंजवणे देशमुख</strong> यांना <strong>मौजे शिवणे</strong> येथे इनाम (२५ टके — एका नकलेत अंकी ‘२७’ छापले आहे) दिल्याची नोंद मिळते. एप्रिल <strong>१६६८</strong> (शके १५९०, कीलकनाम संवत्सर, वैशाख शु. १ — छापील SPD प्रतीत मुद्रणदोषाने ‘शके १५९७’) मध्ये किल्ले कोंढाणा येथे किल्लेदार उदेभान राठौडीसमोर आपाजी लांडे यांचे कबुलीपत्र होताना <strong>जैतजी करजवणे देशमुख</strong> हे मुख्य <em>गोही</em> (साक्षीदार) होते. <em>(उदयभान राठोड ४ फेब्रुवारी १६७० च्या लढाईत मारला गेल्याने व कीलक संवत्सर शके १५९० शी जुळत असल्याने खरे वर्ष १६६८ आहे.)</em></p>
+          <div class="story-foot">स्रोत: पेशवे दप्तर SPD No. 185 • ऐतिहासिक पुस्तिका नकल</div>
+        </article>
+        <article class="story-card">
+          <span class="story-era">टप्पा २ • इ.स. १६८९</span>
+          <h3>तुळापूर दरबार व शितोळ्यांविरुद्ध लढा</h3>
+          <p>इ.स. १६८९ मध्ये भीमा काठी तुळापूर छावणीत होनप विरुद्ध लांडे वादाचा निवाडा होताना करजवणे व पायगुडे देशमुखांना <strong>सिरपाव व कौल सरफराजी</strong> मिळाली. त्याच वर्षी १८ नोव्हेंबर १६८९ रोजी शितोळ्यांविरुद्धच्या देशमुखी वादासाठी <strong>जैतजी करजवणे</strong> व <strong>परसोजी आणि तुलाजी करजवणे</strong> यांनी दुर्गाजी पायगुडेंसह ₹३,२०० चे कर्जखत केले; त्यात <strong>देउजी पाटील (भुकुम)</strong> व <strong>क्रुष्णाजी पाटील (सूस)</strong> हे जामीन राहिले.</p>
+          <div class="story-foot">स्रोत: पेशवे दप्तर SPD No. 47, 48 व 185 (जमाव रु. ४७)</div>
+        </article>
+        <article class="story-card">
+          <span class="story-era">टप्पा ३ • इ.स. १६९१</span>
+          <h3>कर्नाटक सेवा व वडगाव खुर्द इनाम</h3>
+          <p>स्वराज्याच्या कठीण काळात जिंजी–कर्नाटक मोहिमेत दाखवलेल्या अतुलनीय निष्ठेबद्दल <strong>छत्रपती राजाराम महाराजांनी</strong> राज्याभिषेक शके १८ (सप्टेंबर १६९१) रोजी <strong>विसाजी बिन सूर्याजी करंजवणे</strong> यांना <strong>मौजे वडगाव खुर्द</strong> हे संपूर्ण गाव <em>कुलबाब कुलकानू जल-तरु-पाषाण निधीनिक्षेपासह</em> वंशपरंपरागत नूतन इनाम म्हणून प्रदान केले. त्यावर <strong>राजमुद्रा, सिका प्रधान आणि सिका प्रतिनिधी</strong> या तिन्ही मुद्रा उमटल्या आहेत.</p>
+          <div class="story-foot">स्रोत: पुणे पुरालेखागार मूळ मोडी सनद • वडगाव खुर्द संकलन</div>
+        </article>
+        <article class="story-card">
+          <span class="story-era">टप्पा ४ • इ.स. १७०६–१७१७</span>
+          <h3>महाराणी ताराबाई व दोन्ही शाखांची बिरुदे</h3>
+          <p>राजशक ३३ (१७०६–०७) पासून महाराणी ताराबाईंना वडगाव खुर्दच्या इसाफत गावाबद्दल दरसाल ₹१७४ (₹१५० दिवाळी वोवाळणी + ₹२४ नजर) देऊन घराण्याने वतन जपले. <strong>ताराबाईकालीन कागदपत्रे (पा. ३१९)</strong>, <strong>१७१२ चा पंचायत महजर (SPD 111)</strong> व <strong>१७१७ चा नांदेड महजर (SPD 187)</strong> या तिन्ही पुराव्यांमधून <strong>खंडोजी बिन जैतजी भालेराव</strong>, <strong>रखमाजी बिन विसाजी अढळराव</strong> आणि <strong>सुभानजी बिन रखमाजी अदलराऊ</strong> यांची नावे व बिरुदे सिद्ध झाली आहेत.</p>
+          <div class="story-foot">स्रोत: ताराबाईकालीन खंड १ • SPD No. 111 व 187</div>
+        </article>
+        <article class="story-card">
+          <span class="story-era">टप्पा ५ • इ.स. १७३९–१७६४</span>
+          <h3>धोंडजी व बहिरजी — सवा चावर नूतन इनाम</h3>
+          <p>खंडोजींचे पुत्र <strong>धोंडजी</strong> व <strong>बहिरजी नाईक करंजवणे</strong> यांचा उल्लेख <strong>शाहू दप्तरात (५९२३–२५, १२२८७–८८; तसेच ‘करंजवणी’ ह्यांचा भुगाव पाटिलकी संदर्भ क्र. ५७०१३)</strong>, <strong>वैद्य दप्तरात (१७४४, पत्र २७)</strong> व <strong>चिमणाजी नारायण सचिवांच्या सनदांत (१७३९ व १७४५)</strong> येतो. १७४५–४६ मध्ये सचिवांनी बहिरजी यांना खांबगाव, वडदरे, किन्हई, नांदे आणि बावधन–भूगाव सीवेवर एकूण <strong>सवा चावर</strong> नूतन इनाम दिले; तर १७६३ मध्ये <strong>पेशवे माधवराव बल्लाळ</strong> यांनी बावधन इनामात हस्तक्षेप न करण्याचा आदेश काढला.</p>
+          <div class="story-foot">स्रोत: शाहू दप्तर • वैद्य दप्तर • सचिव सनदा • माधवराव पेशवे पत्र</div>
+        </article>
+        <article class="story-card">
+          <span class="story-era">टप्पा ६ • इ.स. १७९२–१८९८</span>
+          <h3>ताळेबंद, इनाम कमिशन व १८८८ ची सनद</h3>
+          <p>१७९२–१८१४ च्या ५६ गावांच्या झडत्यांमध्ये वडगाव खुर्दची इसाफत कायम दिसते. १८०२–०३ च्या होळकर दंग्यात गोविंदराव बापूजीराव मूळ सनदेसह काशीस जाऊन गत झाले; तरीही <strong>हुकूम क्र. १२७ (१८३०)</strong> ने वडगाव खुर्द इसाफत बहाल झाली. १८४८–४९ च्या हिशेबात निव्वळ उत्पन्न <strong>₹३४६-२-५</strong> ठरले. अखेरीस <strong>१८८८ च्या ब्रिटिश सनद क्र. ११४</strong> ने संपूर्ण वतन (<strong>₹६९३</strong>) वंशपरंपरागत मान्य केले व पुणे जिल्हा इनामदार यादीत (हवेली #४४) <strong>यशवंतराव बाजीराव करंजांवणे</strong> यांची नोंद झाली.</p>
+          <div class="story-foot">स्रोत: वडगाव खुर्द संकलन • सनद क्र. ११४ • पुणे इनामदार यादी</div>
+        </article>
+      </div>
+    </div>
+
+    <!-- INAM & WATAN GLIMPSE STRIP -->
+    <div class="card royal-border">
+      <h2 class="sec-title">👑 ऐतिहासिक वतन व इनाम विस्ताराची झलक (१८८८ सनद क्र. ११४ नुसार)</h2>
+      <p class="lead">मूळ १८८८ मोडी सनद आणि ८ प्रमाणित पुणे पुरालेखागार रजिस्टरांची पै-पै गणिती पडताळणी (१ रु. = १६ आणे = १९२ पै).</p>
+      <div class="inam-grid">
+        <div class="inam-tile">
+          <div class="num">१ संपूर्ण गाव</div>
+          <h4>मौजे वडगाव खुर्द (इसाफत)</h4>
+          <p>१६९१ मध्ये छत्रपती राजाराम महाराजांनी दिलेले संपूर्ण इसाफत इनाम गाव. १८८८ सनदेतील ढोबळ आकार ₹६५३ (निव्वळ इसाफत ₹२२३-११-०; चाकरी जोडी वजा ₹१५३-१३-०).</p>
+        </div>
+        <div class="inam-tile">
+          <div class="num">२४०A १९g</div>
+          <h4>७ गावे / १८ सर्व्हे नं. इनाम जमीन</h4>
+          <p>नांदे, बावधन खुर्द, भुकुम, खामगाव मावळ, किरकटवाडी, शिवणे व वडदरे या ७ गावांतील वतनी जमिनी (आकार ₹१८६-९-०, जुनी जुडी ₹१३-९-०, निव्वळ ₹१७३-०-०).</p>
+        </div>
+        <div class="inam-tile">
+          <div class="num">₹ २९६-५-०</div>
+          <h4>१६ गावांतील नक्त हक</h4>
+          <p>खालसा (१० गावे: ₹१५०-१-०) व दुमाला (६ गावे: ₹१४६-४-०) — <strong>भूगाव, अहिरे, वडगाव खुर्द, भुकुम, खामगाव, भरे, नांदे, किन्हई, शिवणे, वडदरे, किरकटवाडी, बावधन खुर्द, सिरगाव, गोडुंबरे, गहुंजे व हिंगणे खुर्द.</strong></p>
+        </div>
+        <div class="inam-tile">
+          <div class="num">₹ ६९३-०-०</div>
+          <h4>एकूण वतन (‘साहसे त्र्याणव रुपये’)</h4>
+          <p>पूर्वीच्या मराठी लिप्यंतरणात मोडी ‘९’ चे ‘१’ वाचल्याने ‘६१३’ अशी चूक झाली होती; मूळ मोडीवरून अचूक ₹६९३ सिद्ध. १८७४ कालवा कपातीनंतर (₹५-१३) अंतिम वार्षिक देय जुडी ₹३७४-१२-०.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="closing-seal">
+      <div class="seal-orn">✦ ◆ ✦</div>
+      <p><strong>दंतकथा नव्हे — तर मूळ सनदा, महजर, शाहू दप्तर, पेशवे दप्तर आणि वैद्य दप्तरातील अस्सल शाईने लिहिलेला हा इतिहास</strong> प्रत्येक मावळवासियासाठी आणि महाराष्ट्राच्या वतनदारी परंपरेसाठी अमूल्य ऐतिहासिक ठेवा आहे. अद्ययावत पुराव्यांतील प्रत्येक नोंद व गाव वरील टॅबमधून सविस्तर शोधता येते.</p>
+    </div>
+  </section>
+
+  <!-- TAB 1: MASTER RECORDS -->
+  <section class="panel" id="panel-records">
+    <div class="card">
+      <h2 class="sec-title">📜 ऐतिहासिक इनाम व वतन नोंदींचा शोधण्यायोग्य मास्टर तक्ता</h2>
+      <p class="lead">नाव (धोंडजी, बहिरजी, जैतजी, खंडोजी, रखमाजी, विसाजी, सूर्याजी, बाजीराव, यशवंतराव), गाव, बिरुद (भालेराव / अढळराव), कागद क्रमांक किंवा सालाने थेट शोधा.</p>
+      <div class="controls">
+        <input class="ctrl-search" id="searchRecords" type="search" placeholder="उदा. भालेराव, अढळराव, वडगाव खुर्द, १७४४, राजाराम, ६९३, ५९२३...">
+        <select class="ctrl-sel" id="filterSource"><option value="">सर्व स्रोत संग्रह</option></select>
+        <select class="ctrl-sel" id="filterEra"><option value="">सर्व कालखंड (युगे)</option></select>
+        <select class="ctrl-sel" id="filterCat"><option value="">सर्व नोंद वर्ग</option></select>
+        <button class="btn-sm" id="sortYearBtn" type="button" data-dir="asc">वर्ष: चढता क्रम ↑</button>
+        <button class="btn-sm" id="resetFilters" type="button">रीसेट</button>
+      </div>
+      <div class="res-count" id="recordsCount"></div>
+      <div class="tbl-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th class="tc">#</th>
+              <th>स्रोत व संदर्भ</th>
+              <th>वर्ष / दिनांक</th>
+              <th>दस्तऐवज प्रकार / हक्क</th>
+              <th>व्यक्ती / शाखा</th>
+              <th>नोंद वर्ग</th>
+              <th>गावे</th>
+              <th>मुख्य आशय व टीप</th>
+              <th class="tc">संदर्भ / लिंक</th>
+            </tr>
+          </thead>
+          <tbody id="tbodyRecords"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- TAB 2: ANALYTICS -->
+  <section class="panel" id="panel-analytics">
+    <div class="two-col">
+      <div class="card">
+        <h2 class="sec-title">📚 स्रोत संग्रहनिहाय नोंदी</h2>
+        <p class="lead">शाहू दप्तर, पेशवे दप्तर, वडगाव मोडी संकलन, पत्रव्यवहार आणि १८८८ सनद यांतील नोंदींचे प्रमाण.</p>
+        <div id="chartSources"></div>
+      </div>
+      <div class="card">
+        <h2 class="sec-title">⏳ कालखंड (युग) निहाय विस्तार</h2>
+        <p class="lead">इ.स. १६६८ ते १८९८ या २३० वर्षांच्या ऐतिहासिक इनाम व वतन पुराव्यांची मांडणी.</p>
+        <div id="chartEras"></div>
+        <hr style="border:none;border-top:1px solid var(--line-soft);margin:16px 0;">
+        <h2 class="sec-title">🎯 नोंद वर्ग विभाजन</h2>
+        <div id="chartCats"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TAB 3: VILLAGES -->
+  <section class="panel" id="panel-villages">
+    <div class="card">
+      <h2 class="sec-title">🗺️ करंजावणे देशमुख व कर्यात मावळ संबंधित ऐतिहासिक गावे व हक्क</h2>
+      <p class="lead">कोणत्या गावात कोणते इनाम, इसाफत, वतनी जमीन व नक्त हक ऐतिहासिक पुराव्यांनी सिद्ध आहेत याची एकत्रित यादी (१ इसाफत गाव + ७ जमीन गावे + १६ नक्त हक + इतर संदर्भ).</p>
+      <div class="controls">
+        <input class="ctrl-search" id="searchVillages" type="search" placeholder="गावाचे नाव किंवा ऐतिहासिक स्रोत शोधा...">
+      </div>
+      <div class="tbl-wrap"><table><thead><tr><th class="tc">#</th><th>गावाचे नाव</th><th>तर्फ / तालुका</th><th>हक्काचा प्रकार</th><th class="tc">१८८८ सर्व्हे नं.</th><th class="tc">इनाम क्षेत्र</th><th class="tc">नक्त हक (रु.)</th><th>प्रमुख ऐतिहासिक स्रोत</th><th>तपशील / टीप</th></tr></thead><tbody id="tbodyVillages"></tbody></table></div>
+    </div>
+  </section>
+
+  <!-- TAB 4: LINEAGE & TIMELINE -->
+  <section class="panel" id="panel-lineage">
+    <div class="notice"><strong>प्रामाणिकपणा नियम:</strong> येथे केवळ प्रत्यक्ष ऐतिहासिक दस्तऐवजांमध्ये सिद्ध झालेलेच नातेसंबंध आणि इनाम-वतन कालखंड दाखवले आहेत. कोणतीही अंदाजाने जोडणी केलेली नाही.</div>
+    <div class="branch-grid">
+      <div class="branch-card">
+        <h3>⚔️ भालेराव शाखा (कर्यात मावळ — निशाणी नांगर)</h3>
+        <div class="gen-node"><strong>जैतजी करजवणे देशमुख</strong><br><small>१६६८ (कोंढाणा गोही, SPD 185; छापील १५९७*) • १६८९ (तुळापूर, SPD 48)</small></div>
+        <div class="gen-arrow">↓</div>
+        <div class="gen-node"><strong>खंडोजी बिन जैतजी करजवणे भालेराव</strong><br><small>ताराबाईकालीन पा. ३१९ • १७१२ (SPD 111) • १७१७ (SPD 187)</small></div>
+        <div class="gen-arrow">↓</div>
+        <div class="gen-node"><strong>धोंडजी व बहिरजी — दोघेही खंडोजीचे पुत्र</strong> (१७१०–१७६४)<br><small><strong>धोंडजी:</strong> शाहू दप्तर ५९२३–२५, १२२८७–८८ • १७३९ सचिव सनद • १७६३ माधवराव पेशवे पत्र<br><strong>बहिरजी:</strong> १७४४ वैद्य दप्तर पत्र २७ • १७४५ सचिव सनद (सवा चावर!) • १७६३ माधवराव पेशवे पत्र</small></div>
+      </div>
+      <div class="branch-card adhal">
+        <h3>🛡️ अढळराव / अदलराऊ शाखा (वडगाव खुर्द व शिवणे)</h3>
+        <div class="gen-node"><strong>सूर्याजी करंजवणे देशमुख</strong><br><small>शिवाजी महाराज पत्र (मौजे शिवणे इनाम २५/२७ टके)</small></div>
+        <div class="gen-arrow">↓</div>
+        <div class="gen-node"><strong>विसाजी बिन सूर्याजी करंजवणे</strong><br><small>१६९१ छ. राजाराम मूळ मोडी सनद — मौजे वडगाव खुर्द (कर्नाटक सेवा!)</small></div>
+        <div class="gen-arrow">↓</div>
+        <div class="gen-node"><strong>रखमाजी बिन विसाजी करजवणे अढळराव</strong><br><small>ताराबाईकालीन पा. ३१९ ('अढळराव') • १७१२ महजर (SPD 111)</small></div>
+        <div class="gen-arrow">↓</div>
+        <div class="gen-node"><strong>सुभानजी बिन रखमाजी करजवणे अदलराऊ</strong><br><small>१७१७ नांदेड महजर (SPD 187) • १८२२/१८३७ वंशावळीतील मुख्य दुवा</small></div>
+      </div>
+      <div class="branch-card other">
+        <h3>📜 १८ वे–१९ वे शतक (इनाम कमिशन व ब्रिटिश सनद)</h3>
+        <div class="gen-node"><strong>१८०२–१८५४ वडगाव खुर्द व भूगाव</strong><br><small>गोविंदराव बापूजीराव (१८०२–०३ काशी), त्रिंबकराव बाबूराव, माधवराव द्वारकोजीराव, बाजीराव बाबूराव धोंडजीराव (१८५३–५४ दफ्तर ५१७)</small></div>
+        <div class="gen-node"><strong>१८८८ सनद धारक</strong><br><small><strong>जयाजी आपाजी करंजवणे देशमुख</strong> (वतन सेटलमेंट रजि. क्र. ११४, एकूण वतन ₹६९३)</small></div>
+        <div class="gen-node"><strong>पुणे जिल्हा इनामदार यादी (ता. हवेली #४४)</strong><br><small><strong>यशवंतराव बाजीराव करंजांवणे</strong> (इनामदार — मौजे वडगाव खुर्द)</small></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2 class="sec-title">⏳ प्रमुख ऐतिहासिक कालरेषा (१६६८–१८९८)</h2>
+      <div class="timeline">
+        <div class="tl-item"><span class="tl-yr">~१६६८–१६७०</span><div class="tl-title">छत्रपती शिवाजी महाराज काळ — सनद व कोंढाणा साक्ष</div><div class="tl-desc">शिवणे इनाम पत्र (सूर्याजी), कोंढाणा किल्लेदार उदेभान राठौडीसमोर १६६८ गोही (जैतजी — शके १५९० कीलक; छापील SPD मध्ये १५९७ मुद्रणदोष), होनप देशकुलकर्ण सनद (पांयगुडे व करजवणे देशमुख).</div></div>
+        <div class="tl-item"><span class="tl-yr">१६८९</span><div class="tl-title">तुळापूर महजर व शितोळ्यांविरुद्ध देशमुखी लढा</div><div class="tl-desc">३० सप्टें. १६८९ कौल सरफराजी (SPD 47/185) व १८ नोव्हें. १६८९ ₹३,२०० कर्जखत (जैतजी, परसोजी व तुलाजी; भुकुम जामीन).</div></div>
+        <div class="tl-item"><span class="tl-yr">१६९१</span><div class="tl-title">छत्रपती राजाराम महाराज — मौजे वडगाव खुर्द इनाम सनद</div><div class="tl-desc">जिंजी/कर्नाटक सेवेतील निष्ठेबद्दल विसाजी बिन सूर्याजी करंजवणे यांना संपूर्ण वडगाव खुर्द गाव कुलबाब कुलकानू वंशपरंपरागत इनाम.</div></div>
+        <div class="tl-item"><span class="tl-yr">१७०६–१७१७</span><div class="tl-title">राणी ताराबाई, भालेराव–अढळराव बिरुदे व नांदेड महजर</div><div class="tl-desc">राजशक ३३ ताराबाई ₹१७४ वोवाळणी/नजर; ताराबाईकालीन पा. ३१९; १७१२ महजर (खंडोजी व रखमाजी); १७१७ नांदेड महजर (भालेराव + अदलराऊ).</div></div>
+        <div class="tl-item"><span class="tl-yr">१७३९–१७६४</span><div class="tl-title">धोंडजी व बहिरजी — शाहू दप्तर, वैद्य दप्तर, सचिव व पेशवे</div><div class="tl-desc">१७३९ सचिव सनद, १७४०–४९ शाहू दप्तर, १७४४ वैद्य दप्तर (पत्र २७), १७४५ सवा चावर इनाम (खांबगाव, वडदरे, किन्हई, नांदे, बावधन–भूगाव), १७६३ माधवराव पेशवे पत्र.</div></div>
+        <div class="tl-item"><span class="tl-yr">१७९२–१८१४</span><div class="tl-title">पेशवेकालीन झडत्या, अमृतराव बाग व होळकर दंगा</div><div class="tl-desc">५६ गावांचे ताळेबंद; अमृतराव पेशवे बाग (६ रुके); १८०२–०३ होळकर दंग्यात गोविंदराव मूळ सनदेसह काशीस जाऊन गत झाले; १८०३ दानपत्र.</div></div>
+        <div class="tl-item"><span class="tl-yr">१८२१–१८६०</span><div class="tl-title">ब्रिटिश चौकशी, हुकूम क्र. १२७ व इनाम कमिशन</div><div class="tl-desc">१८२१ शिवणे/बावधन पुरसीस; १८३० हुकूम क्र. १२७ ने वडगाव खुर्द इसाफत बहाल; १८४७ बावधन तक्ता; १८४८–४९ निव्वळ उत्पन्न ₹३४६-२-५; १८५३–५५ कॅ. कोपर कार्यवाही (दफ्तर क्र. ५१७).</div></div>
+        <div class="tl-item"><span class="tl-yr">१८८८</span><div class="tl-title">ब्रिटिश वतन सेटलमेंट सनद क्र. ११४ (₹६९३)</div><div class="tl-desc">आल्फ्रेड कीसर, कलेक्टर पुणे यांची कायम वंशपरंपरागत सनद (१ गाव + ७ जमीन गावे + १६ नक्त हक गावे; १८७४ कालवा कपातीनंतर अंतिम देय ₹३७४-१२-०).</div></div>
+        <div class="tl-item"><span class="tl-yr">~१८९०–१८९८</span><div class="tl-title">पुणे जिल्हा इनामदार यादी व लोकल बोर्ड नोंद</div><div class="tl-desc">ता. हवेली #४४ वडगाव खुर्दचे इनामदार म्हणून यशवंतराव बाजीराव करंजांवणे यांची नोंद व मामलेदार ता. हवेली यांची अधिकृत निवडणूक यादी.</div></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2 class="sec-title">⚠️ ऐतिहासिक स्रोतांमधील नोंदलेल्या तफावती (जशाच्या तशा!)</h2>
+      <div class="tbl-wrap"><table><thead><tr><th class="tc">#</th><th>विषय</th><th>स्रोत अ</th><th>स्रोत ब</th><th>अंदाजित कारण</th><th class="tc">स्थिती</th><th>शिफारस</th></tr></thead><tbody id="tbodyDisc"></tbody></table></div>
+    </div>
+  </section>
+
+  <!-- TAB 5: OTHER ARCHIVE REFERENCES -->
+  <section class="panel" id="panel-archives">
+    <div class="card">
+      <h2 class="sec-title">🏛️ इतर पुरालेखागार / पेशवे दप्तर / इनाम कमिशन / वैद्य दप्तर संदर्भ</h2>
+      <div class="tbl-wrap"><table><thead><tr><th class="tc">#</th><th>दप्तर / संग्रह</th><th class="tc">क्र.</th><th class="tc">साल</th><th class="tc">स्थिती</th><th>संदर्भ क्रमांक</th><th>तपशील</th></tr></thead><tbody id="tbodyOtherRefs"></tbody></table></div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div>✦ <strong>करंजावणे सरदार देशमुख ऐतिहासिक अभिलेख पोर्टल</strong> ✦<br>सर्व नोंदी प्राथमिक ऐतिहासिक पुराव्यांवर आधारित (इ.स. १६६८–१८९८).</div>
+  </footer>
+</main>
+
+<script id="archive-data" type="application/json">{"master_records": [{"id": 1, "source": "शाहू दप्तर खंड १", "ref": "पान 109 | दप्तर अंक ६ | पुडके क्र. १-अ", "doc_no": "५९२३, ५९२४, ५९२५ (३ कागद)", "period": "सु. ११४१, इ. स. १७४०-४१", "year": 1740, "docs": 3, "era": "शाहू–पेशवेकाल (१७००–१७९९)", "type": "वतनपत्रें", "person": "धोंडजी खंडोजी करंजवणे (मूळ छपाई: कर-जवणे)", "category": "थेट करंजवणे नोंद", "villages": "- (मूळ कागदात तपासणे)", "jurisdiction": "मावळ / पौडखोरे लगत (सह-वतनदार संदर्भावरून)", "status": "अर्ज बाकी (प्राधान्य १)", "summary": "धोंडजी खंडोजी कर-जवणे (५९२३-२५)\n[संदर्भ: वतनपत्रें— रुपाजी येसाजी, दादाजी रघुनाथ, सखो तुकाजी व नारो आपाजी देशकुलकर्णी, धोंडजी खंडोजी कर-जवणे (५९२३-२५); [मूळ स्कॅनवरून तपासलेले]]", "note": "मूळ स्कॅनवर ओळ तुटल्यामुळे 'कर-जवणे' असे छापले आहे; प्राधान्य १.", "url": "https://archive.org/details/1_20250719_20250719/page/n125/mode/2up?q=%E0%A4%A7%E0%A5%8B%E0%A4%82%E0%A4%A1%E0%A4%9C%E0%A5%80", "link_label": "पान 109 उघडा"}, {"id": 2, "source": "शाहू दप्तर खंड १", "ref": "पान 201 | दप्तर अंक १० | पुडके क्र. ७", "doc_no": "१२२८७, १२२८८ (२ कागद)", "period": "सु. ११११-११४९, इ. स. १७१०-१७४९", "year": 1710, "docs": 2, "era": "शाहू–पेशवेकाल (१७००–१७९९)", "type": "वतने", "person": "धोंडजी नाईक करंजवणे", "category": "थेट करंजवणे नोंद", "villages": "- (मूळ कागदात तपासणे)", "jurisdiction": "मावळ / पुणे प्रांत (सह-वतनदार संदर्भावरून)", "status": "अर्ज बाकी (प्राधान्य १)", "summary": "धोंडजी नाईक करंजवणे (२८७-८८)\n[संदर्भ: वतने— खंडोजी धावड (१२२६२); महादजी ठकार (२६४-६५); राणाई कृष्णाजी व संभाजी जाधव (२६८-७०); रखमाजी पोकळा (२७१-७२); धोंडजी नाईक करंजवणे (२८७-८८); बाबाजी कोढुलकर व गोनाजी पोफला (२८९-९६); [याच यादीत रूपाजी येसाजी आदटराऊ, दादाजी रघुनाथ, सखो तुकाजी व नारो आपाजी (३४३-४४) समाविष्ट — मूळ स्कॅनवरून तपासलेले]]", "note": "मूळ स्कॅन प्रतिमांवरून पडताळलेले (OCR त्रुटी दुरुस्त).", "url": "https://archive.org/details/1_20250719_20250719/page/n217/mode/2up?q=%E0%A4%95%E0%A4%B0%E0%A4%82%E0%A4%9C%E0%A4%B5%E0%A4%A3%E0%A5%87", "link_label": "पान 201 उघडा"}, {"id": 3, "source": "शाहू दप्तर खंड २", "ref": "पान 712 | दप्तर अंक ४१ | पुडके क्र. १", "doc_no": "५७०१३ (१ कागद)", "period": "सु. ११०८-११५०, इ. स. १७०७-०८ ते १७४९-५०", "year": 1707, "docs": 1, "era": "शाहू–पेशवेकाल (१७००–१७९९)", "type": "चिठ्ठ्या", "person": "करंजवणी (करंजवणे? — मूळ छपाई: करंजवणी)", "category": "थेट करंजवणे नोंद", "villages": "भुगाव (भूगाव)", "jurisdiction": "कर्यात मावळ, पुणे प्रांत", "status": "अर्ज बाकी (प्राधान्य १)", "summary": "करंजवणी ह्यानी भुगावची पाटिलकी घेतल्याच्या पत्राबद्दल (०१३)\n[संदर्भ: चिठ्ठ्या— ... येशवंतराव यास निगडेंची राजपत्रे देणेबद्दल (०१२); करंजवणी ह्यानी भुगावची पाटिलकी घेतल्याच्या पत्राबद्दल (०१३); पाटेगावची सनद मोकाश्याबाबतीविषयी (०१४); [टीप: OCR मधील 'ह्द्यानी' ही चूक स्कॅनवर 'ह्यानी' अशी अचूक नोंद. भुगाव हे कर्यात मावळातील गाव असून मूळ मोडी कागद ५७०१३ वरून आडनावाची खात्री करावी.]]", "note": "'करंजवणी' या उच्चाराची मूळ मोडी कागद ५७०१३ वरून खात्री आवश्यक.", "url": "https://archive.org/details/2_20250719_20250719_1144/page/n212/mode/2up?q=%E0%A4%95%E0%A4%B0%E0%A4%82%E0%A4%9C%E0%A4%B5%E0%A4%A3%E0%A5%80", "link_label": "पान 712 उघडा"}, {"id": 4, "source": "शाहू दप्तर खंड १", "ref": "पान 205 | दप्तर अंक १० | पुडके क्र. १०", "doc_no": "१२८७० (१ कागद)", "period": "सु. १०९६-११४९, इ. स. १६९५-१७४९", "year": 1695, "docs": 1, "era": "शिवकाल / राजारामकाल (१६००–१६९९)", "type": "वतने", "person": "देशमुख कर्यात मावल (करंजावणे / पायगुडे सह-देशमुखी)", "category": "संलग्न कर्यात मावळ देशमुख", "villages": "-", "jurisdiction": "कर्यात मावळ", "status": "अर्ज बाकी (प्राधान्य २)", "summary": "देशमुख कर्यात मावल (८७०) [आडनाव छापलेले नाही; मूळ कागद १२८७० तपासणे आवश्यक]\n[संदर्भ: ... देशमुख देशपांडे मुठेखोरे, मोसेखोर, कानदखोरे (८६७-६९); देशमुख कर्यात मावल (८७०); चिमाजी सावंत (८७१); विनाजी व गणेश नारायण धडफळे (८७२); ... देशमुख देशपांडे हिरडस मावळ (८७५); देशमुख देशपांडे पौडखोरे (८७७); [मूळ स्कॅनवरून तपासलेले]]", "note": "मूळ स्कॅन प्रतिमांवरून पडताळलेले (OCR त्रुटी दुरुस्त).", "url": "https://archive.org/details/1_20250719_20250719/page/n221/mode/2up?q=%E0%A4%95%E0%A4%B0%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%A4", "link_label": "पान 205 उघडा"}, {"id": 5, "source": "शाहू दप्तर खंड १", "ref": "पान 411 | दप्तर अंक २८ | पुडके क्र. ३", "doc_no": "३७४७७ (१ कागद)", "period": "सु. ११०८-११५०, इ. स. १७०७-१७५०", "year": 1707, "docs": 1, "era": "शाहू–पेशवेकाल (१७००–१७९९)", "type": "इनाम गावे", "person": "वडगांव येथील देशमुख व कुडिजे येथील देशमुख", "category": "संलग्न कर्यात मावळ देशमुख", "villages": "वडगांव खुर्द, कुडजे (कुडिजे)", "jurisdiction": "कर्यात मावळ", "status": "अर्ज बाकी (प्राधान्य २)", "summary": "वडगांव येथील देशमुख यास वडगांव खुर्द, कुडिजे येथील देशमुख यास कुडिजे (४७७) [आडनाव छापलेले नाही]\n[संदर्भ: इनाम गावे (चालू)— प्रतापजी सोमवंशी यास धाईरी (४७५, ५०८); वडगांव येथील देशमुख यास वडगांव खुर्द, कुडिजे येथील देशमुख यास कुडिजे (४७७); पिलाजी व दमाजी गायकवाड यांना भरे (४७८, ५१४); [OCR मधील 'कुडिजे येथील देशमुख यात हवि डले' हे स्कॅनवरून दुरुस्त!]]", "note": "मूळ स्कॅन प्रतिमांवरून पडताळलेले (OCR त्रुटी दुरुस्त).", "url": "https://archive.org/details/1_20250719_20250719/page/n427/mode/2up?q=%E0%A4%B5%E0%A4%A1%E0%A4%97%E0%A4%BE%E0%A4%82%E0%A4%B5", "link_label": "पान 411 उघडा"}, {"id": 6, "source": "शाहू दप्तर खंड १", "ref": "पान 411 | दप्तर अंक २८ | पुडके क्र. ३", "doc_no": "३७४८४, ३७५०३, ३७५२१ (३ कागद)", "period": "सु. ११०८-११५०, इ. स. १७०७-१७५०", "year": 1707, "docs": 3, "era": "शाहू–पेशवेकाल (१७००–१७९९)", "type": "इनाम गावे", "person": "कर्यात मावळ येथील देशमुख (करंजावणे / पायगुडे सह-देशमुखी)", "category": "संलग्न कर्यात मावळ देशमुख", "villages": "वडगांव खुर्द, कुडजे, लवले", "jurisdiction": "कर्यात मावळ", "status": "अर्ज बाकी (प्राधान्य २)", "summary": "कर्यात मावळ येथील देशमुख यास वडगांव खुर्द (४८४, ५२१); कुडजे (४८४, ५०३) व लवले (४८४)\n[संदर्भ: इनाम गावे (चालू)— ... किरकवाडी येथील देशपांडे यास किरकवाडी (४८२); कर्यात मावळ येथील देशमुख यास वडगांव खुर्द (४८४, ५२१); कुडजे (४८४, ५०३) व लवले (४८४); वालाबाई दाभाडे हिला बामणे (४८८-अ); [ऐतिहासिकदृष्ट्या वडगाव खुर्द, कुडजे व लवले हे कर्यात मावळ देशमुखांचे प्रमुख वतन गाव; मूळ कागद तपासावेत.]]", "note": "मूळ स्कॅन प्रतिमांवरून पडताळलेले (OCR त्रुटी दुरुस्त).", "url": "https://archive.org/details/1_20250719_20250719/page/n427/mode/2up?q=%E0%A4%95%E0%A4%B0%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%A4%20%E0%A4%AE%E0%A4%BE%E0%A4%B5%E0%A4%B3", "link_label": "पान 411 उघडा"}, {"id": 7, "source": "शाहू दप्तर खंड २", "ref": "पान 665 | दप्तर अंक ३७ | पुडके क्र. ३", "doc_no": "५४१११ (१ कागद)", "period": "इ. स. १७०७-०८ ते १७४९-५० (सु. ११०८-११५०)", "year": 1707, "docs": 1, "era": "शाहू–पेशवेकाल (१७००–१७९९)", "type": "आज्ञापत्रें (छत्रपतींची)", "person": "कर्यात मावळ येथील देशमुख व देशपांडे", "category": "संलग्न कर्यात मावळ देशमुख", "villages": "किरकटवाडी", "jurisdiction": "कर्यात मावळ", "status": "अर्ज बाकी (प्राधान्य २)", "summary": "किरकटवाडी येथील मोकाशाचा ऐवज कृष्णाजी जाधव याकडे देणेबद्दल कर्यात मावळ येथील देशमुख व देशपांडे याना (१११)\n[संदर्भ: आज्ञापत्रें (छत्रपतींची) (चालू)— ... फते महंमद यास ५० रुपये द्यावे म्हणून संताजी डोईफोडे यास (११०); किरकटवाडी येथील मोकाशाचा ऐवज कृष्णाजी जाधव याकडे देणेबद्दल कर्यात मावळ येथील देशमुख व देशपांडे याना (१११); घासदाण्याचे बदला १ हजार रास देणेबद्दल वादलकोटचे मोकदमास (११२); [मूळ स्कॅनवरून तपासलेले]]", "note": "मूळ स्कॅन प्रतिमांवरून पडताळलेले (OCR त्रुटी दुरुस्त).", "url": "https://archive.org/details/2_20250719_20250719_1144/page/n166/mode/2up?q=%E0%A4%95%E0%A4%B0%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%A4%20%E0%A4%AE%E0%A4%BE%E0%A4%B5%E0%A4%B3", "link_label": "पान 665 उघडा"}, {"id": 8, "source": "शाहू दप्तर खंड २", "ref": "पान 861 | दप्तर अंक ४९ | पुडके क्र. ३", "doc_no": "७१८४६ (१ कागद)", "period": "सु. ११०८-११५१, इ. स. १७०७-०८ ते १७४९-५०", "year": 1707, "docs": 1, "era": "शाहू–पेशवेकाल (१७००–१७९९)", "type": "पत्रे", "person": "कर्यात मावळ व खेडेबारे येथील देशमुख व देशपांडे", "category": "संलग्न कर्यात मावळ देशमुख", "villages": "कर्यात मावळ व खेडेबारे येथील गावे, कसबा पुणे", "jurisdiction": "कर्यात मावळ, खेडेबारे, पुणे", "status": "अर्ज बाकी (प्राधान्य २)", "summary": "कर्यात मावळ व खेडेबारे येथील गावगना शताच्या सरदेशमुखी वसुलाबद्दल देशमुख व देशपांडे याना (८४६)\n[संदर्भ: पत्रे— ... कर्यात मावळ व खेडेबारे येथील गावगना शताच्या सरदेशमुखी वसुलाबद्दल देशमुख व देशपांडे याना, कसबा पुणे येथील मोकाशापैकी चौथाई बापुजी श्रीपत यास देऊन बाकी वसूल सिंहगडाकडे देणेबद्दल व सिंहगडाकडे दिलेला ऐवज पावता करणेबद्दल बालाजी प्रधान यास (८४६); [OCR मधील 'दशमुख' हे स्कॅनवर 'देशमुख' दुरुस्त.]]", "note": "मूळ स्कॅन प्रतिमांवरून पडताळलेले (OCR त्रुटी दुरुस्त).", "url": "https://archive.org/details/2_20250719_20250719_1144/page/n357/mode/2up?q=%E0%A4%95%E0%A4%B0%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%A4%20%E0%A4%AE%E0%A4%BE%E0%A4%B5%E0%A4%B3", "link_label": "पान 861 उघडा"}, {"id": 9, "source": "शाहू दप्तर खंड २", "ref": "पान 939 | दप्तर अंक ५५ | पुडके क्र. ३", "doc_no": "८००६७, ८००६८, ८००६९, ८००७१ (४ कागद)", "period": "सु. १११९-११६८, इ. स. १७१८-१९ ते १७६७-६८", "year": 1718, "docs": 4, "era": "शाहू–पेशवेकाल (१७००–१७९९)", "type": "आज्ञापत्रे", "person": "कर्यात मावळ व पुणे प्रांत येथील देशमुख-देशपांडे", "category": "संलग्न कर्यात मावळ देशमुख", "villages": "कोथरूड, फुरसुंगी, बावधन, मांजरी, हिंगणे", "jurisdiction": "कर्यात मावळ, पुणे प्रांत", "status": "अर्ज बाकी (प्राधान्य २)", "summary": "कोथरूड, फुरसुंगी, बावधन, मांजरी, हिंगणे येथील जमिनी इनाम दिल्याबद्दल ... कर्यात मावळ, पुणे प्रांत येथील देशाधिकारी, लेखक व देशमुख देशपांडे याना (०६७-६९), (०७१)\n[संदर्भ: आज्ञापत्रे (चालू)— गंगाधरभट व इच्छारामभट ढेरे याना कोथरूड, फुरसुंगी, बावधन, मांजरी, हिंगणे येथील जमिनी इनाम दिल्याबद्दल तेथील मोकदमाना (०६१-६६), (०७०) व कर्यात मावळ, पुणे प्रांत येथील देशाधिकारी, लेखक व देशमुख देशपांडे याना (०६७-६९), (०७१). [मूळ स्कॅनवरून तपासलेले]]", "note": "मूळ स्कॅन प्रतिमांवरून पडताळलेले (OCR त्रुटी दुरुस्त).", "url": "https://archive.org/details/2_20250719_20250719_1144/page/n435/mode/2up?q=%E0%A4%95%E0%A4%B0%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%A4%20%E0%A4%AE%E0%A4%BE%E0%A4%B5%E0%A4%B3", "link_label": "पान 939 उघडा"}, {"id": 10, "source": "शाहू दप्तर खंड १", "ref": "पान 235 | दप्तर अंक १३ | पुडके क्र. २", "doc_no": "१६८७४ ते १६८७७ (४ कागद)", "period": "सु. ११०८-११५० (मूळ छपाई: इ. स. १७०७-१७४०)", "year": 1707, "docs": 4, "era": "शाहू–पेशवेकाल (१७००–१७९९)", "type": "देहझाडे (याद्या)", "person": "उल्लेख नाही (कर्यात मावळ महालवार देहझाडा)", "category": "अतिरिक्त पडताळणी संदर्भ", "villages": "कर्यात मावळमधील सर्व गावे", "jurisdiction": "कर्यात मावळ", "status": "अर्ज बाकी (प्राधान्य ३)", "summary": "सचिव जिल्ह्याचे देहझाडे — कर्यात मावळ (८७४-७७)\n[संदर्भ: याद्या— सचिव जिल्ह्याचे देहझाडे— ... वतनदार (८६७-७०); जिल्हा प्रांतवार (८७१-७२); रोहितखोरे (८७३-७४); कर्यात मावळ (८७४-७७); मुठेखोरे (८७८); मोसेखोरे (८७९-८०); [मूळ कागद पाहून करंजावणे वतन/गावांची नोंद तपासणे उपयुक्त.]]", "note": "मूळ स्कॅन प्रतिमांवरून पडताळलेले (OCR त्रुटी दुरुस्त).", "url": "https://archive.org/details/1_20250719_20250719/page/n251/mode/2up?q=%E0%A4%95%E0%A4%B0%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%A4%20%E0%A4%AE%E0%A4%BE%E0%A4%B5%E0%A4%B3", "link_label": "पान 235 उघडा"}, {"id": 11, "source": "शाहू दप्तर खंड १", "ref": "पान 398 | दप्तर अंक २७ | पुडके क्र. १", "doc_no": "३६६७५ (१ कागद)", "period": "सु. ११०८-११५०, इ. स. १७०७-१७५०", "year": 1707, "docs": 1, "era": "शाहू–पेशवेकाल (१७००–१७९९)", "type": "झाडे (यादी)", "person": "उल्लेख नाही (कर्यात मावळ गाववार झाडे)", "category": "अतिरिक्त पडताळणी संदर्भ", "villages": "कर्यात मावळमधील गावे", "jurisdiction": "कर्यात मावळ", "status": "अर्ज बाकी (प्राधान्य ३)", "summary": "झाडे— कर्यात मावळ (६७५)\n[संदर्भ: झाडे— तफ मुठे खोरे (३६४७४), (६६२-६४), (६७३); ... तफ रोहिडखोरे (६६६-६७); तफ खडेबारे (६७४); कर्यात मावळ (६७५). [टीप: OCR मध्ये पृष्ठ शीर्षकावरील 'दप्तर अंक २७' चा चुकीचा 'रट' झाला होता; कागद क्र. ३६६७५ हा दप्तर २७ चा आहे.]]", "note": "मूळ स्कॅन प्रतिमांवरून पडताळलेले (OCR त्रुटी दुरुस्त).", "url": "https://archive.org/details/1_20250719_20250719/page/n414/mode/2up?q=%E0%A4%95%E0%A4%B0%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%A4%20%E0%A4%AE%E0%A4%BE%E0%A4%B5%E0%A4%B3", "link_label": "पान 398 उघडा"}, {"id": 12, "source": "शाहू दप्तर खंड १", "ref": "पान 412 | दप्तर अंक २८ | पुडके क्र. ३", "doc_no": "३७४९१, ३७४९२, ३७४९३, ३७४९५ (४ कागद)", "period": "सु. ११०८-११५०, इ. स. १७०७-१७५०", "year": 1707, "docs": 4, "era": "शाहू–पेशवेकाल (१७००–१७९९)", "type": "झाडे (यादी)", "person": "उल्लेख नाही (कार्यात मावळ गाववार झाडे)", "category": "अतिरिक्त पडताळणी संदर्भ", "villages": "कर्यात मावळमधील गावे", "jurisdiction": "कर्यात मावळ (मूळ: कार्यात मावळ)", "status": "अर्ज बाकी (प्राधान्य ३)", "summary": "झाडे— कार्यात मावळ येथील गांवाचे (४९१-९३, ४९५)\n[संदर्भ: झाडे— तर्फ रोहिडखोरे (३७१६८); तर्फ शिरवळ (१६९); महालनिहाय (१८४); स्वराज्य-पंतसचिव (२०६-१९); तर्फ हिरडस मावळ (२९५-९७); तर्फ खेडेबारे (३६९, ३९२); कार्यात मावळ येथील गांवाचे (४९१-९३, ४९५). [मूळ स्कॅनवरून तपासलेले]]", "note": "मूळ स्कॅन प्रतिमांवरून पडताळलेले (OCR त्रुटी दुरुस्त).", "url": "https://archive.org/details/1_20250719_20250719/page/n428/mode/2up?q=%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%A4%20%E0%A4%AE%E0%A4%BE%E0%A4%B5%E0%A4%B3", "link_label": "पान 412 उघडा"}, {"id": 13, "source": "शाहू दप्तर खंड १", "ref": "पान 412 | दप्तर अंक २८ | पुडके क्र. ३", "doc_no": "३७४९४ (१ कागद)", "period": "सु. ११०८-११५०, इ. स. १७०७-१७५०", "year": 1707, "docs": 1, "era": "शाहू–पेशवेकाल (१७००–१७९९)", "type": "पत्रे (आज्ञेचे)", "person": "हैबतराव केशरकर (कर्यात मावळ सरदेशमुखी अमल)", "category": "अतिरिक्त पडताळणी संदर्भ", "villages": "कर्यात मावळ, हेळवाक", "jurisdiction": "कर्यात मावळ", "status": "अर्ज बाकी (प्राधान्य ३)", "summary": "हैबतराव केशरकर याचे कर्यात मावळ येथील सरदेशमुखी अमलास कान्होजी शिर्केंकडून खलेल होऊ न देणेबद्दल आईसाहेबांचें आज्ञेचे (४९४)\n[संदर्भ: पत्रे— ... हैबतराव केशरकर याचे कर्यात मावळ येथील सरदेशमुखी अमलास कान्होजी शिर्केंकडून खलेल होऊ न देणेबद्दल हेळवाक येथील हशम व सरदार यांना आईसाहेबांचें आज्ञेचे (४९४). [मूळ स्कॅनवरून तपासलेले; स्थानिक सरदेशमुखी/अमल संदर्भासाठी.]]", "note": "मूळ स्कॅन प्रतिमांवरून पडताळलेले (OCR त्रुटी दुरुस्त).", "url": "https://archive.org/details/1_20250719_20250719/page/n428/mode/2up?q=%E0%A4%95%E0%A4%B0%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%A4%20%E0%A4%AE%E0%A4%BE%E0%A4%B5%E0%A4%B3", "link_label": "पान 412 उघडा"}, {"id": 14, "source": "शाहू दप्तर खंड २", "ref": "पान 688 | दप्तर अंक ३९ | पुडके क्र. ३", "doc_no": "५५६६७ (१ कागद)", "period": "सु. ११०८-११५० (अंदाजे; पुडके ३ चे शीर्षक पान ६८६ वर तपासावे)", "year": 1730, "docs": 1, "era": "शाहू–पेशवेकाल (१७००–१७९९)", "type": "रसानगी याद्या", "person": "धोंडजी नाईक (आडनाव दिलेले नाही — संशयित पडताळणी)", "category": "अतिरिक्त पडताळणी संदर्भ", "villages": "थुगाव", "jurisdiction": "मावळ / चाकण परिसर (खात्री आवश्यक)", "status": "अर्ज बाकी (प्राधान्य ३)", "summary": "धोंडजी नाईक याच्या थुगाव येथील पाटिलकीबद्दल द्यावयाच्या पत्रासंबंधी (६६७) [आडनाव नाही]\n[संदर्भ: रसानगी याद्या (चालू)— ... घासी धनराज नाईक याच्या नाईक कोहारकी वतनाबद्दल समस्त कोहारे याना द्यावयाच्या पत्रासंबंधी (६६६); धोंडजी नाईक याच्या थुगाव येथील पाटिलकीबद्दल द्यावयाच्या पत्रासंबंधी (६६७); मोरो नरहर व मोरो मल्हार मेंडजोगी याना परगणे चांदवड येथील चिटणिसीचे वतन दिल्याबद्दल (६६८); [मूळ स्कॅनवरून तपासलेले: येथे स्पष्टपणे 'थुगाव' छापलेले आहे; हे खंड १ पान २०१ मधील धोंडजी नाईक करंजवणेच आहेत का ते मूळ कागदावरून तपासावे.]]", "note": "मूळ स्कॅन प्रतिमांवरून पडताळलेले (OCR त्रुटी दुरुस्त).", "url": "https://archive.org/details/2_20250719_20250719_1144/page/n188/mode/2up?q=%E0%A4%A7%E0%A5%8B%E0%A4%82%E0%A4%A1%E0%A4%9C%E0%A5%80%20%E0%A4%A8%E0%A4%BE%E0%A4%88%E0%A4%95", "link_label": "पान 688 उघडा"}, {"id": 15, "source": "शाहू दप्तर खंड २", "ref": "पान 744 | दप्तर अंक ४३ | पुडके क्र. १", "doc_no": "५९७६४ (१ कागद)", "period": "सु. ११०८-११५०, इ. स. १७०७-०८ ते १७४९-५०", "year": 1707, "docs": 1, "era": "शाहू–पेशवेकाल (१७००–१७९९)", "type": "देहझाडे", "person": "उल्लेख नाही (कर्यात मावळ देहझाडा)", "category": "अतिरिक्त पडताळणी संदर्भ", "villages": "कर्यात मावळमधील गावे", "jurisdiction": "कर्यात मावळ (मूळ: कर्यात मावल)", "status": "अर्ज बाकी (प्राधान्य ३)", "summary": "देहझाडे— कर्यात मावल (७६४)\n[संदर्भ: देहझाडे— कर्यात मलवडी (५९७६१); प्रांत आवसे (७६२); कर्यात मावल (७६४); पा कुडाल (७६५); सुभा दाभोल (७६६); [OCR मध्ये 'देहझाडे' चे 'चेह्झाडे' झाले होते, मूळ शब्द देहझाडे.]]", "note": "मूळ स्कॅन प्रतिमांवरून पडताळलेले (OCR त्रुटी दुरुस्त).", "url": "https://archive.org/details/2_20250719_20250719_1144/page/n244/mode/2up?q=%E0%A4%95%E0%A4%B0%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%A4%20%E0%A4%AE%E0%A4%BE%E0%A4%B5%E0%A4%B2", "link_label": "पान 744 उघडा"}, {"id": 16, "source": "शाहू दप्तर खंड २", "ref": "पान 941 | दप्तर अंक ५५ | पुडके क्र. ४", "doc_no": "८०१३० (१ कागद)", "period": "सु. ११६८-११७४, इ. स. १७६७-६८ ते १७७३-७४", "year": 1767, "docs": 1, "era": "शाहू–पेशवेकाल (१७००–१७९९)", "type": "पत्रे (प्रधानपंतांची)", "person": "मावलच्या देशमुख व देशपांडे (संपूर्ण मावळ)", "category": "अतिरिक्त पडताळणी संदर्भ", "villages": "कोढे (कोढें?)", "jurisdiction": "मावळ प्रांत", "status": "अर्ज बाकी (प्राधान्य ३)", "summary": "कोढे गाव इनाम दिल्याबद्दल ... मावलच्या देशमुख देशपांडे याना (१३०)\n[संदर्भ: पत्रे (प्रधानपंतांची)— ... कोढे गाव इनाम दिल्याबद्दल इच्छाराम ढेरे यास (१२९); मावलच्या देशमुख देशपांडे याना (१३०); देशाधिकारी व लेखक याना (१३१); [संपूर्ण मावळ प्रांतातील देशमुखांसाठी एकत्रित आज्ञापत्र.]]", "note": "मूळ स्कॅन प्रतिमांवरून पडताळलेले (OCR त्रुटी दुरुस्त).", "url": "https://archive.org/details/2_20250719_20250719_1144/page/n437/mode/2up?q=%E0%A4%AE%E0%A4%BE%E0%A4%B5%E0%A4%B2%E0%A4%9A%E0%A5%8D%E0%A4%AF%E0%A4%BE%20%E0%A4%A6%E0%A5%87%E0%A4%B6%E0%A4%AE%E0%A5%81%E0%A4%96", "link_label": "पान 941 उघडा"}, {"id": 17, "source": "ताराबाईकालीन कागदपत्रे खंड १", "ref": "पान ३१९ (स्वाक्षरी / शिक्का ब्लॉक)", "doc_no": "पान ३१९ (१ महजर अंश)", "period": "ताराबाईकालीन (~इ.स. १७००–१७१२ अंदाज)", "year": 1705, "docs": 1, "era": "शाहू–पेशवेकाल (१७००–१७९९)", "type": "महजर / स्वाक्षरी व शिक्का ब्लॉक (निशाणी नांगर)", "person": "खंडोजी बिन जैतजी करजवणे भालेराव व रखमाजी बिन विसाजी करजवणे अढळराव", "category": "थेट करंजवणे नोंद", "villages": "कर्यात मावळ (सह-वतनदार: पायगुडे, लांडे, जगताप)", "jurisdiction": "तर्फ कर्यात मावळ, पुणे प्रांत", "status": "पुस्तक स्कॅन उपलब्ध (ऐतिहासिक संग्रह)", "summary": "करजवणे घराण्याच्या दोन्ही प्रमुख शाखा व बिरुदांचा थेट छापील पुरावा: १) 'खंडोजी बिन जैतजी करजवणे भालेराव देशमुख तर्फ मजकूर (निशाणी नांगर)' २) 'रखमाजी बिन विसाजी करजवणे अढळराव देशमुख तर्फ मजकूर (निशाणी नांगर)'. सह-स्वाक्षरी: दिपाजी रवीराव पायगुडे, कान्होजी देवराव पायगुडे, जाखोजी सर्जाराव पायगुडे, लांडे देशपांडे.", "note": "पानावर नेमकी तारीख नाही; मूळ कागदाचा पूर्ण पाठ संदर्भ खंडात तपासावा.", "url": "", "link_label": "ताराबाईकालीन कागदपत्रे, खंड १, पा. ३१९"}, {"id": 18, "source": "पेशवे दप्तर (SPD संकलन)", "ref": "पु. पा. १७२–१७३ | संकलन पा. ५०३२–५०३३ | एजंट रु. १९", "doc_no": "No. 185 (अंतर्गत शिवाजी महाराज सनद)", "period": "सु. तिसा सीतैन/सबैने अलफ (संभाव्य १०६९ / ~१६६८ ई.; छापील १०७९)", "year": 1668, "docs": 1, "era": "शिवकाल / राजारामकाल (१६००–१६९९)", "type": "छत्रपती शिवाजी महाराज सनद (होनप देशकुलकर्ण)", "person": "पांयगुडे व करजवणे देसमुख", "category": "थेट करंजवणे नोंद", "villages": "कर्याती मावल (देह ३६), हवेली (९२), सांडस खुर्द (२०), कऱ्हेपठार, पाटस, निरथडी", "jurisdiction": "तर्फ कर्यात मावळ, परगणे पुणे", "status": "छापील पुरावा उपलब्ध (Archive.org)", "summary": "एजंट रु. १९ मधील १६८९ च्या तुळापूर महजरात समाविष्ट असलेली छत्रपती शिवाजी महाराजांची सनद — 'अज रख्तखाने राजश्री सिवाजी राजे साहेब दामदौलतहूं ताा पांयगुडे व करजवणे देसमुख व मोकदम व कुलकर्णी व रयां कर्याती मावल'. मोरो विठ्ठल होनप यांना देशकुलकर्ण दुमाला देण्याचा आदेश.", "note": "तारीख दुरुस्ती: छापील SPD मध्ये 'सु. तिसा सबैने अलफ' (१०७९ / १६७८–७९ ई.) असूनही मजकुरात १६७० पूर्व कोंढाणा/उदयभान प्रसंगापूर्वीचा क्रम आहे; संभाव्य सबैन (७०) ↔ सीतैन (६०) लेखनभेदाने सु. १०६९ (~१६६८ ई.) सुसंगत (मूळ मोडी तपासणे बाकी).", "url": "https://archive.org/details/peshwa-daftar-madhav-rao/page/5032/mode/2up", "link_label": "संकलन पा. 5032 उघडा"}, {"id": 19, "source": "पेशवे दप्तर (SPD संकलन)", "ref": "पु. पा. १७३–१७४ | संकलन पा. ५०३३–५०३४ | एजंट रु. १९", "doc_no": "No. 185 (अंतर्गत आपाजी लांडे कबुलीपत्र व गोही)", "period": "शके १५९० कीलकनाम वैशाख शु. १ (एप्रिल १६६८ इ.स.; छापील १५९७)", "year": 1668, "docs": 1, "era": "शिवकाल / राजारामकाल (१६००–१६९९)", "type": "कबुलीपत्र व गोही (साक्ष) — किल्ले कोंढाणा", "person": "जैतजी करजवणे देसमुख (गोही साक्षीदार)", "category": "थेट करंजवणे नोंद", "villages": "कोंढाणा, कोढे, सुस, आंबेगाव, आहेर, किन्हई, भुकुम, भुगांव, खानापूर, अगळंबे, कुडजे", "jurisdiction": "तर्फ कर्यात मावळ, परगणे पुणे", "status": "छापील पुरावा उपलब्ध (Archive.org)", "summary": "किल्ले कोंढाणा किल्लेदार उदेभान राठौडी यांच्या समोर करजवणे व पायगुडे देशमुखांच्या साक्षीने आपाजी नामदेव लांडे यांचे बाबाजी राम होनप यांना कबुलीपत्र. साक्षीदार (गोही): 'जैतजी करजवणे देसमुख कर्याती मजकूर', 'दुर्गाजी पायेगुडे', 'विसाजी मोझरा (भुकुम)', सुभानजी व संभाजी पायगुडे (अगळंबे व कुडजे).", "note": "निश्चित ऐतिहासिक दुरुस्ती: छापील SPD प्रतीत 'शके १५९७' (१६७५ ई.) मुद्रित आहे; परंतु कीलकनाम संवत्सर हे शके १५९० (१६६८ ई.) चेच आहे — (1590+12) mod 60 = 42 = कीलक, आणि उदेभान राठोड ४ फेब्रुवारी १६७० च्या सिंहगड लढाईत मारला गेल्याने १६७५ अशक्य. मूळ मोडी '०' ला '७' वाचण्याचा मुद्रणदोष.", "url": "https://archive.org/details/peshwa-daftar-madhav-rao/page/5033/mode/2up", "link_label": "संकलन पा. 5033 उघडा"}, {"id": 20, "source": "पेशवे दप्तर (SPD संकलन)", "ref": "पु. पा. ४४–४५ व १७०–१७५ | संकलन पा. ४९०४–०५, ५०३०–३५ | एजंट रु. १९", "doc_no": "No. 47 व No. 185 (तुळापूर महजर)", "period": "सन ३३ जुलूस / २५ जिल्हेज (~३० सप्टेंबर १६८९)", "year": 1689, "docs": 2, "era": "शिवकाल / राजारामकाल (१६००–१६९९)", "type": "पातशाही महजर व कौल सरफराजी (औरंगजेब छावणी)", "person": "करजवणे व पायेगुडे देसमुख (कर्यात मावळ)", "category": "थेट करंजवणे नोंद", "villages": "तुळापूर, कर्यात मावळ, डोणजे, गोन्हे खुर्द, पुणे", "jurisdiction": "सुभे खोजिस्तेबुनियाद, सरकार जुन्नर, परगणे पुणे", "status": "छापील पुरावा उपलब्ध (Archive.org)", "summary": "तुळापूर (भीमा काठी) छावणीत औरंगजेबाच्या दरबारातून लांडे विरुद्ध होनप वादात निवाडा. कर्यात मावळचे देशमुख करजवणे व पायगुडे आणि होनप देशपांडे यांना सिरपाव व कौल सरफराजी दिल्याची नोंद ('तेवख्ती हमराहा देसमुखानी करजवणे व पायेगुडे कर्याती मावल').", "note": "No. 47 व No. 185 हे एकाच महजराचे दोन छापील पाठ आहेत (पा. ४४ 'करजवणे व पायेगुडे', पा. १७५ मध्ये 'व' गाळले).", "url": "https://archive.org/details/peshwa-daftar-madhav-rao/page/5030/mode/2up", "link_label": "संकलन पा. 5030 उघडा"}, {"id": 21, "source": "पेशवे दप्तर (SPD संकलन)", "ref": "पु. पा. ४५–४६ | संकलन पा. ४९०५–०६ | जमाव रु. नं. ४७", "doc_no": "No. 48 (कर्जखत — ₹३,२००)", "period": "शके १६११ मार्गशीर्ष व. २ (१८ नोव्हेंबर १६८९)", "year": 1689, "docs": 1, "era": "शिवकाल / राजारामकाल (१६००–१६९९)", "type": "कर्जखत व शिक्का (देशमुखी वाद — विरुद्ध शितोळे)", "person": "जैतजी करजवणे; परसोजी व तुलाजी (करजवणे बरुफाती)", "category": "थेट करंजवणे नोंद", "villages": "तुळापूर, सुस (क्रुष्णाजी पाटील), भुकुम (देउजी पाटील)", "jurisdiction": "कर्यात मावळ, परगणे पुणे", "status": "छापील पुरावा उपलब्ध (Archive.org)", "summary": "शितोळ्यांविरुद्ध कर्यात मावळच्या देशमुखी वादात मोरो विठ्ठल होनप यांच्याकडून ₹३,२०० कर्ज (₹१,६०० होनप हिस्सा; ₹८०० पायगुडे + ₹८०० करजवणे 'बरुफाती परसोजी व तुलाजी'). जामीनदार: क्रुष्णाजी पाटील (सूस) व देउजी पाटील (भुकुम). तळटीप: जोडावर पायगुडे व करजवणे देशमुखांचे शिक्के!", "note": "मुद्रण चूक: पा. ४५ वर '(००४' व '८००४' छापले आहे; 'येकूण रुपये सोलासे' बेरजेवरून ₹८०० + ₹८०० स्पष्ट. इंग्रजी सारांशात 'विठ्ठल', मराठीत 'मोरो विठ्ठल'.", "url": "https://archive.org/details/peshwa-daftar-madhav-rao/page/4905/mode/2up", "link_label": "संकलन पा. 4905 उघडा"}, {"id": 22, "source": "पेशवे दप्तर (SPD संकलन)", "ref": "पु. पा. ९२ | संकलन पा. ४९५२", "doc_no": "No. 108 (छ. शाहू आज्ञापत्र)", "period": "राज्याभिषेक शके ३७ फाल्गुन शु. ८ (१४ फेब्रुवारी १७११)", "year": 1711, "docs": 1, "era": "शाहू–पेशवेकाल (१७००–१७९९)", "type": "देशकुलकर्ण पुष्टी आदेश (सह-वतनदार संदर्भ)", "person": "नामाजी आपाजी व रामचंद्र यादव लांडे (कर्यात मावळ संदर्भ)", "category": "संलग्न कर्यात मावळ देशमुख", "villages": "कर्यात मावळ, किल्ले सिंहगड", "jurisdiction": "तर्फ कर्यात मावळ", "status": "छापील पुरावा उपलब्ध (Archive.org)", "summary": "छत्रपती शाहू महाराजांनी किल्ले सिंहगड हवालदार सुलतानजी जाधव यांना नामाजी आपाजी व रामचंद्र यादव लांडे यांचे कर्यात मावळ देशकुलकर्ण व इसाफत इनाम पूर्ववत चालवण्याचा आदेश दिला. (करजवणे नाव थेट नाही; कर्यात मावळ प्रशासन संदर्भ.)", "note": "होनप विरुद्ध लांडे मालिकेतील संलग्न संदर्भ.", "url": "https://archive.org/details/peshwa-daftar-madhav-rao/page/4952/mode/2up", "link_label": "संकलन पा. 4952 उघडा"}, {"id": 23, "source": "पेशवे दप्तर (SPD संकलन)", "ref": "पु. पा. ९३–९४ | संकलन पा. ४९५३–५४ | रुमाल नं. ४७", "doc_no": "No. 111 (बुनियादी महजरनामा)", "period": "छ. २५ जिल्हेज सु. १११२ (२३ जानेवारी १७१२)", "year": 1712, "docs": 1, "era": "शाहू–पेशवेकाल (१७००–१७९९)", "type": "पंचायत महजरनामा (देशमुख व मोकदम स्वाक्षऱ्या)", "person": "खंडोजी बिन जैताजी करजवणे व रखमाजी बिन विसाजी करजवणे", "category": "थेट करंजवणे नोंद", "villages": "शिवणे, बावधन (आवधन?), महाळुंगे, खामगाव (खाबगाव), नांदे, कुडजे, नांदेड, अगळंबे, सुस, कोढे, येरे", "jurisdiction": "तर्फ कर्यात मावळ, प्रांत मोहियाबाद (पुणे), सरकार जुन्नर", "status": "छापील पुरावा उपलब्ध (Archive.org)", "summary": "यादो नामदेव लांडे यांचा जबरदस्तीचा महजर रद्द करून होनप देशपांड्यांच्या बाजूने कर्यात मावळचा निवाडा. स्वाक्षऱ्या: 'दा. खंडोजी बिन जैताजी करजवणे देसमुख', 'रखमाजी बिन विसाजी करजवणे', दिपाजी व कान्होजी पायगुडे आणि शिवणे (माहादाजी बिन सुर्याजी), खामगाव (गवरोजी), नांदे (जावाजी), बावधन, महाळुंगे, कुडजे, नांदेड, अगळंबे मोकदम.", "note": "पा. ९४ वर 'आवधन' हे बावधनचे छापील रूप असावे; 'खाबगाव' = खामगाव.", "url": "https://archive.org/details/peshwa-daftar-madhav-rao/page/4953/mode/2up", "link_label": "संकलन पा. 4953 उघडा"}, {"id": 24, "source": "पेशवे दप्तर (SPD संकलन)", "ref": "पु. पा. १७६ | संकलन पा. ५०३६ | श्रीवडजाई १/७", "doc_no": "No. 187 (महजर — नांदेड)", "period": "शके १६३९ हेमलंबि, सु. १११८, २२ रजब (२१ जून १७१७)", "year": 1717, "docs": 1, "era": "शाहू–पेशवेकाल (१७००–१७९९)", "type": "महजर — दोन्ही करजवणे शाखा एकत्रित उल्लेख!", "person": "खंडोजी बिन जैतजी करजवणे भालेराव व सुभानजी बिन रखमाजी करजवणे अदलराऊ", "category": "थेट करंजवणे नोंद", "villages": "नांदेड (नादेडे), कर्यात मावळ", "jurisdiction": "तर्फ कर्यात मावळ व खेडेबारे", "status": "छापील पुरावा उपलब्ध (Archive.org)", "summary": "हावालदार वासुदेव अनंत (कर्यात मावळ व खेडेबारे) यांच्यासमोर मौजे नांदेड येथील महजर. थेट दोन्ही शाखांची नावे व बिरुदे: 'खंडोजी बिन जैतजी करजवणे भालेराव देसमुख' व 'सुभानजी बिन रखमाजी करजवणे अदलराऊ देसमुख'; सह-देशमुख दिपाजी व कान्होजी पायगुडे.", "note": "बिरुद रूपभेद: ताराबाईकालीन पा. ३१९ मध्ये 'अढळराव', तर येथे 'अदलराऊ' असे छापले आहे; रखमाजीनंतरचा पुत्र सुभानजी येथे १७१७ मध्ये कार्यरत!", "url": "https://archive.org/details/peshwa-daftar-madhav-rao/page/5036/mode/2up", "link_label": "संकलन पा. 5036 उघडा"}, {"id": 25, "source": "वैद्य दप्तर (निवडलेले कागद)", "ref": "Archive.org leaf n64 | पत्र क्र. २७ (सूची: n133)", "doc_no": "पत्र २७ (शके १६६६ रक्ताक्षी — माघ शु. ८)", "period": "माघ शु. ८, शके १६६६ / ~इ.स. १७४४ (खत श्रावण क्रोधन)", "year": 1744, "docs": 1, "era": "शाहू–पेशवेकाल (१७००–१७९९)", "type": "सावकारी कर्ज / देणे नोंद (ऐतिहासिक व्यवहार)", "person": "बहिरजी करजवणे देशमुख (सूची: बाहेरजी / बटिरजी)", "category": "थेट करंजवणे नोंद", "villages": "कर्यात मावळ (शेजारील नोंद: बावधन — कोढालकर)", "jurisdiction": "तर्फ कर्यात मावळ", "status": "छापील पुरावा उपलब्ध (Archive.org)", "summary": "वैद्य दप्तरातील सावकारी हिशेब यादीतील थेट नोंद: '१०० बहिरजी करजवणे देशमुख कर्यात मावळे मिती माध [माघ] सुध ८ व्याज दरमाहे दरसदे शा २. (सदरहू खत श्रावण क्रोधन दिल्हे)'. इ.स. १७४५–४६ च्या चिमणाजी नारायण सचिव सनदेतील 'बहिरजी बिन खंडोजी' यांच्याशी समकालीन महत्त्वाचा पुरावा!", "note": "लगतच्या नोंदीत 'तान्हाजी व वाकोजी कोढालकर सरीक बावधन' आहेत. मूळ OCR मध्ये 'माध' (=माघ) व सूचीत 'बटिरजी' (=बहिरजी) अशी चूक आहे.", "url": "https://archive.org/details/in.ernet.dli.2015.366650/page/n64/mode/2up", "link_label": "वैद्य दप्तर leaf n64 उघडा"}, {"id": 26, "source": "पत्रव्यवहार / पुस्तिका नकल", "ref": "पुस्तिका पा. १८ (पान ११)", "doc_no": "शिवाजी महाराज पत्र (नकल)", "period": "शिवकाल (अचूक वर्ष मूळ मोडीत तपासणे)", "year": 1670, "docs": 1, "era": "शिवकाल / राजारामकाल (१६००–१६९९)", "type": "छत्रपती शिवाजी महाराज पत्र (नकल)", "person": "सूर्याजी करंजवणे देशमुख", "category": "थेट करंजवणे नोंद", "villages": "मौजे शिवणे", "jurisdiction": "तर्फ खडकवासला / कर्यात मावळ, प्रांत पुणे", "status": "टंकलिखित नकल (मूळ मोडी पडताळणी बाकी)", "summary": "'राजश्री सिवाजीराजे दाम दौलतहू' यांचे तर्फ खडकवासला कारकुनांना पत्र — सूर्याजी करंजवणे देशमुख यांच्या मौजे शिवणे येथील इनाम जमिनीसंबंधी ('टके २७ पंचवीस').", "note": "विसंगती: अंकात '२७' व शब्दात 'पंचवीस' (२५) असे छापले आहे; १८२१ च्या पुरसीसमध्ये '२५ टके' असा स्पष्ट उल्लेख.", "url": "", "link_label": "ऐतिहासिक पुस्तिका नकल"}, {"id": 27, "source": "पत्रव्यवहार / मूळ मोडी सनद", "ref": "मूळ मोडी सनद प्रत (143, ६) + ऐतिहासिक पुस्तिका नकल (पान ६–८) + वडगाव भाषांतर पा. १०–११ (पान ३१–३२)", "doc_no": "छ. राजाराम वृत्तीपत्र / इनाम सनद", "period": "राज्याभिषेक शके १८ आश्विन शु. १, सु. १०९२ (~सप्टेंबर १६९१ ई.)", "year": 1691, "docs": 3, "era": "शिवकाल / राजारामकाल (१६००–१६९९)", "type": "संपूर्ण गाव इनाम सनद (राजमुद्रा, सिका प्रधान व प्रतिनिधी)", "person": "विसाजी बिन सूर्याजी करंजवणे देशमुख (इतर एका नकलेत: सूर्याजी)", "category": "थेट करंजवणे नोंद", "villages": "मौजे वडगाव खुर्द (देहे १ येक), कर्यात मावळ (१८ गावे)", "jurisdiction": "तर्फ कर्यात मावळ, परगणे हवेली/पुणे", "status": "मूळ मोडी + पुणे पुरालेखागार शिक्का उपलब्ध", "summary": "पुणे पुरालेखागार व INAM COMMISSION शिक्क्यांसह मूळ मोडी प्रत! जिंजी/कर्नाटक सेवेतील एकनिष्ठ कामगिरीबद्दल छत्रपती राजाराम महाराजांनी विसाजी बिन सूर्याजी करंजवणे यांना मौजे वडगाव खुर्द हे गाव कुलबाब कुलकानू वंशपरंपरागत इनाम दिले.", "note": "१) मूळ मोडीत तळाशी तारीख कापलेली; Page 29 वर 'सु. इसने' ('तिसैन अलफ' गाळले). २) पुस्तिका पा. १० (पान ३१) (पान ३१) मध्ये 'सूर्याजी', तर modi sand व Page 29 मध्ये 'विसाजी बिन सूर्याजी'.", "url": "", "link_label": "पुणे पुरालेखागार मूळ मोडी व नकल"}, {"id": 28, "source": "पत्रव्यवहार / पुस्तिका नकल", "ref": "ऐतिहासिक पुस्तिका नकल (पान ९)", "doc_no": "चिमणाजी नारायण सचिव सनद (प्रारंभ)", "period": "सु. आर्बेन मया अलफ (११४० ≈ इ.स. १७३९–४०)", "year": 1739, "docs": 1, "era": "शाहू–पेशवेकाल (१७००–१७९९)", "type": "पंत सचिव सनद / आज्ञापत्र", "person": "धोंडजी बिन खंडोजी करंजवणे", "category": "थेट करंजवणे नोंद", "villages": "कर्यात मावळ (पुढील पान उपलब्ध नाही)", "jurisdiction": "तर्फ कर्यात मावळ", "status": "अपूर्ण प्रत (पुढील पान उपलब्ध नाही)", "summary": "भोरचे चिमणाजी नारायण सचिव यांचे 'मा. अनाम देशमुख व देशपांडे तर्फ कर्यात मावल' यांस पत्र; 'धोंडजी बिन खंडोजी करंजवणे' यांचा थेट उल्लेख. (शाहू दप्तर ५९२३–२५ मधील 'धोंडजी खंडोजी' यांच्याशी थेट जुळणी!)", "note": "पान धोंडजींच्या नावानंतरच संपते; पुढील पान शोधणे आवश्यक.", "url": "", "link_label": "ऐतिहासिक पुस्तिका नकल (पान ९)"}, {"id": 29, "source": "पत्रव्यवहार / पुस्तिका नकल", "ref": "ऐतिहासिक पुस्तिका नकल (पान १–३; हाताने: वडदरे पा. २८–३२)", "doc_no": "चिमणाजी नारायण सचिव नूतन इनाम सनद (सवा चावर)", "period": "सु. सीत आर्बेन मया व अलफ, छ. २४ रबिलाखर (~मे १७४५ / १७४५–४६ ई.)", "year": 1745, "docs": 1, "era": "शाहू–पेशवेकाल (१७००–१७९९)", "type": "नूतन इनाम जमीन सनद (सवा चावर = १।. चावर)", "person": "बहिरजी बिन खंडोजी नाईक देशमुख करंजवणे", "category": "थेट करंजवणे नोंद", "villages": "खांबगाव, वडदरे, किन्हई, नांदे, बावधन खुर्द–भूगाव सीवेचे शेत", "jurisdiction": "हुजूर कसबे भोर → तर्फ कर्यात मावळ", "status": "टंकलिखित नकल उपलब्ध (पान ४–५ तक्ता अपूर्ण)", "summary": "पित्याच्या वतन-बलिदानाबद्दल व एकनिष्ठ सेवेबद्दल चिमणाजी नारायण सचिव यांनी ५ ठिकाणी प्रत्येकी पाव (¼) चावर असे एकूण 'सवा चावर' नूतन दरबस्त इनाम दिले: खांबगाव, वडदरे, किन्हई, नांदे आणि बावधन खुर्द–भूगावच्या दरम्यानचे सीवेचे शेत (कुलबाब कुलकानू हालीपटी–पेस्तरपटी माफ).", "note": "शीर्षकावर '११७५' अंक आहे जो सु. ११४६ शी जुळत नाही (दप्तर/नोंद क्र.?). उजव्या रकान्यात शेवटी 'बिघे' हा 'चावर' साठी टंकलेखन दोष दिसतो.", "url": "", "link_label": "ऐतिहासिक पुस्तिका नकल (पान १–३)"}, {"id": 30, "source": "पत्रव्यवहार / पुस्तिका नकल", "ref": "पुस्तिका पा. १३ (पान ९–१०)", "doc_no": "पेशवे माधवराव बल्लाळ पत्र", "period": "छ. १ साबान सु. आर्बा सीतेन (११६४ ≈ इ.स. १७६३–६४)", "year": 1763, "docs": 1, "era": "शाहू–पेशवेकाल (१७००–१७९९)", "type": "पेशवे आज्ञापत्र (इनाम संरक्षणाबाबत)", "person": "धोंडजी नाईक व बहिरजी नाईक करंजवणे", "category": "थेट करंजवणे नोंद", "villages": "मौजे बावधन", "jurisdiction": "कर्यात मावळ", "status": "टंकलिखित नकल उपलब्ध", "summary": "पेशवे माधवराव बल्लाळ प्रधान यांचे 'श्री बालाजी जनार्दन स्वामी गोसावी' यांना पत्र — मौजे बावधन (कर्यात मावळ) येथील धोंडजी नाईक व बहिरजी नाईक करंजवणे यांच्या देशमुखी इनामास कोणताही उपसर्ग/हस्तक्षेप करू नये असा स्पष्ट आदेश!", "note": "शाहू दप्तर व वैद्य दप्तरातील धोंडजी व बहिरजी यांच्याशी थेट जुळणी.", "url": "", "link_label": "ऐतिहासिक पुस्तिका नकल (पान ९–१०)"}, {"id": 31, "source": "पत्रव्यवहार / पुस्तिका नकल", "ref": "पुस्तिका पा. १६ (पान ५–८) व पा. १८ (पान ९–१०)", "doc_no": "शिवणे पुरसीस व इनाम याद नं. ६७८", "period": "१ जुलै १८२१ (फ. १२३१) व याद नं. ६७८ (फ. १२४८ / छापील १८३१)", "year": 1821, "docs": 3, "era": "ब्रिटिश व इनाम कमिशन (१८००–१८९९)", "type": "ब्रिटिशकालीन पुरसीस व इनाम कमिशन याद", "person": "माहादजी बिन दारकोजी नाईक; सूर्याजी→विसाजी→रखमाजी→सुभानजी→बापूजी/मालजी; बहिरू बिन भवानी (+८ बंधू)", "category": "थेट करंजवणे नोंद", "villages": "मौजे शिवणे", "jurisdiction": "तर्फ कर्यात मावळ, पेटा डोणजे, परगणे हवेली", "status": "टंकलिखित नकल उपलब्ध", "summary": "१ जुलै १८२१ च्या पुरसीसमध्ये शिवाजी महाराजांची '२५ टके' इनाम जमीन (सिरस्त्याप्रमाणे ३ टके चालू), भाऊ गोविंदराव अमृतरावांसोबत काशीस गेल्याने मूळ सनद गहाळ झाल्याची माहिती व वंशावळ. इनाम याद नं. ६७८ मध्ये ७ पिढ्यांचा क्रम (पाटील दांगट संदर्भ).", "note": "विसंगती: याद नं. ६७८ वर 'फसली १२४८ = १८३१ ई.' छापले आहे; प्रत्यक्षात फसली १२४८ = इ.स. १८३८–३९!", "url": "", "link_label": "ऐतिहासिक पुस्तिका नकल (पान ५–१०)"}, {"id": 32, "source": "पत्रव्यवहार / पुस्तिका नकल", "ref": "पुस्तिका पा. ११ व १२ (पान १–७)", "doc_no": "बावधन खुर्द पुरसीस व कैफियत", "period": "४ जुलै १८२१ (फ. १२३१; कैफियत शीर्षक सु. १२३० / १८२९–३०)", "year": 1821, "docs": 2, "era": "ब्रिटिश व इनाम कमिशन (१८००–१८९९)", "type": "ब्रिटिशकालीन पुरसीस व कैफियत (पाव चावर इनाम)", "person": "त्रिंबकराव बिन बाबूराव करंजवणे देशमुख; हरजी बिन पद्मराव (अर्धा हिस्सा); बहिरजी नाईक", "category": "थेट करंजवणे नोंद", "villages": "मौजे बावधन खुर्द", "jurisdiction": "तर्फ कर्यात मावळ, परगणे हवेली, सुभा पुणे", "status": "टंकलिखित नकल उपलब्ध", "summary": "चिंचवड येथे गहाण ठेवलेली १ सनद व आगीत जळालेल्या ४ सनदांचा खुलासा (पुस्तिका पा. १३ पा. ८); चिमणाजी नारायण सचिवांची पाव चावर (१॥ टका गावचाल) इनाम जमीन दोन हिश्श्यांत चालू. नाना फडणीस, बाजीराव द्वितीय व हाल आमल पडताळणी.", "note": "विसंगती: १) पुरसीसमध्ये 'बहिरजी बिन हरजी' व 'सु. ११४६ (१७४५–४६)', तर कैफियतमध्ये 'बहिरजी बिन खंडोजी' व 'सु. ११७६ (१७७५–७६)'! २) कैफियत शीर्षकात सु. १२३० व फसली १२३१ यांचा ~८ वर्षांचा फरक.", "url": "", "link_label": "ऐतिहासिक पुस्तिका नकल (पान १–७)"}, {"id": 33, "source": "पत्रव्यवहार / हस्तलिखित लिप्यंतरण", "ref": "बावधन खुर्द पान ११–१२ | बावधन खुर्द पान ११–१२", "doc_no": "बावधन खुर्द इनाम प्रतबंदी तक्ता (फ. १२५६)", "period": "२७ फेब्रुवारी १८४७ (फसली १२५६)", "year": 1847, "docs": 2, "era": "ब्रिटिश व इनाम कमिशन (१८००–१८९९)", "type": "ब्रिटिशकालीन इनाम जमीन प्रतबंदी तक्ता", "person": "गोविंदराव पद्मराव करंजवणे देशमुख (वहिवाट खुद, वस्ती भूगाव)", "category": "थेट करंजवणे नोंद", "villages": "मौजे बावधन खुर्द (स.नं. ५०, ५२)", "jurisdiction": "तर्फ हवेली (वस्ती: भूगाव)", "status": "हस्तलिखित लिप्यंतरण उपलब्ध (लिप्यंतरण)", "summary": "प्रतबंदी नं. ५० (५ एकर ३२ गुं., थळ रामेश्वर) व नं. ५२ (१७ एकर २७ गुं., थळ चोर मळाई) = एकूण २३ एकर १९ गुंठे! (१८८८ सनदेतील निव्वळ लागवडीयोग्य क्षेत्राशी हुबेहूब जुळते!) कुलकर्णी रामचंद्र सखाराम ढेरे.", "note": "महत्त्वाचा पुरावा: येथे व १८८८ मूळ मोडी सनदेत नं. '५२' आहे; पण १८८६–८७ इंग्लिश रजिस्टरमध्ये '५१' नोंदवले आहे.", "url": "", "link_label": "ऐतिहासिक हस्तलिखित प्रतबंदी तक्ता"}, {"id": 34, "source": "पत्रव्यवहार / मूळ मोडी स्कॅन", "ref": "पुणे पुरालेखागार (४ अप्रकाशित मोडी प्रती)", "doc_no": "पु.ज. २४४/२४८?, क्र. १४३, ४१७३?", "period": "राज्याभिषेक शके काळ [अस्पष्ट — उच्च-रिझोल्यूशन तपासणी बाकी]", "year": 1695, "docs": 4, "era": "शिवकाल / राजारामकाल (१६००–१६९९)", "type": "मूळ मोडी सनद / अभिलेख प्रती (अस्पष्ट/अर्धवट वाचन)", "person": "मूळ मोडीत [अस्पष्ट — तज्ज्ञ वाचन बाकी]", "category": "अतिरिक्त पडताळणी संदर्भ", "villages": "पु.ज. २४४/२४८?, क्र. १४३, ४१७३/४१६३?", "jurisdiction": "पुणे पुरालेखागार, महाराष्ट्र शासन", "status": "उच्च-रिझोल्यूशन मोडी वाचन बाकी", "summary": "पुणे पुरालेखागारातील राज्याभिषेक शककाळातील ४ मूळ मोडी अभिलेख प्रती (INAM COMMISSION व महाराष्ट्र शासन पुरालेखागार शिक्क्यांसह). शाई आरपार व प्रत फिकट असल्याने तज्ज्ञ वाचन बाकी आहे.", "note": "प्रामाणिकपणा नियम: अस्पष्ट मोडी अक्षरांवरून अंदाजे मजकूर लिहिलेला नाही; उच्च-रिझोल्यूशन स्कॅन आवश्यक.", "url": "", "link_label": "पुणे पुरालेखागार संदर्भ"}, {"id": 35, "source": "वडगाव खुर्द मोडी भाषांतर", "ref": "पृ. ७–१० (मूळ पान २१–३०)", "doc_no": "४ महसूल झडत्या व ताळेबंद (सु. ११९३–१२१४)", "period": "सु. ११९३, १२०१, १२१०, १२१४ (इ.स. १७९२–९३ ते १८१३–१४)", "year": 1792, "docs": 4, "era": "शाहू–पेशवेकाल (१७००–१७९९)", "type": "तर्फ कर्यात मावल झडती / ताळेबंद (५६ गावे)", "person": "करंजवणे देशमुख (वडगाव खुर्द इसाफत)", "category": "थेट करंजवणे नोंद", "villages": "वडगाव खुर्द, किरकटवाडी, कुडजे (एकूण ५६ गावे)", "jurisdiction": "तर्फ कर्यात मावळ", "status": "३७ पैकी संपूर्ण वाचन पूर्ण (ऐतिहासिक संग्रह)", "summary": "केशवराव जगनाथ, नारो गोविंद, गोविंदराव सदाशिव (मनोहरगीर / रूपराम चौधरी) यांच्या काळातील झडत्या: ५६ गावांचा तनखा ₹५१,७४०॥-; वडगाव खुर्द ₹३९४-६ + सरदेशमुखी ₹३९-६ = ₹४३३-१२; इनाम तिजाई नख्त: वडगाव ₹१५०, किरकटवाडी ₹१४६, कुडजे ₹२०० (एकूण ₹४९६).", "note": "विसंगती: सु. १२०१/१२१४ मध्ये '३८।३' व सु. १२१० मध्ये '५१७४०॥ − १३४५४ = ३७२८६' (१००० चा छापील फरक).", "url": "", "link_label": "वडगाव खुर्द मोडी कागदपत्र संकलन (पृ. 7–10)"}, {"id": 36, "source": "वडगाव खुर्द मोडी भाषांतर", "ref": "पृ. १४–१५ (मूळ पान ४३–४५)", "doc_no": "सुभेदार किल्ले सिंहगड आज्ञापत्र (अमृतराव बाग)", "period": "छापील 'सन १२०९' (संभाव्य सु. १२०१ / ~इ.स. १८००–०१)", "year": 1800, "docs": 1, "era": "ब्रिटिश व इनाम कमिशन (१८००–१८९९)", "type": "पेशवेकालीन आज्ञापत्र (अमृतराव बाग जमीन)", "person": "देशमुख करंजवणे", "category": "थेट करंजवणे नोंद", "villages": "मौजे वडगाव खुर्द, किल्ले सिंहगड सुभा", "jurisdiction": "तर्फ कर्यात मावळ", "status": "संपूर्ण वाचन पूर्ण (ऐतिहासिक संग्रह)", "summary": "सुभेदार बालाजी बाबूराव (किल्ले सिंहगड) यांचा मोकदम वडगाव खुर्द यांस आदेश — इसाफत गावातून अमृतराव पेशवे यांच्या बागेसाठी ₹१७४ (₹१५० ऐन + ₹२४ शिवायजमा/भेटी) आकाराची जमीन मोजून देणे (पुढे ६ रुके / १ सजगाणी).", "note": "विसंगती: येथे '१२०९' छापले आहे; परंतु १८३० च्या 'अजमासे ३० वर्षे' नुसार सु. १२०१ (~१८००–०१ ई.) सुसंगत.", "url": "", "link_label": "वडगाव खुर्द मोडी कागदपत्र संकलन (पृ. 14–15)"}, {"id": 37, "source": "वडगाव खुर्द मोडी भाषांतर", "ref": "पृ. १३–१४ (मूळ पान ४०–४२)", "doc_no": "ऐतिहासिक दान / करारपत्र (५ बिघे, इ.स. १८०३)", "period": "छ. १ जिल्हेज सु. १२०३, शके १७२५ चैत्र शु. २ (~२५ मार्च १८०३)", "year": 1803, "docs": 1, "era": "ब्रिटिश व इनाम कमिशन (१८००–१८९९)", "type": "दानपत्र / बाग जमीन करार (अस्सलबरहुकूम नकल)", "person": "गोविंदराव बापूजीराव व मोराजी नाईक बिन लक्ष्मण नाईक करंजावणे", "category": "थेट करंजवणे नोंद", "villages": "मौजे वडगाव खुर्द (साक्ष: कसबे शिवापूर)", "jurisdiction": "तर्फ कर्यात मावळ", "status": "संपूर्ण वाचन पूर्ण (ऐतिहासिक संग्रह)", "summary": "विठ्ठल बल्लाळ लघाटे गोसावी यांना ५ बिघे इनाम-इसाफत जमीन बागेसाठी दिली. सही: मोराजी नाईक बिन लक्ष्मण नाईक (निशाणी कटार); साक्ष: पिराजी बिन विठोजी नाईक कोंडे देशमुख (खेडेबारे, शिवापूर) व भवानजी कुंभारकर.", "note": "पान ४० वरील एक ओळ व काही चतुःसीमा झेरॉक्समध्ये अस्पष्ट/फाटलेल्या.", "url": "", "link_label": "वडगाव खुर्द मोडी कागदपत्र संकलन (पृ. 13–14)"}, {"id": 38, "source": "वडगाव खुर्द मोडी भाषांतर", "ref": "पृ. ३–४ (मूळ पान ७–१०)", "doc_no": "इ.क.फे. नं. २ पैकी पोटनं. १ (कैफियत व वंशावळ)", "period": "ज्येष्ठ व. ७ शके १७४४, फ. १२३२ (इ.स. १८२२)", "year": 1822, "docs": 1, "era": "ब्रिटिश व इनाम कमिशन (१८००–१८९९)", "type": "ब्रिटिशकालीन कैफियत व वंशावळ", "person": "महाडजी नाईक; विसाजी बिन सूर्याजी → रखमाजी → सुभानजी → बापूजी/विठोजी/कुसाजी व मालजी/द्वारकोजी/नारोजी", "category": "थेट करंजवणे नोंद", "villages": "मौजे वडगाव खुर्द (लेखक: नारोजी ढांगट, शिवणे)", "jurisdiction": "तर्फ कर्यात मावळ", "status": "संपूर्ण वाचन पूर्ण (ऐतिहासिक संग्रह)", "summary": "राजाराम छत्रपती शके १८ सनदेपासून पेशवेकालीन तिजाई (९ सजगाण्यांपैकी ६ देशमुख, ३ सरकार), अमृतराव बाग (१ सजगाणी = ₹७५ / ₹७४, कंपनी अमलात ₹६०) यांचा इतिहास व ६-पिढ्यांची वंशावळ.", "note": "पृ. ६ (पान १७) वर उलट 'सूर्याजी नाईक बिन विसाजी नाईक' छापले आहे; इतरत्र 'विसाजी बिन सूर्याजी'.", "url": "", "link_label": "वडगाव खुर्द मोडी कागदपत्र संकलन (पृ. 3–4)"}, {"id": 39, "source": "वडगाव खुर्द मोडी भाषांतर", "ref": "पृ. २, ४–५, ११–१३, १६ (मूळ पान ४–६, ११–१५, ३३–३९, ४६–५३)", "doc_no": "अर्जी (इ.क.फे. ३, नं. १०६), १८२९ हुकूम, १८३० अहवाल व ७-कलमी पुरसीस", "period": "१८२८–१८३० ई. (मीलसाहेब, रॉबर्टसन, चापलीन संदर्भ)", "year": 1828, "docs": 5, "era": "ब्रिटिश व इनाम कमिशन (१८००–१८९९)", "type": "कंपनी सरकार अर्जी, दफ्तरदार रिपोर्ट व पुरसीस उत्तरे", "person": "समस्त करंजवणे देशमुख; विसाजी बिन सूर्याजी; गोविंदराव बिन बापूजीराव (काशी)", "category": "थेट करंजवणे नोंद", "villages": "मौजे वडगाव खुर्द (तुलना: कुडजे, किरकटवाडी, लवले)", "jurisdiction": "परगणे हवेली, सुभा पुणे", "status": "संपूर्ण वाचन पूर्ण (ऐतिहासिक संग्रह)", "summary": "४ सप्टें. १८२८ मीलसाहेब हुकूम; ५ जून १८२९ कलेक्टर रॉबर्टसन तगादा स्थगिती; ११ जाने. १८३० विसाजी गोपाल रिपोर्ट (कमिशनर चापलीन); २४/२५ मार्च १८३० पुरसीस — राजशक ३३ ताराबाई ₹१७४ (₹१५० वोवाळणी + ₹२४ नजर), होळकर दंगा १८०२–०३ मध्ये गोविंदराव मूळ सनदेसह काशीस जाऊन गत झाले.", "note": "विसंगती: अर्ज तिथि श्रावण शु. १० vs शु. १; २४/२५ मार्च प्रश्नावलीवर उत्तरावर '६ मार्च १८३०' छापले आहे.", "url": "", "link_label": "वडगाव खुर्द मोडी कागदपत्र संकलन (पृ. 2–18)"}, {"id": 40, "source": "वडगाव खुर्द मोडी भाषांतर", "ref": "पृ. २६ (मूळ पान ७१–७२; इंग्रजी नं. ६१०१२)", "doc_no": "सरकारी हुकूम नंबर १२७ (इसाफत बहाल)", "period": "२९ एप्रिल १८३० (जारी २८ मे १८३०; नकल १३–१४ सप्टें. १८५४)", "year": 1830, "docs": 1, "era": "ब्रिटिश व इनाम कमिशन (१८००–१८९९)", "type": "कंपनी सरकार आदेश (इसाफत गाव हवाली)", "person": "करंजवणे देशमुख (१८५४ मध्ये बापू बिन माहादजी यांनी सादर)", "category": "थेट करंजवणे नोंद", "villages": "मौजे वडगाव खुर्द", "jurisdiction": "परगणे पुणे हवेली, पेटा डोणजे", "status": "संपूर्ण वाचन पूर्ण (ऐतिहासिक संग्रह)", "summary": "दप्तरदारांच्या अहवालावरून कंपनी सरकारचा निर्णायक हुकूम: मौजे वडगाव खुर्द हा 'इसाफत गाव' मान्य करून देशमुखांच्या हवाली करावा व मामूल सरकारी बाबीशिवाय हस्तक्षेप करू नये. १८५४ मध्ये या नकलेवर 'इंग्रजी नं. ६१०१२' शिक्का मारला गेला.", "note": "मामलेदार नाव 'भिकाजी गोपाल आगर्टिंग' ('अॅक्टिंग' चे मोडी वाचन?) मूळवरून तपासावे.", "url": "", "link_label": "वडगाव खुर्द मोडी कागदपत्र संकलन (पृ. 26)"}, {"id": 41, "source": "वडगाव खुर्द मोडी भाषांतर", "ref": "पृ. १–२ (मूळ पान १–३)", "doc_no": "अनुक्रम नंबर १३५ (कैफियत, वट नं. ११/१८३७)", "period": "२ ऑगस्ट १८३७ (फ. १२४७ / सु. १२३८)", "year": 1837, "docs": 1, "era": "ब्रिटिश व इनाम कमिशन (१८००–१८९९)", "type": "दुमाले झाडा चौकशी कैफियत", "person": "त्रिंबकराव बिन बाबूराव व माधवराव बिन द्वारकोजीराव करंजवणे देशमुख; पांडूजीराव बिन पिराजीराव", "category": "थेट करंजवणे नोंद", "villages": "वडगाव खुर्द, शिवणे, खामगाव", "jurisdiction": "तर्फ कर्यात मावळ, पेटा डोणजे", "status": "संपूर्ण वाचन पूर्ण (ऐतिहासिक संग्रह)", "summary": "सूर्याजीराव → विसाजीराव → रखमाजीराव → सुभानराव → बापूजीराव/बाबूराव → सहावी पिढी त्रिंबकराव व माधवराव. आंबराईसह ₹१६५ सरकारी देणे भरून वडगाव, शिवणे व खामगाव येथे राहून वहिवाट.", "note": "१८२२ वंशावळीतील 'मालजी/द्वारकोजी' आणि येथे 'माधवराव द्वारकोजीराव' यांची सांगड नोंदवली.", "url": "", "link_label": "वडगाव खुर्द मोडी कागदपत्र संकलन (पृ. 1–2)"}, {"id": 42, "source": "वडगाव खुर्द मोडी भाषांतर", "ref": "पृ. १९–३०, ३५–३७ (मूळ पान ५५–८१, ९०–९३) | दफ्तर अंक ५१७", "doc_no": "इनाम कमिशन अर्ज, कैफियत, वंशावळ जबानी व हुकूम नं. ३६८४", "period": "८ जून १८५३ ते १० सप्टें. १८५५ (दाखल ११/१५ ऑक्टो. १८६०)", "year": 1854, "docs": 6, "era": "ब्रिटिश व इनाम कमिशन (१८००–१८९९)", "type": "इनाम कमिशन कार्यवाही (कॅ. टी. ए. कोपर)", "person": "बाजीराव बिन बाबूराव बिन धोंडजीराव (वय ५६, रा. भूगाव); बापू माहादजी; तात्या मोराजीराव; पांडोजी पिराजीराव; बज्याबा यशवंतराव; आपाजी भवानजी; मारुती तात्या", "category": "थेट करंजवणे नोंद", "villages": "मौजे वडगाव खुर्द, भूगाव, सिवणे (कुलकर्णी: पांडुरंग मेंडजोगी)", "jurisdiction": "पेटा डोणजे, तालुके हवेली, जिल्हा पुणे", "status": "संपूर्ण वाचन पूर्ण (ऐतिहासिक संग्रह)", "summary": "२३ मार्च १८५३ ची नोटीस दिवाणी तुरुंगात (पुणे) बाजीराव यांना मिळाली; ८ जून १८५३ मुदतवाढ अर्ज (दफ्तर क्र. ५१७). ७–१४ सप्टें. १८५४ कैफियत व वंशावळ जबानी (मूळ पान ६९–७० वंशावळ!). हिस्सा: आपाजी भवानजी ८ आ. + मारुती तात्या ८ आ. = १ वाटा. १० सप्टें. १८५५ कॅप्टन कोपर आदेश नं. ३६८४.", "note": "प्रमुख विरोधाभास: १८३० मध्ये 'छ. राजाराम, राजशक १८, ₹१७४ वोवाळणी', पण १८५४ मध्ये 'नाव माहीत नाही बादशाह, १२ पिढ्या, जुडी काही नाही'!", "url": "", "link_label": "वडगाव खुर्द मोडी कागदपत्र संकलन (पृ. 19–37)"}, {"id": 43, "source": "वडगाव खुर्द मोडी भाषांतर", "ref": "पृ. ३१–३४ (मूळ पान ८२–८९)", "doc_no": "वडगाव खुर्द जमीनझाडा व वार्षिक महसूल हिशेब", "period": "फ. १२५८/६० मुताबिक इ.स. १८४८–४९ (प्रमाणित ६ सप्टें. १८५५)", "year": 1848, "docs": 1, "era": "ब्रिटिश व इनाम कमिशन (१८००–१८९९)", "type": "संपूर्ण गाव महसूल हिशेब (रेघी आकडेवारी)", "person": "समस्त करंजवणे देशमुख; सिकेकर बाजीराव बाबूराव करंजावणे", "category": "थेट करंजवणे नोंद", "villages": "मौजे वडगाव खुर्द (देवस्थाने: श्रीवडजाई देवी, श्री मारुती)", "jurisdiction": "तर्फ कर्यात मावळ, ता. हवेली, जि. पुणे", "status": "संपूर्ण वाचन व बेरीज पडताळणी पूर्ण", "summary": "कुलरकबा १।४॥ टके. एकूण जमा ₹५९६-५-० − कंपनी तिजाई ₹१५०-९-८ = ₹४४५-११-४ − गाव/परगणा/देवस्थान/वर्षसनदार खर्च ₹९९-८-११ (यात करंजवणे देशमुख ₹२८-१२-५ + सिकेकर बाजीराव ₹१-१४-८!) = निव्वळ इसाफत देशमुख उत्पन्न ₹३४६-२-५!", "note": "मुद्रण चूक: पृ. ३१ वर '४६८-९-९' छापले आहे; बेरजेवरून '४६८-१-१' (पै-पै जुळते).", "url": "", "link_label": "वडगाव खुर्द मोडी कागदपत्र संकलन (पृ. 31–34)"}, {"id": 44, "source": "१८८८ ब्रिटिश सनद व रजिस्टर", "ref": "रजि. क्र. ११४ (फार्म १४) | मूळ मोडी सनद (५ पाने) व मराठी लिप्यंतरण (११ पाने)", "doc_no": "वतन सेटलमेंट सनद क्र. ११४ (आल्फ्रेड कीसर)", "period": "स्वीकार १ मे १८८८ | तयार १७ मे १८८८ | नोंद १८ जून १८८८", "year": 1888, "docs": 2, "era": "ब्रिटिश व इनाम कमिशन (१८००–१८९९)", "type": "ब्रिटिश वतन सेटलमेंट सनद (Bombay Act V of 1879)", "person": "जयाजी आपाजी करंजवणे देशमुख", "category": "थेट करंजवणे नोंद", "villages": "वडगाव खुर्द (इसाफत गाव) + ७ इनाम जमीन गावे (१८ स.नं.) + १६ नक्त हक गावे", "jurisdiction": "तर्फ कर्यात मावळ, ता. हवेली/मावळ, जि. पुणे", "status": "मूळ मोडी व गणिती पडताळणी पूर्ण!", "summary": "सेक्रेटरी ऑफ स्टेट इन कौन्सिलतर्फे कलेक्टर आल्फ्रेड कीसर यांची कायम वंशपरंपरागत सनद. एकूण वतन: ₹६९३-०-० ('सहाशे त्र्याण्णव रुपये': जमीन ₹३९६-११ + नक्त हक ₹२९६-५). वार्षिक देय: मामूल जुडी ₹१६४-३ + चाकरी मोबदला ₹२१६-६ = ₹३८०-९ − १८७४ कालवा कपात ₹५-१३ = निव्वळ देय ₹३७४-१२-०!", "note": "मोठी मोडी दुरुस्ती: पूर्वीच्या मराठी लिप्यंतरणात मोडी '९' चे '१' वाचल्याने '६९३' चे '६१३', '२९६' चे '२१६', '१५३' चे '१७३', '११९' चे '१११' अशी चूक झाली होती (स्रोत नोंद पहा).", "url": "", "link_label": "१८८८ मूळ मोडी सनद व लिप्यंतरण"}, {"id": 45, "source": "१८८८ ब्रिटिश सनद व रजिस्टर", "ref": "८ गावांचे प्रमाणित रजिस्टर (पुणे पुरालेखागार प्रमाणित प्रती)", "doc_no": "Alienated Villages & Lands Register (Sec. 53 BLRC)", "period": "१८८६–८७ व १८८७–८८ (सनद दि. १७ मे व १८ जून १८८८)", "year": 1887, "docs": 8, "era": "ब्रिटिश व इनाम कमिशन (१८००–१८९९)", "type": "८ गावांचे प्रमाणित इनाम रजिस्टर उतारे (१६ पाने)", "person": "जयाजी आपाजी करंजवणे देशमुख; वडगाव खुर्दवर यशवंतराव बाजीराव करंजावणे", "category": "थेट करंजवणे नोंद", "villages": "बावधन खुर्द, भुकुम, खामगाव मावळ, किरकटवाडी, नांदे, शिवणे, वडदरे, वडगाव खुर्द", "jurisdiction": "ता. हवेली, जि. पुणे", "status": "सर्व १६ पानांची गणिती पडताळणी पूर्ण", "summary": "७ इनाम जमीन गावांचे एकूण क्षेत्र २४० एकर १९ गुं. (आकार ₹१८६-९-०, जुडी ₹१३-९-०, निव्वळ ₹१७३-०-०) + वडगाव खुर्द संपूर्ण इसाफत गाव (₹२२३-११-०). बावधन खुर्द शेऱ्यात संपूर्ण वतन गोषवारा: ₹७०६-९-० − ₹३८०-९-० = ₹३२६-०-० शिल्लक!", "note": "स.नं. तफावत: बावधन खुर्द (सनद ५०,५२ vs रजि. ५०,५१); खामगाव (मोडी १०२,२०१,२०३ vs रजि. १९२,२९१,२९३); नांदे सनद तारीख १८ जून १८८८ (इतर ७ वर १७ मे १८८८).", "url": "", "link_label": "पुणे पुरालेखागार ८ गाव प्रमाणित रजिस्टर"}, {"id": 46, "source": "पुणे जिल्हा इनामदार यादी", "ref": "पृ. २ (ता. हवेली #४४) | संदर्भ: #४३ कुडजे, पुरंदर #३ आंबळे", "doc_no": "पुणे जिल्ह्यांतील निव्वळ इनामी गावे व इनामदार", "period": "ब्रिटिशकाल (१९ वे शतक उत्तरार्ध अंदाज)", "year": 1890, "docs": 1, "era": "ब्रिटिश व इनाम कमिशन (१८००–१८९९)", "type": "छापील तालुकेवार इनामदार यादी (८ पाने)", "person": "यशवंतराव बाजीराव करंजांवणे", "category": "थेट करंजवणे नोंद", "villages": "वडगांव खुर्द (#४४) [संदर्भ: कुडजे #४३ पायगुडे; आंबळे पुरंदर #३ दरेकर]", "jurisdiction": "ता. हवेली, जि. पुणे", "status": "स्कॅन पडताळणी पूर्ण (ऐतिहासिक संग्रह)", "summary": "ता. हवेली #४४: 'वडगांव खुर्द — यशवंतराव बाजीराव करंजांवणे' (१८८७–८८ वडगाव खुर्द रजिस्टरमधील 'Yeshavantrav Bajirav' शी थेट जुळणी!). सह-संदर्भ: #४३ कुडजे (आप्पाजी दिपाजी पायगुडे), आणि पुरंदर #३ आंबळे (खंडेराव माणिकराव दरेकर — दरेकर घराण्याचा अतिरिक्त पुरावा!).", "note": "पुस्तिकेतील 'गोगलवाडी', 'करंजगांव (कर्वे)', 'करंडोली (खिरे)', 'नांदगांव (दळवी)', 'महाळुंगे चाकण' ही भिन्न गावे आहेत.", "url": "", "link_label": "पुणे जिल्हा इनामदार यादी, पृ. २"}, {"id": 47, "source": "पत्रव्यवहार / ब्रिटिशकालीन यादी", "ref": "ऐतिहासिक सरकारी यादी", "doc_no": "Most Urgent — हवेली तालुका लोकल बोर्ड निवडणूक यादी", "period": "३० सप्टेंबर [वर्ष अस्पष्ट: १८९५/९८/१९१५/१८?]", "year": 1898, "docs": 1, "era": "ब्रिटिश व इनाम कमिशन (१८००–१८९९)", "type": "सरकारी तातडीची यादी (लोकल बोर्ड)", "person": "यशवंतराव करंजावणे", "category": "थेट करंजवणे नोंद", "villages": "वडगांव खुर्द (हवेली तालुका लोकल बोर्ड)", "jurisdiction": "ता. हवेली, जि. पुणे", "status": "फिरवून वाचन पूर्ण (ऐतिहासिक संग्रह)", "summary": "मामलेदार ता. हवेली यांची 'Most urgent / फार जरुर' अधिकृत यादी — हवेली तालुका लोकल बोर्ड कमिटीवर तालुक्यातील इनामदारांमधून १ सदस्य निवडण्याबाबत छापील इनामदार यादी व मतपत्रिका मे. यशवंतराव करंजावणे (इनामदार, मौजे वडगांव खुर्द) यांना पाठवण्यात आली! (त्यासोबत असलेली ८-पानांची पुणे जिल्हा इनामदार यादी याच प्रक्रियेचा भाग असण्याची दाट शक्यता.)", "note": "वर्षांतील शेवटचे २ अंक फाटलेले/अस्पष्ट असल्याने [अस्पष्ट] ठेवले आहे.", "url": "", "link_label": "ऐतिहासिक सरकारी यादी"}], "villages": [{"id": 1, "name": "वडगाव खुर्द", "taluka": "कर्यात मावळ / हवेली", "right": "संपूर्ण इसाफत इनाम गाव (वर्ग ५/४) + नक्त हक (दुमाला)", "survey_no": "संपूर्ण गाव (Sr.1668)", "area": "१ टका १६½ रुके", "cash": "२८-१२-०", "sources": "राजाराम १६९१, १७९२–१८१४ झडत्या, १८३० हु.१२७, १८८८ सनद", "note": "संपूर्ण गाव: निव्वळ उत्पन्न ₹२२३-११-०; पान ४ वर नक्त हक २८-१३ (ताळमेळ २८-१२). पुणे इनामदार यादी #४४ (यशवंतराव बाजीराव)."}, {"id": 2, "name": "बावधन खुर्द", "taluka": "कर्यात मावळ / हवेली", "right": "वतनी इनाम जमीन (वर्ग ४) + नक्त हक (खालसा)", "survey_no": "५०, ५२ (रजि: ५०, ५१)", "area": "२७A २७g", "cash": "१३-०-०", "sources": "माधवराव पेशवे १७६३, १८२१ पुरसीस, १८४७ तक्ता, १८८८ सनद व रजिस्टर", "note": "तफावत: मूळ मोडी सनद व १८४७ प्रतबंदी तक्ता = ५०, ५२; १८८६–८७ इंग्लिश रजिस्टर = ५०, ५१."}, {"id": 3, "name": "भुकुम", "taluka": "कर्यात मावळ / हवेली (मुळशी)", "right": "वतनी इनाम जमीन (वर्ग ४) + नक्त हक (खालसा)", "survey_no": "७३, ९", "area": "४७A २१g", "cash": "२४-१२-०", "sources": "SPD No. 48 (१६८९ देउजी पाटील जामीन), No. 185 (१६६८), १८८८ सनद", "note": "पूर्वीचे वाचन मध्ये स.नं. ९ चे '१' असे चुकीचे वाचले होते; मूळ मोडी व रजिस्टरमध्ये स्पष्ट '९'."}, {"id": 4, "name": "खामगाव मावळ", "taluka": "कर्यात मावळ / हवेली", "right": "वतनी इनाम जमीन (वर्ग ५) + नक्त हक (खालसा)", "survey_no": "मोडी: १०२,२०१,२०३ | रजि: १९२,२९१,२९३", "area": "४२A २७½g", "cash": "२१-६-०", "sources": "SPD No. 111 ('खाबगाव'), १७४५ सचिव सनद, १८३७ कैफियत, १८८८ सनद", "note": "मोडी सनद: १०२,२०१,२०३; १८८६–८७ रजिस्टर: १९२,२९१,२९३. मूळ जुनी जुडी ₹६-९-०."}, {"id": 5, "name": "किरकटवाडी", "taluka": "कर्यात मावळ / हवेली", "right": "वतनी इनाम जमीन (दुमाला, वर्ग ५) + नक्त हक", "survey_no": "५९, ६०, ६१", "area": "३६A १८g", "cash": "१६-११-०", "sources": "शाहू दप्तर ५४१११, १८८८ सनद व रजिस्टर (Sr.839)", "note": "पूर्वीचे वाचन मध्ये ५९ चे '५१' व आकार ६९ चे '६१' वाचले होते. पुणे इनामदार यादी #४५ मध्ये देशपांडे."}, {"id": 6, "name": "नांदे", "taluka": "कर्यात मावळ / हवेली (मुळशी)", "right": "वतनी इनाम जमीन (वर्ग ४) + नक्त हक (खालसा)", "survey_no": "५४", "area": "३७A ५g", "cash": "१८-४-०", "sources": "SPD No. 111 (१७१२), १७४५ सचिव सनद, १८८८ सनद व रजिस्टर", "note": "फक्त नांदे रजिस्टरवर सनद तारीख '१८ जून १८८८' (इतर ७ वर १७ मे १८८८)."}, {"id": 7, "name": "शिवणे (सिवणे)", "taluka": "कर्यात मावळ / हवेली", "right": "वतनी इनाम जमीन (वर्ग ४, समस्त) + नक्त हक (खालसा)", "survey_no": "६, ७६", "area": "२३A ३१g", "cash": "१७-४-०", "sources": "शिवाजी महाराज पत्र, इनाम याद ६७८, १८२१ पुरसीस, SPD No. 111, १८८८ सनद", "note": "रजिस्टरवर एकमेव '(Samast)' उल्लेख. स.नं. ७६ (अस्पष्ट ७८?)."}, {"id": 8, "name": "वडदरे (वड्डारे)", "taluka": "कर्यात मावळ / हवेली", "right": "वतनी इनाम जमीन (वर्ग ४) + नक्त हक (खालसा)", "survey_no": "८, २६, ९२, १२५, १४७/१५७", "area": "२५A ९½g", "cash": "१३-१०-०", "sources": "१७४५ सचिव सनद (¼ चावर), १८८८ सनद व रजिस्टर (Sr.1620)", "note": "मोडी सनद: १४७/१५७; रजिस्टर: १५७. मूळ जुनी जुडी ₹७-०-०."}, {"id": 9, "name": "भूगाव (भुगाव)", "taluka": "कर्यात मावळ / हवेली (मुळशी)", "right": "नक्त हक (दुमाला) + पाटिलकी संदर्भ + मुख्य निवासस्थान", "survey_no": "—", "area": "—", "cash": "३७-११-०", "sources": "शाहू दप्तर ५७०१३ ('करंजवणी'), SPD No. 185, १८५४ बाजीराव निवासस्थान, १८८८ सनद", "note": "१८८८ नक्त हकातील सर्वात मोठी रक्कम (₹३७-११-०)! १८५४ मध्ये बाजीराव यांचे मूळ वतन व निवासस्थान भूगाव."}, {"id": 10, "name": "अहिरे (आहेर)", "taluka": "तर्फ हवेली", "right": "नक्त हक (दुमाला)", "survey_no": "—", "area": "—", "cash": "३३-९-०", "sources": "SPD No. 185 (१६६८ गोही), १८८८ सनद (पूर्वीचे वाचन चूक: ३३-१)", "note": "दुसऱ्या क्रमांकाचा सर्वात मोठा नक्त हक!"}, {"id": 11, "name": "भरे", "taluka": "तर्फ हवेली (खालसा)", "right": "नक्त हक (खालसा)", "survey_no": "—", "area": "—", "cash": "२१-५-०", "sources": "१८८८ सनद (नक्त हक यादी #६)", "note": "—"}, {"id": 12, "name": "किन्हई", "taluka": "तर्फ हवेली (दुमाला)", "right": "नक्त हक (दुमाला) + १७४५ सचिव सनद जमीन", "survey_no": "—", "area": "—", "cash": "१८-२-०", "sources": "SPD No. 185 (१६६८ गोही), १७४५ सचिव सनद (¼ चावर), १८८८ सनद", "note": "१७४५ मध्ये ¼ चावर जमीन; १८८८ रजिस्टरमध्ये फक्त नक्त हक म्हणून नोंद."}, {"id": 13, "name": "सिरगाव", "taluka": "तर्फ मावल (खालसा)", "right": "नक्त हक (खालसा)", "survey_no": "—", "area": "—", "cash": "१३-०-०", "sources": "१८८८ सनद (नक्त हक यादी #१०)", "note": "—"}, {"id": 14, "name": "गोडुंबरे", "taluka": "तर्फ मावल (दुमाला)", "right": "नक्त हक (दुमाला)", "survey_no": "—", "area": "—", "cash": "११-७-०", "sources": "१८८८ सनद (नक्त हक यादी #१६)", "note": "—"}, {"id": 15, "name": "गहुंजे", "taluka": "तर्फ मावल (खालसा)", "right": "नक्त हक (खालसा)", "survey_no": "—", "area": "—", "cash": "४-१०-०", "sources": "१८८८ सनद (नक्त हक यादी #९)", "note": "—"}, {"id": 16, "name": "हिंगणे खुर्द", "taluka": "तर्फ हवेली (खालसा)", "right": "नक्त हक (खालसा)", "survey_no": "—", "area": "—", "cash": "२-१४-०", "sources": "१८८८ सनद (#८), शाहू दप्तर ८००६७–६९, ७१", "note": "शाहू दप्तरमध्येही हिंगणेचा उल्लेख आहे!"}, {"id": 17, "name": "कुडजे (कुडिजे)", "taluka": "कर्यात मावळ", "right": "सह-देशमुखी / इनाम संदर्भ (पायगुडे मुख्य)", "survey_no": "—", "area": "—", "cash": "—", "sources": "शाहू दप्तर ३७४७७, ३७४८४, ३७५०३, ३७५२१; SPD १११, १८५; पुणे इनाम #४३", "note": "पुणे इनाम यादीत आप्पाजी दिपाजी पायगुडे यांचे इसाफत गाव."}, {"id": 18, "name": "लवले", "taluka": "कर्यात मावळ", "right": "सह-देशमुखी इनाम / तुलनात्मक इसाफत संदर्भ", "survey_no": "—", "area": "—", "cash": "—", "sources": "शाहू दप्तर ३७४८४, ३७५०३, ३७५२१; १८२८ अर्जी; पुणे इनाम #१८ (शितोळे)", "note": "—"}, {"id": 19, "name": "कोथरूड", "taluka": "पुणे प्रांत / हवेली", "right": "देशमुख-देशपांडे वतन / हक्क संदर्भ", "survey_no": "—", "area": "—", "cash": "—", "sources": "शाहू दप्तर ८००६७–६९, ८००७१", "note": "संलग्न कर्यात मावळ व पुणे प्रांत."}, {"id": 20, "name": "फुरसुंगी", "taluka": "पुणे प्रांत / हवेली", "right": "देशमुख-देशपांडे वतन / हक्क संदर्भ", "survey_no": "—", "area": "—", "cash": "—", "sources": "शाहू दप्तर ८००६७–६९, ८००७१", "note": "संलग्न."}, {"id": 21, "name": "बावधन बु.", "taluka": "कर्यात मावळ / हवेली", "right": "देशमुख-देशपांडे वतन / हक्क संदर्भ", "survey_no": "—", "area": "—", "cash": "—", "sources": "शाहू दप्तर ८००६७–६९, ८००७१; पुणे इनाम #३९ (ढेरे/गोडशे)", "note": "—"}, {"id": 22, "name": "मांजरी", "taluka": "पुणे प्रांत / हवेली", "right": "देशमुख-देशपांडे वतन / हक्क संदर्भ", "survey_no": "—", "area": "—", "cash": "—", "sources": "शाहू दप्तर ८००६७–६९, ८००७१", "note": "संलग्न."}, {"id": 23, "name": "महाळुंगे (कर्यात मावळ)", "taluka": "कर्यात मावळ", "right": "मोकदम साक्ष गाव (१७१२ महजर)", "survey_no": "—", "area": "—", "cash": "—", "sources": "SPD No. 111 (नागोजी कोलेकर, हिरोजी पाडले)", "note": "महाळुंगे तर्फ चाकण हे वेगळे गाव आहे!"}, {"id": 24, "name": "नांदेड (नादेडे)", "taluka": "कर्यात मावळ", "right": "महजर स्थळ (१७१७) व साक्ष गाव (१७१२)", "survey_no": "—", "area": "—", "cash": "—", "sources": "SPD No. 111 व No. 187 (भालेराव + अदलराऊ)", "note": "—"}, {"id": 25, "name": "अगळंबे (आगळंबे)", "taluka": "कर्यात मावळ", "right": "मोकदम साक्ष गाव (पायगुडे)", "survey_no": "—", "area": "—", "cash": "—", "sources": "SPD No. 111 व No. 185 (सुभानजी/संभाजी/जनाजी पायगुडे)", "note": "—"}, {"id": 26, "name": "कोढे (कोढें)", "taluka": "कर्यात मावळ", "right": "मोकदम साक्ष / मावळ देशमुख संदर्भ", "survey_no": "—", "area": "—", "cash": "—", "sources": "SPD No. 111, No. 185; शाहू दप्तर ८०१३०", "note": "—"}, {"id": 27, "name": "सुस", "taluka": "कर्यात मावळ / हवेली", "right": "जामीनदार व साक्ष गाव (१६६८, १६८९, १७१२)", "survey_no": "—", "area": "—", "cash": "—", "sources": "SPD No. 48 (क्रुष्णाजी पाटील जामीन), १११, १८५", "note": "—"}, {"id": 28, "name": "थुगाव", "taluka": "मावळ (पडताळणी)", "right": "पाटिलकी (संशयित — आडनाव नाही)", "survey_no": "—", "area": "—", "cash": "—", "sources": "शाहू दप्तर ५५६६७ (धोंडजी नाईक)", "note": "आडनाव नसल्यामुळे अतिरिक्त पडताळणीत ठेवले."}], "discrepancies": [{"id": 1, "topic": "मूळ वडगाव दाता व वर्ष", "src_a": "१८३० पुरसीस (पान ४८): छ. राजाराम महाराज, राजशक १८ (१६९१ ई.)", "src_b": "१८५४ कैफियत (पान ५९): 'बादशाहा नाव माहीत नाही, १२ पिढ्या'", "reason": "१८५४ मध्ये बाजीराव दिवाणी तुरुंगात व कागदांविना होते", "status": "विसंगती नोंदवली", "rec": "१६९१ मूळ मोडी सनद प्रमाण मानूनही १८५४ चा मजकूर लपवलेला नाही."}, {"id": 2, "topic": "वार्षिक सरकारी देणे", "src_a": "१८३० (पान ४९): राजशक ३३ पासून ताराबाईंना ₹१७४ वोवाळणी/नजर", "src_b": "१८५४ (पान ६१): 'जुडी/एकसाली काही देणे नाही'", "reason": "तत्कालीन जबाबातील विरोधाभास", "status": "विसंगती नोंदवली", "rec": "१८८८ सनदेत मामूल जोडी ₹१५०-१० स्पष्ट आहे."}, {"id": 3, "topic": "सूर्याजी व विसाजी क्रम", "src_a": "१६९१ सनद, १८२२, १८३७: विसाजी बिन सूर्याजी", "src_b": "पृ. ६ (पान १७): सूर्याजी नाईक बिन विसाजी नाईक; पुस्तिका पा. १० (पान ३१): सूर्याजी", "reason": "लेखक/टंकलेखन उलटापालट", "status": "विसंगती नोंदवली", "rec": "मूळ मोडी सनद (मूळ मोडी सनद प्रत) 'विसाजी बिन सूर्याजी' सांगते."}, {"id": 4, "topic": "बहिरजी यांचे पिता (बावधन)", "src_a": "१८२१ पुरसीस (पुस्तिका पा. १३): बहिरजी बिन हरजी नाईक (सु. ११४६)", "src_b": "बावधन कैफियत (पुस्तिका पा. ११–१२): बहिरजी बिन खंडोजी (सु. ११७६)", "reason": "आर्बेन (४०) vs सबैन (७०) मोडी वाचन व पितृनाम फरक", "status": "विसंगती नोंदवली", "rec": "१७४५ सचिव सनदेत स्पष्ट 'बहिरजी बिन खंडोजी, सु. ११४६'."}, {"id": 5, "topic": "शिवाजी पत्र (शिवणे टके)", "src_a": "पुस्तिका पा. ११: 'टके २७ पंचवीस'", "src_b": "१८२१ पुरसीस: स्पष्ट 'टके २५ पंचवीस'", "reason": "अंक-शब्द टंकलेखन चूक", "status": "पडताळणी बाकी", "rec": "मूळ मोडी कागदावरून खात्री करावी."}, {"id": 6, "topic": "बावधन व खामगाव सर्व्हे नं.", "src_a": "सनद मोडी: बावधन ५०,५२; खामगाव १०२,२०१,२०३", "src_b": "१८८६–८७ रजि.: बावधन ५०,५१; खामगाव १९२,२९१,२९३", "reason": "Revision Survey किंवा ०/९ मोडी फरक", "status": "विसंगती नोंदवली", "rec": "प्रत्यक्ष जमीन-मोजणी व पुणे रजिस्टरवरून जुळणी करावी."}, {"id": 7, "topic": "इनाम याद ६७८ (शिवणे)", "src_a": "छापील: 'सन १२४८ फसली = १८३१ ई.'", "src_b": "पंचांग गणित: फसली १२४८ = इ.स. १८३८–३९", "reason": "फसली→इसवी रूपांतरण चूक", "status": "विसंगती नोंदवली", "rec": "मूळ याद नं. ६७८ तपासावी."}, {"id": 8, "topic": "अमृतराव बाग सनद वर्ष", "src_a": "पृ. १४ (पान ४३): छापील 'सन १२०९'", "src_b": "१८३० मधील '३० वर्षे': सु. १२०१ (~१८००–०१ ई.)", "reason": "मोडी '१' चे '९' वाचन", "status": "विसंगती नोंदवली", "rec": "१८००–०१ सु. १२०१ अधिक सुसंगत."}], "other_refs": [{"id": 1, "archive": "पुणे दप्तर — जमाव रुमाल", "no": "रु. ४७", "year": "१६८९, १७१२", "status": "छापील SPD उपलब्ध", "papers": "SPD No. 48 (कर्जखत), No. 111 (महजर)", "info": "भालेराव/जैतजी/परसोजी/तुलाजी व रखमाजी यांच्या मूळ शिक्क्यांसह कागद."}, {"id": 2, "archive": "पुणे दप्तर — एजंट रुमाल", "no": "रु. १९", "year": "१६६८–१६८९", "status": "छापील SPD उपलब्ध", "papers": "SPD No. 185 (तुळापूर महजर)", "info": "शिवाजी महाराज सनद व कोंढाणा १६६८ कबुलीपत्र (छापील SPD प्रतीत मुद्रणदोष १५९७) समाविष्ट."}, {"id": 3, "archive": "इनाम कमिशन दप्तर", "no": "अंक ५१७", "year": "१८५३–१८६०", "status": "भाषांतर उपलब्ध", "papers": "इंग्रजी नं. ६१०१२ | हुकूम नं. १२७ / ३६८४", "info": "कॅप्टन टी. ए. कोपर कार्यवाही व वडगाव खुर्द मूळ पान १–९५."}, {"id": 4, "archive": "वतन सेटलमेंट रजिस्टर", "no": "क्र. ११४", "year": "१८८८", "status": "मूळ स्कॅन उपलब्ध", "papers": "रजि. ११४ दि. १८ जून १८८८ | फार्म १४", "info": "कलेक्टर आल्फ्रेड कीसर, ८ गावांच्या प्रमाणित रजिस्टर प्रती."}, {"id": 5, "archive": "पुणे पुरालेखागार (मोडी)", "no": "पु.ज./फा.", "year": "१६९१?", "status": "उच्च-रिझोल्यूशन बाकी", "papers": "क्र. १४३, वर्तुळ ६, ४१७३/४१६३, पु.ज. २४४/२४८?", "info": "पुणे पुरालेखागार मूळ मोडी अभिलेख (४ प्रती) मूळ कागदांच्या स्पष्ट प्रती मागवाव्यात."}, {"id": 6, "archive": "इनाम कमिशन याद", "no": "याद ६७८", "year": "फ. १२४८", "status": "नकल उपलब्ध", "papers": "मौजे शिवणे (पेटा डोणजे)", "info": "फसली १२४८ = १८३८–३९ (छापील १८३१ तपासावे)."}, {"id": 7, "archive": "वैद्य दप्तर (Archive.org)", "no": "पत्र २७", "year": "१७४४", "status": "लिंक उपलब्ध", "papers": "leaf n64 (सूची: n133)", "info": "बहिरजी करजवणे देशमुख कर्यात मावळे (१०० रु. सावकारी नोंद)."}, {"id": 8, "archive": "ताराबाईकालीन कागदपत्रे", "no": "खंड १", "year": "१७००–१७१२?", "status": "स्कॅन उपलब्ध", "papers": "पान ३१९", "info": "भालेराव + अढळराव मूळ संदर्भ पान."}]}</script>
+<script>
+(function () {
+  'use strict';
+  const DATA = JSON.parse(document.getElementById('archive-data').textContent);
+
+  function esc(s) {
+    return String(s == null ? '' : s)
+      .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+  }
+  function toMarathiDigits(n) {
+    const map = '०१२३४५६७८९';
+    return String(n).replace(/[0-9]/g, d => map[Number(d)]);
+  }
+  function badgeClass(txt) {
+    const s = String(txt || '');
+    if (s.includes('थेट करंजवणे') || (s.includes('दुरुस्त') && !s.includes('वेगळे')) || s.includes('पडताळणी पूर्ण') || s.includes('जुळणी अचूक') || s.includes('मंजूर')) return 'b-green';
+    if (s.includes('संलग्न') || s.includes('प्राधान्य १') || s.includes('इसाफत गाव') || s.includes('इनाम गाव') || s.includes('वतनी') || s.includes('उपलब्ध')) return 'b-blue';
+    if (s.includes('विसंगती') || s.includes('रद्द') || s.includes('वेगळे') || s.includes('भिन्न') || s.includes('अस्पष्ट') || s.includes('वगळले')) return 'b-red';
+    if (s.includes('कायदा') || s.includes('प्रमाणित')) return 'b-purple';
+    if (s.includes('अतिरिक्त') || s.includes('नक्त हक') || s.includes('प्राधान्य ३') || s.includes('बाकी')) return 'b-amber';
+    return 'b-gray';
+  }
+
+  // KPIs
+  const totalRec = DATA.master_records.length;
+  const totalDocs = DATA.master_records.reduce((a, r) => a + (Number(r.docs) || 0), 0);
+  const directRec = DATA.master_records.filter(r => r.category.includes('थेट करंजवणे')).length;
+  const kpis = [
+    { val: toMarathiDigits(totalRec), lbl: 'एकूण ऐतिहासिक नोंदी', sub: 'इ.स. १६६८ ते १८९८ कालखंड', cls: '' },
+    { val: toMarathiDigits(totalDocs), lbl: 'एकूण मूळ कागद / प्रती', sub: 'शाहू, पेशवे व वैद्य दप्तर', cls: 'bhagwa' },
+    { val: toMarathiDigits(directRec), lbl: 'थेट करंजवणे नोंदी', sub: 'भालेराव व अढळराव शाखांसह', cls: 'green' },
+    { val: '₹ ६९३', lbl: '१८८८ सनद एकूण वतन', sub: '‘येकूण साहसे त्र्याणव रुपये’', cls: 'gold' },
+    { val: toMarathiDigits(DATA.villages.length), lbl: 'संबंधित गावे व हक्क', sub: '१ इसाफत + ७ जमीन + १६ नक्त', cls: 'purple' },
+  ];
+  document.getElementById('kpiStrip').innerHTML = kpis.map(k =>
+    `<div class="kpi ${k.cls}"><div class="kpi-val">${k.val}</div><div class="kpi-lbl">${k.lbl}</div><div class="kpi-sub">${k.sub}</div></div>`
+  ).join('');
+  document.getElementById('cnt-records').textContent = toMarathiDigits(totalRec);
+  document.getElementById('cnt-villages').textContent = toMarathiDigits(DATA.villages.length);
+
+  // Tab switching helper
+  const tabBtns = document.querySelectorAll('.tab-btn');
+  function switchTab(name) {
+    tabBtns.forEach(b => b.classList.toggle('active', b.dataset.tab === name));
+    document.querySelectorAll('.panel').forEach(p => p.classList.toggle('active', p.id === 'panel-' + name));
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+  tabBtns.forEach(btn => btn.addEventListener('click', () => switchTab(btn.dataset.tab)));
+  document.querySelectorAll('[data-jump]').forEach(btn => btn.addEventListener('click', () => switchTab(btn.dataset.jump)));
+
+  // Filters
+  const uniq = arr => Array.from(new Set(arr));
+  const fSrc = document.getElementById('filterSource');
+  const fEra = document.getElementById('filterEra');
+  const fCat = document.getElementById('filterCat');
+  uniq(DATA.master_records.map(r => r.source)).forEach(s => fSrc.insertAdjacentHTML('beforeend', `<option value="${esc(s)}">${esc(s)}</option>`));
+  uniq(DATA.master_records.map(r => r.era)).forEach(s => fEra.insertAdjacentHTML('beforeend', `<option value="${esc(s)}">${esc(s)}</option>`));
+  uniq(DATA.master_records.map(r => r.category)).forEach(s => fCat.insertAdjacentHTML('beforeend', `<option value="${esc(s)}">${esc(s)}</option>`));
+
+  let sortDir = 'asc';
+  function renderRecords() {
+    const q = document.getElementById('searchRecords').value.trim().toLowerCase();
+    const sVal = fSrc.value, eVal = fEra.value, cVal = fCat.value;
+    const filtered = DATA.master_records.filter(r => {
+      if (sVal && r.source !== sVal) return false;
+      if (eVal && r.era !== eVal) return false;
+      if (cVal && r.category !== cVal) return false;
+      if (q) {
+        const hay = [r.source, r.ref, r.doc_no, r.period, r.year, r.type, r.person, r.category, r.villages, r.jurisdiction, r.summary, r.note].join(' ').toLowerCase();
+        if (!hay.includes(q)) return false;
+      }
+      return true;
+    }).sort((a, b) => sortDir === 'asc' ? (a.year - b.year || a.id - b.id) : (b.year - a.year || a.id - b.id));
+    const docSum = filtered.reduce((a, r) => a + (Number(r.docs) || 0), 0);
+    document.getElementById('recordsCount').textContent = `दाखवलेल्या नोंदी: ${toMarathiDigits(filtered.length)} / ${toMarathiDigits(totalRec)} (${toMarathiDigits(docSum)} मूळ कागद/प्रती)`;
+
+    document.getElementById('tbodyRecords').innerHTML = filtered.length ? filtered.map((r, i) => `
+      <tr>
+        <td class="tc mono">${toMarathiDigits(i + 1)}</td>
+        <td><span class="src-chip">${esc(r.source)}</span><div class="note-txt">${esc(r.ref)}<br><strong>${esc(r.doc_no)}</strong></div></td>
+        <td class="mono"><strong>${esc(r.year)}</strong><div class="note-txt">${esc(r.period)}</div></td>
+        <td>${esc(r.type)}<div class="note-txt">${toMarathiDigits(r.docs)} कागद/प्रती</div></td>
+        <td><strong>${esc(r.person)}</strong></td>
+        <td class="tc"><span class="badge ${badgeClass(r.category)}">${esc(r.category)}</span></td>
+        <td>${esc(r.villages)}<div class="note-txt">${esc(r.jurisdiction)}</div></td>
+        <td>${esc(r.summary).replace(/\n/g, '<br>')}${r.note ? `<div class="note-txt"><strong>टीप:</strong> ${esc(r.note)}</div>` : ''}</td>
+        <td class="tc">${r.url ? `<a class="ext-link" href="${esc(r.url)}" target="_blank" rel="noopener">🔗 ${esc(r.link_label)}</a>` : `<span class="note-txt">${esc(r.link_label)}</span>`}</td>
+      </tr>
+    `).join('') : `<tr><td colspan="9" class="tc" style="padding:26px;color:#6A5242;">या शोधाशी जुळणारी कोणतीही नोंद आढळली नाही.</td></tr>`;
+  }
+  document.getElementById('searchRecords').addEventListener('input', renderRecords);
+  fSrc.addEventListener('change', renderRecords);
+  fEra.addEventListener('change', renderRecords);
+  fCat.addEventListener('change', renderRecords);
+  document.getElementById('sortYearBtn').addEventListener('click', (e) => {
+    sortDir = sortDir === 'asc' ? 'desc' : 'asc';
+    e.currentTarget.textContent = sortDir === 'asc' ? 'वर्ष: चढता क्रम ↑' : 'वर्ष: उतरता क्रम ↓';
+    renderRecords();
+  });
+  document.getElementById('resetFilters').addEventListener('click', () => {
+    document.getElementById('searchRecords').value = '';
+    fSrc.value = ''; fEra.value = ''; fCat.value = '';
+    sortDir = 'asc';
+    document.getElementById('sortYearBtn').textContent = 'वर्ष: चढता क्रम ↑';
+    renderRecords();
+  });
+
+  // Charts
+  function renderBars(elId, entries, cls) {
+    const max = Math.max(...entries.map(e => e[1]), 1);
+    document.getElementById(elId).innerHTML = entries.map(([label, count]) => `
+      <div class="bar-row">
+        <div class="bar-top"><span>${esc(label)}</span><span class="mono">${toMarathiDigits(count)}</span></div>
+        <div class="bar-track"><div class="bar-fill ${cls}" style="width:${Math.max(4, Math.round(count / max * 100))}%"></div></div>
+      </div>
+    `).join('');
+  }
+  const countBy = key => {
+    const m = new Map();
+    DATA.master_records.forEach(r => m.set(r[key], (m.get(r[key]) || 0) + 1));
+    return Array.from(m.entries());
+  };
+  renderBars('chartSources', countBy('source').sort((a,b) => b[1]-a[1]), '');
+  const eraOrder = ['शिवकाल / राजारामकाल (१६००–१६९९)', 'शाहू–पेशवेकाल (१७००–१७९९)', 'ब्रिटिश व इनाम कमिशन (१८००–१८९९)'];
+  const eraMap = new Map(countBy('era'));
+  renderBars('chartEras', eraOrder.map(e => [e, eraMap.get(e) || 0]), 'gold');
+  renderBars('chartCats', countBy('category').sort((a,b) => b[1]-a[1]), 'green');
+
+  // Villages
+  function renderVillages() {
+    const q = document.getElementById('searchVillages').value.trim().toLowerCase();
+    const list = DATA.villages.filter(v => !q || [v.name, v.taluka, v.right, v.survey_no, v.sources, v.note].join(' ').toLowerCase().includes(q));
+    document.getElementById('tbodyVillages').innerHTML = list.map((v, i) => `
+      <tr>
+        <td class="tc mono">${toMarathiDigits(i + 1)}</td>
+        <td><strong>${esc(v.name)}</strong></td>
+        <td>${esc(v.taluka)}</td>
+        <td><span class="badge ${badgeClass(v.right)}">${esc(v.right)}</span></td>
+        <td class="tc mono">${esc(v.survey_no)}</td>
+        <td class="tc mono">${esc(v.area)}</td>
+        <td class="tc mono">${esc(v.cash)}</td>
+        <td>${esc(v.sources)}</td>
+        <td class="note-txt">${esc(v.note)}</td>
+      </tr>
+    `).join('');
+  }
+  document.getElementById('searchVillages').addEventListener('input', renderVillages);
+
+  // Discrepancies & Other Refs
+  document.getElementById('tbodyDisc').innerHTML = DATA.discrepancies.map(d => `
+    <tr>
+      <td class="tc mono">${toMarathiDigits(d.id)}</td>
+      <td><strong>${esc(d.topic)}</strong></td>
+      <td>${esc(d.src_a)}</td>
+      <td>${esc(d.src_b)}</td>
+      <td>${esc(d.reason)}</td>
+      <td class="tc"><span class="badge ${badgeClass(d.status)}">${esc(d.status)}</span></td>
+      <td>${esc(d.rec)}</td>
+    </tr>
+  `).join('');
+
+  document.getElementById('tbodyOtherRefs').innerHTML = DATA.other_refs.map(o => `
+    <tr>
+      <td class="tc mono">${toMarathiDigits(o.id)}</td>
+      <td><strong>${esc(o.archive)}</strong></td>
+      <td class="tc mono">${esc(o.no)}</td>
+      <td class="tc mono">${esc(o.year)}</td>
+      <td class="tc"><span class="badge ${badgeClass(o.status)}">${esc(o.status)}</span></td>
+      <td>${esc(o.papers)}</td>
+      <td>${esc(o.info)}</td>
+    </tr>
+  `).join('');
+
+  renderRecords();
+  renderVillages();
+})();
+</script>
+</body>
+</html>

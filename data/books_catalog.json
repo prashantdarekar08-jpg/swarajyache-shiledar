@@ -1,0 +1,194 @@
+{
+  "generated": "2026-12-30",
+  "source": "फक्त ऑनलाइन Archive.org दुवे (कोणतीही लोकल PC फाईल नाही)",
+  "total_items": 20,
+  "categories": [
+    {
+      "key": "charitre",
+      "label": "छत्रपती चरित्रे व इतिहास",
+      "count": 6
+    },
+    {
+      "key": "bakhar",
+      "label": "बखरी",
+      "count": 3
+    },
+    {
+      "key": "vanshavali",
+      "label": "वंशावळी व मराठा कुळे",
+      "count": 5
+    },
+    {
+      "key": "sangrah",
+      "label": "ऐतिहासिक लेख संग्रह व संशोधक",
+      "count": 4
+    },
+    {
+      "key": "powade",
+      "label": "ऐतिहासिक पोवाडे",
+      "count": 2
+    }
+  ],
+  "items": [
+    {
+      "name": "छत्रपती शिवाजीराजे यांची बखर (DLI प्रत)",
+      "identifier": "dli.mgs-cis.chhatrapatishivajirajeyanchibakhar",
+      "category_key": "bakhar",
+      "category_label": "बखरी",
+      "source_host": "Archive.org",
+      "url": "https://archive.org/details/dli.mgs-cis.chhatrapatishivajirajeyanchibakhar"
+    },
+    {
+      "name": "छत्रपती शिवाजीराजे यांची बखर (सभासद बखर)",
+      "identifier": "chhatrapati-shivajiraje-yanchi-bakhar-cropped",
+      "category_key": "bakhar",
+      "category_label": "बखरी",
+      "source_host": "Archive.org",
+      "url": "https://archive.org/details/chhatrapati-shivajiraje-yanchi-bakhar-cropped"
+    },
+    {
+      "name": "सभासद बखर (श्रीशिवप्रभु-चरित्र) — सदाशिव रामचंद्र गाडगीळ",
+      "identifier": "Sabhasad-Bakhar-Critical_Edition",
+      "category_key": "bakhar",
+      "category_label": "बखरी",
+      "source_host": "Archive.org",
+      "url": "https://archive.org/details/Sabhasad-Bakhar-Critical_Edition"
+    },
+    {
+      "name": "छत्रपती शिवाजी महाराज स्मृतीग्रंथ — डॉ. जयसिंगराव पवार",
+      "identifier": "ChhatrapatiShivajiMaharajaSmritigranth",
+      "category_key": "charitre",
+      "category_label": "छत्रपती चरित्रे व इतिहास",
+      "source_host": "Archive.org",
+      "url": "https://archive.org/details/ChhatrapatiShivajiMaharajaSmritigranth"
+    },
+    {
+      "name": "छत्रपती शिवाजी महाराजांचे हिंदू, मुसलमान आणि ख्रिस्ती सेवक",
+      "identifier": "Hindu_Muslim-and-Christian-Servants-of-Chhatrapati-Shivaji-Maharaj",
+      "category_key": "charitre",
+      "category_label": "छत्रपती चरित्रे व इतिहास",
+      "source_host": "Archive.org",
+      "url": "https://archive.org/details/Hindu_Muslim-and-Christian-Servants-of-Chhatrapati-Shivaji-Maharaj"
+    },
+    {
+      "name": "निश्चयाचा महामेरू (शिवनेरी संग्रह)",
+      "identifier": "shivneri_anil_patil",
+      "category_key": "charitre",
+      "category_label": "छत्रपती चरित्रे व इतिहास",
+      "source_host": "Archive.org",
+      "url": "https://archive.org/details/shivneri_anil_patil"
+    },
+    {
+      "name": "मराठे व इंग्रज — न. चिं. केळकर",
+      "identifier": "marhevaigraja00kelk",
+      "category_key": "charitre",
+      "category_label": "छत्रपती चरित्रे व इतिहास",
+      "source_host": "Archive.org",
+      "url": "https://archive.org/details/marhevaigraja00kelk"
+    },
+    {
+      "name": "शिवपुत्र संभाजी (दुसरी प्रत)",
+      "identifier": "dli.mgs-cis.shivputtrasambhaji",
+      "category_key": "charitre",
+      "category_label": "छत्रपती चरित्रे व इतिहास",
+      "source_host": "Archive.org",
+      "url": "https://archive.org/details/dli.mgs-cis.shivputtrasambhaji"
+    },
+    {
+      "name": "शिवपुत्र संभाजी — डॉ. कमल गोखले (भाग १)",
+      "identifier": "1_20260106_20260106_0454",
+      "category_key": "charitre",
+      "category_label": "छत्रपती चरित्रे व इतिहास",
+      "source_host": "Archive.org",
+      "url": "https://archive.org/details/1_20260106_20260106_0454"
+    },
+    {
+      "name": "इतिहासप्रसिद्ध पुरुषांचे व स्त्रियांचे पोवाडे — हॅरी अ‍ॅकवर्थ",
+      "identifier": "itihsaprasiddhap00acwouoft",
+      "category_key": "powade",
+      "category_label": "ऐतिहासिक पोवाडे",
+      "source_host": "Archive.org",
+      "url": "https://archive.org/details/itihsaprasiddhap00acwouoft"
+    },
+    {
+      "name": "ऐतिहासिक पोवाडे (भाग पहिला) — यशवंत नरसिंह केळकर",
+      "identifier": "in.ernet.dli.2015.365247",
+      "category_key": "powade",
+      "category_label": "ऐतिहासिक पोवाडे",
+      "source_host": "Archive.org",
+      "url": "https://archive.org/details/in.ernet.dli.2015.365247"
+    },
+    {
+      "name": "ऐतिहासिक लेख संग्रह (भाग १४)",
+      "identifier": "dli.mgs-cis.itihasitlekhsangrahbhag14",
+      "category_key": "sangrah",
+      "category_label": "ऐतिहासिक लेख संग्रह व संशोधक",
+      "source_host": "Archive.org",
+      "url": "https://archive.org/details/dli.mgs-cis.itihasitlekhsangrahbhag14"
+    },
+    {
+      "name": "ऐतिहासिक संकीर्ण निबंध (खंड ८) — द. वा. पोतदार",
+      "identifier": "tmgf_aitihasik-sankirna-nibandh-vol-8-ed-by-d-b-potdar-and-others-1953-pune-marathi-s_202507",
+      "category_key": "sangrah",
+      "category_label": "ऐतिहासिक लेख संग्रह व संशोधक",
+      "source_host": "Archive.org",
+      "url": "https://archive.org/details/tmgf_aitihasik-sankirna-nibandh-vol-8-ed-by-d-b-potdar-and-others-1953-pune-marathi-s_202507"
+    },
+    {
+      "name": "ऐतिहासिक संकीर्ण निबंध (भाग ६–१०)",
+      "identifier": "dli.mgs-cis.itihasihsankirannibandhbhag6-10",
+      "category_key": "sangrah",
+      "category_label": "ऐतिहासिक लेख संग्रह व संशोधक",
+      "source_host": "Archive.org",
+      "url": "https://archive.org/details/dli.mgs-cis.itihasihsankirannibandhbhag6-10"
+    },
+    {
+      "name": "संशोधक (१९८८)",
+      "identifier": "dli.mgs-cis.sanshodhak1988d",
+      "category_key": "sangrah",
+      "category_label": "ऐतिहासिक लेख संग्रह व संशोधक",
+      "source_host": "Archive.org",
+      "url": "https://archive.org/details/dli.mgs-cis.sanshodhak1988d"
+    },
+    {
+      "name": "ऐतिहासिक घराण्यांच्या वंशावळी — गो. स. सरदेसाई",
+      "identifier": "Aitehasik_Gharanyanchya_Vanshavali",
+      "category_key": "vanshavali",
+      "category_label": "वंशावळी व मराठा कुळे",
+      "source_host": "Archive.org",
+      "url": "https://archive.org/details/Aitehasik_Gharanyanchya_Vanshavali"
+    },
+    {
+      "name": "क्षत्रियोन्नतीदर्पण",
+      "identifier": "kshatriyonnatida00gabhuoft",
+      "category_key": "vanshavali",
+      "category_label": "वंशावळी व मराठा कुळे",
+      "source_host": "Archive.org",
+      "url": "https://archive.org/details/kshatriyonnatida00gabhuoft"
+    },
+    {
+      "name": "मराठा कुळांचा इतिहास (भाग १–२–३) — गोपाळ दाजीबा दळवी",
+      "identifier": "History_of_the_Maratha_Clans_Vol-1-2-3",
+      "category_key": "vanshavali",
+      "category_label": "वंशावळी व मराठा कुळे",
+      "source_host": "Archive.org",
+      "url": "https://archive.org/details/History_of_the_Maratha_Clans_Vol-1-2-3"
+    },
+    {
+      "name": "मराठा कुळांचा इतिहास — गोपाळ दाजीबा दळवी (प्रत २)",
+      "identifier": "marhkucitihsa00daav",
+      "category_key": "vanshavali",
+      "category_label": "वंशावळी व मराठा कुळे",
+      "source_host": "Archive.org",
+      "url": "https://archive.org/details/marhkucitihsa00daav"
+    },
+    {
+      "name": "मुंबई इलाख्यातील जाती (पुष्प १३८) — गोविंद कालेलकर",
+      "identifier": "in.ernet.dli.2015.365749",
+      "category_key": "vanshavali",
+      "category_label": "वंशावळी व मराठा कुळे",
+      "source_host": "Archive.org",
+      "url": "https://archive.org/details/in.ernet.dli.2015.365749"
+    }
+  ]
+}
