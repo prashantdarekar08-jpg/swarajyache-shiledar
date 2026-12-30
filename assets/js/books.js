@@ -14,7 +14,7 @@
   let filtered = [];
 
   try {
-    const res = await fetch(`${dataUrl}?v=20261230v10`, { cache: 'no-store' });
+    const res = await fetch(`${dataUrl}?v=20261230v11`, { cache: 'no-store' });
     const json = await res.json();
     // Enforce strict https://archive.org/ guard!
     allItems = (json.items || []).filter(it => String(it.url || '').startsWith('https://archive.org/'));

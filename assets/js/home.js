@@ -19,9 +19,9 @@
 
   try {
     const [gRes, bRes, sRes] = await Promise.all([
-      fetch('data/gharanes_index.json?v=20261230v10', { cache: 'no-store' }),
-      fetch('data/books_catalog.json?v=20261230v10', { cache: 'no-store' }).catch(() => null),
-      fetch('data/sources_catalog.json?v=20261230v10', { cache: 'no-store' }).catch(() => null)
+      fetch('data/gharanes_index.json?v=20261230v11', { cache: 'no-store' }),
+      fetch('data/books_catalog.json?v=20261230v11', { cache: 'no-store' }).catch(() => null),
+      fetch('data/sources_catalog.json?v=20261230v11', { cache: 'no-store' }).catch(() => null)
     ]);
     const gJson = await gRes.json();
     gharanes = gJson.gharanes || [];
@@ -52,12 +52,19 @@
     { val: toMarathiDigits(bookStats.total), lbl: 'Archive.org संदर्भ व दप्तरे', sub: `फक्त ऑनलाइन (${toMarathiDigits(bookStats.sCount || 0)} दप्तरे • ${toMarathiDigits(bookStats.bCount || 0)} ग्रंथ)`, cls: 'bhagwa' },
     { val: '१६७०–१८९८', lbl: 'ऐतिहासिक कालखंड', sub: 'इतर दप्तरे अपडेट होणे बाकी', cls: 'purple' }
   ];
-  document.getElementById('homeKpis').innerHTML = kpis.map(k => `
-    <div class="kpi ${k.cls}">
-      <div class="kpi-val">${esc(k.val)}</div>
-      <div class="kpi-lbl">${esc(k.lbl)}</div>
-      <div class="kpi-sub">${esc(k.sub)}</div>
-    </div>`).join('');
+  const kpiWrap = document.getElementById('homeKpis');
+  const currentVals = Array.from(kpiWrap.querySelectorAll('.kpi-val')).map(el => el.textContent.trim());
+  const nextVals = kpis.map(k => k.val);
+  const changed = currentVals.length !== nextVals.length || nextVals.some((v, i) => !kpiWrap.querySelectorAll('.kpi-val')[i]?.dataset.ssCounted && currentVals[i] !== v);
+  if (changed && !kpiWrap.querySelector('.kpi-val[data-ss-counted]')) {
+    kpiWrap.innerHTML = kpis.map(k => `
+      <div class="kpi ${k.cls}">
+        <div class="kpi-val">${esc(k.val)}</div>
+        <div class="kpi-lbl">${esc(k.lbl)}</div>
+        <div class="kpi-sub">${esc(k.sub)}</div>
+      </div>`).join('');
+    if (window.SS.animateKpis) window.SS.animateKpis(kpiWrap);
+  }
 
   function tierBadge(g) {
     if (g.tier_code === 'tier1') return 'b-red';

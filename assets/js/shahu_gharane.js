@@ -11,7 +11,7 @@
 
   let data;
   try {
-    const res = await fetch(`${dataPath}?v=20261230v10`, { cache: 'no-store' });
+    const res = await fetch(`${dataPath}?v=20261230v11`, { cache: 'no-store' });
     if (!res.ok) throw new Error('HTTP ' + res.status);
     data = await res.json();
   } catch (err) {
@@ -136,6 +136,7 @@
       ${data.next ? `<a class="pn-card next" href="${esc(data.next.url)}"><small>पुढील घराणे (क्रम ${toMarathiDigits(data.next.rank)}) →</small><strong>${esc(data.next.name)}</strong></a>` : `<a class="pn-card next" href="../index.html"><small>मुख्य पृष्ठ →</small><strong>सर्व सरदार घराण्यांची यादी</strong></a>`}
     </div>
   `;
+  if (window.SS.animateKpis) window.SS.animateKpis(root);
 
   function renderGrantBars() {
     const box = document.getElementById('sgGrantBars');

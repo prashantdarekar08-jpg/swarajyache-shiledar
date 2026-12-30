@@ -397,6 +397,10 @@
   .tab-btn.active { background: #5D1C21 !important; color: #EAD192 !important; }
   thead th { background: linear-gradient(180deg, #54191D 0%, #350E11 100%) !important; }
   .card, .kpi { border-color: #DCC69C !important; }
+  @keyframes ssFlareSweep { 0% { transform: translateX(-125%) skewX(-22deg); opacity: 0; } 8% { opacity: 0.9; } 42% { transform: translateX(135%) skewX(-22deg); opacity: 0.9; } 48%, 100% { transform: translateX(135%) skewX(-22deg); opacity: 0; } }
+  .hero h1 { position: relative; overflow: hidden; }
+  .hero h1::after { content: ""; position: absolute; top: -15%; bottom: -15%; left: 0; width: 36%; pointer-events: none; background: linear-gradient(90deg, transparent, rgba(255,248,215,0.28), rgba(255,252,232,0.75), rgba(255,236,160,0.28), transparent); mix-blend-mode: screen; animation: ssFlareSweep 4.4s ease-in-out 0.55s infinite; }
+
   .ss-footer-credit { margin-top: 12px; padding-top: 10px; border-top: 1px solid rgba(234,209,146,0.32); font-size: 13.4px; color: #FFF4DC; }
   .ss-footer-credit strong { color: #FCE39A; }
   .ss-footer-credit a.ss-wa-channel-link { display: inline-block; margin-left: 4px; padding: 2px 12px; border-radius: 999px; border: 1px solid rgba(244,216,138,0.62); background: rgba(31,106,59,0.34); color: #FCE39A; font-size: 12.6px; font-weight: 700; text-decoration: none; white-space: nowrap; }
