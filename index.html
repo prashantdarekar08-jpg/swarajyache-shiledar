@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Noto+Serif+Devanagari:wght@500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/theme.css?v=20261230v5">
+<link rel="stylesheet" href="assets/css/theme.css?v=20261230v6">
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-4B6H9SYJ72"></script>
 <script>
@@ -17,13 +17,14 @@
   gtag('js', new Date());
   gtag('config', 'G-4B6H9SYJ72');
 </script>
+<link rel="icon" type="image/png" href="assets/images/common/rajmudra_nav.png">
 </head>
 <body class="ss-home">
 
 <nav class="ss-nav" aria-label="मुख्य नेव्हिगेशन">
   <div class="ss-nav-inner">
     <a class="ss-brand" href="index.html">
-      <span class="ss-brand-badge">🚩</span>
+      <span class="ss-brand-badge"><img src="assets/images/common/rajmudra_nav.png" alt="राजमुद्रा"></span>
       <span class="ss-brand-text">
         <strong>स्वराज्याचे शिलेदार</strong>
         <small>मराठा सरदार घराण्यांचा ऐतिहासिक महाकोश</small>
@@ -33,6 +34,7 @@
     <div class="ss-links">
       <a class="ss-link active" href="index.html">मुख्य पृष्ठ</a>
       <a class="ss-link" href="#gharanes">सर्व घराणी (११६)</a>
+      <a class="ss-link" href="pune-inamdars.html">पुणे इनामी यादी</a>
       <a class="ss-link" href="books.html">संदर्भ ग्रंथ</a>
       <a class="ss-link" href="sources.html">दप्तर व मोडी</a>
     </div>
@@ -159,7 +161,7 @@
     <div style="display:flex;flex-wrap:wrap;gap:10px;">
       <a class="btn-royal gold" href="sources.html">📜 दप्तर व मूळ साधने (Archive.org)</a>
       <a class="btn-royal outline-light" href="books.html">📚 संदर्भ ग्रंथ सूची (Archive.org)</a>
-      <a class="btn-royal outline-light" href="gharanes/_template.html">🧩 नवीन घराणे टेम्पलेट</a>
+      <a class="btn-royal outline-light" href="pune-inamdars.html">📋 पुणे इनामी गावे यादी (PDF)</a>
     </div>
   </section>
 
@@ -168,24 +170,44 @@
     <h2 class="sec-title">🖼️ अस्सल ऐतिहासिक मुद्रा व दुर्मीळ छायाचित्रे</h2>
     <p class="lead">संग्रहित अस्सल संदर्भ चित्रांवर क्लिक करून मोठे पहा.</p>
     <div class="gallery-grid">
-      <div class="gal-item" data-full="assets/images/common/rajmudra.jpg" data-cap="छत्रपती शिवाजी महाराज राजमुद्रा (संग्रहित प्रत)">
-        <img src="assets/images/common/rajmudra.jpg" alt="राजमुद्रा" loading="lazy">
-        <div class="gal-cap">राजमुद्रा<small>स्वराज्याची प्रमाणित मुद्रा</small></div>
+      <div class="gal-item" data-full="assets/images/common/rajmudra.png" data-cap="छत्रपती शिवाजी महाराज राजमुद्रा (पारदर्शक PNG) — प्रतिपच्चंद्रलेखेव वर्धिष्णुर्विश्ववंदिता शाहसूनोः शिवस्यैषा मुद्रा भद्राय राजते">
+        <img class="gal-contain" src="assets/images/common/rajmudra.png" alt="छत्रपती शिवाजी महाराज राजमुद्रा" loading="lazy">
+        <div class="gal-cap">राजमुद्रा (PNG)<small>स्वराज्याची प्रमाणित अष्टकोनी मुद्रा</small></div>
+      </div>
+      <div class="gal-item" data-full="assets/images/common/Shivaji's_seal,_enlarged.jpg" data-cap="छत्रपती शिवाजी महाराजांची अस्सल राजमुद्रा — मूळ आकाराच्या २.२५ पट मोठी ऐतिहासिक प्रतिकृती (Facsimile)">
+        <img class="gal-doc" src="assets/images/common/Shivaji's_seal,_enlarged.jpg" alt="अस्सल राजमुद्रा प्रतिकृती" loading="lazy">
+        <div class="gal-cap">अस्सल राजमुद्रा प्रतिकृती<small>मूळ आकाराच्या २.२५ पट मोठी प्रत</small></div>
+      </div>
+      <div class="gal-item" data-full="assets/images/common/Chh._Sambhaji's_WatanPatra.jpg" data-cap="छत्रपती संभाजी महाराज यांच्या काळातील राजमुद्रांकित मोडी लिपीतील वतनपत्र (संग्रहित ऐतिहासिक प्रत)">
+        <img class="gal-doc" src="assets/images/common/Chh._Sambhaji's_WatanPatra.jpg" alt="छत्रपती संभाजी महाराज वतनपत्र" loading="lazy">
+        <div class="gal-cap">छत्रपती संभाजी महाराज वतनपत्र<small>राजमुद्रांकित मोडी अभिलेख</small></div>
+      </div>
+      <div class="gal-item" data-full="assets/images/common/63356899.jpg" data-cap="किल्ले रायगड येथील मेघडंबरीमधील सिंहासनाधीश्वर छत्रपती शिवाजी महाराजांचा भव्य पुतळा">
+        <img class="gal-top" src="assets/images/common/63356899.jpg" alt="सिंहासनाधीश्वर छत्रपती शिवाजी महाराज रायगड" loading="lazy">
+        <div class="gal-cap">सिंहासनाधीश्वर शिवराय<small>मेघडंबरीतील पुतळा • किल्ले रायगड</small></div>
+      </div>
+      <div class="gal-item" data-full="assets/images/common/Raigad-fort-trek-5-with-mumbai-travellers.jpg" data-cap="स्वराज्याची राजधानी किल्ले रायगड येथील छत्रपती शिवाजी महाराजांचे पवित्र समाधीस्थळ">
+        <img src="assets/images/common/Raigad-fort-trek-5-with-mumbai-travellers.jpg" alt="छत्रपती शिवाजी महाराज समाधीस्थळ रायगड" loading="lazy">
+        <div class="gal-cap">शिवराय समाधीस्थळ<small>स्वराज्याची राजधानी • किल्ले रायगड</small></div>
+      </div>
+      <div class="gal-item" data-full="assets/images/common/small-poster-shivaji-the-great-sl1291-wall-poster-13x19-inches-original-imaezywvqdbneh6y.webp" data-cap="छत्रपती शिवाजी महाराज — पारंपरिक संग्रहित व्यक्तिचित्र">
+        <img class="gal-top" src="assets/images/common/small-poster-shivaji-the-great-sl1291-wall-poster-13x19-inches-original-imaezywvqdbneh6y.webp" alt="छत्रपती शिवाजी महाराज पारंपरिक चित्र" loading="lazy">
+        <div class="gal-cap">छत्रपती शिवाजी महाराज<small>पारंपरिक संग्रहित व्यक्तिचित्र</small></div>
       </div>
       <div class="gal-item" data-full="assets/images/common/shivaji_british_museum.jpg" data-cap="छत्रपती शिवाजी महाराज — ब्रिटिश म्युझियम चित्र">
-        <img src="assets/images/common/shivaji_british_museum.jpg" alt="छत्रपती शिवाजी महाराज" loading="lazy">
+        <img class="gal-top" src="assets/images/common/shivaji_british_museum.jpg" alt="छत्रपती शिवाजी महाराज" loading="lazy">
         <div class="gal-cap">छत्रपती शिवाजी महाराज<small>ब्रिटिश म्युझियम संग्रह</small></div>
       </div>
       <div class="gal-item" data-full="assets/images/common/shivaji_bijapur.jpg" data-cap="छत्रपती शिवाजी महाराज — विजापूर शैली (सु. १६७५)">
-        <img src="assets/images/common/shivaji_bijapur.jpg" alt="छत्रपती शिवाजी महाराज विजापूर" loading="lazy">
+        <img class="gal-top" src="assets/images/common/shivaji_bijapur.jpg" alt="छत्रपती शिवाजी महाराज विजापूर" loading="lazy">
         <div class="gal-cap">छत्रपती शिवाजी महाराज<small>विजापूर शैली (सु. १६७५)</small></div>
       </div>
       <div class="gal-item" data-full="assets/images/common/kavindra_parmanand.jpg" data-cap="कवींद्र परमानंद (शिवभारत रचनाकार)">
-        <img src="assets/images/common/kavindra_parmanand.jpg" alt="कवींद्र परमानंद" loading="lazy">
+        <img class="gal-top" src="assets/images/common/kavindra_parmanand.jpg" alt="कवींद्र परमानंद" loading="lazy">
         <div class="gal-cap">कवींद्र परमानंद<small>शिवभारत रचनाकार</small></div>
       </div>
       <div class="gal-item" data-full="assets/images/common/netaji_palkar.jpg" data-cap="सरनौबत नेताजी पालकर">
-        <img src="assets/images/common/netaji_palkar.jpg" alt="नेताजी पालकर" loading="lazy">
+        <img class="gal-top" src="assets/images/common/netaji_palkar.jpg" alt="नेताजी पालकर" loading="lazy">
         <div class="gal-cap">सरनौबत नेताजी पालकर<small>संदर्भ छायाचित्र</small></div>
       </div>
     </div>
@@ -195,6 +217,7 @@
     <div class="ss-footer-links">
       <a href="index.html">मुख्य पृष्ठ</a>
       <a href="#gharanes">सर्व सरदार घराणी (११६)</a>
+      <a href="pune-inamdars.html">पुणे इनामी यादी</a>
       <a href="books.html">संदर्भ ग्रंथ</a>
       <a href="sources.html">दप्तर व मोडी</a>
     </div>
@@ -202,7 +225,7 @@
   </footer>
 </main>
 
-<script src="assets/js/site.js?v=20261230v5"></script>
-<script src="assets/js/home.js?v=20261230v5"></script>
+<script src="assets/js/site.js?v=20261230v6"></script>
+<script src="assets/js/home.js?v=20261230v6"></script>
 </body>
 </html>
