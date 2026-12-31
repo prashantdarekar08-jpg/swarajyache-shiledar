@@ -248,6 +248,43 @@
     });
   }
 
+  function bindParakramCopy() {
+    document.querySelectorAll('.btn-copy-post, #btnCopyParakram').forEach(btn => {
+      if (btn.dataset.ssCopyBound) return;
+      btn.dataset.ssCopyBound = '1';
+      btn.addEventListener('click', () => {
+        const card = btn.closest('.parakram-card') || document.getElementById('parakramStory');
+        if (!card) return;
+        const title = (card.querySelector('.parakram-title')?.textContent || '').trim();
+        const paras = Array.from(card.querySelectorAll('.parakram-body > p:not(.parakram-quote)'))
+          .map(p => p.textContent.replace(/\s+/g, ' ').trim()).filter(Boolean);
+        const hls = Array.from(card.querySelectorAll('.parakram-hl')).map(hl => {
+          const s = (hl.querySelector('small')?.textContent || '').trim();
+          const v = (hl.querySelector('strong')?.textContent || '').trim();
+          return (s && v) ? `${s}: ${v}` : v;
+        }).filter(Boolean);
+        const quote = (card.querySelector('.parakram-quote')?.textContent || '').replace(/\s+/g, ' ').trim();
+        const parts = [];
+        if (title) parts.push(`🚩 ${title} 🚩`);
+        if (paras.length) parts.push(paras.join('\n\n'));
+        if (hls.length) parts.push(hls.join('\n'));
+        if (quote) parts.push(quote);
+        parts.push(`संपूर्ण नोंदी व Archive.org पुरावे पहा:\n${window.location.href.split('#')[0]}`);
+        const txt = parts.join('\n\n');
+        const origLabel = btn.textContent;
+        const ok = () => {
+          btn.textContent = '✓ पोस्ट कॉपी झाली!';
+          setTimeout(() => { btn.textContent = origLabel; }, 2400);
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(txt).then(ok).catch(() => window.prompt('पोस्ट कॉपी करा:', txt));
+        } else {
+          window.prompt('पोस्ट कॉपी करा:', txt);
+        }
+      });
+    });
+  }
+
   document.addEventListener('DOMContentLoaded', () => {
     const btn = document.querySelector('.ss-menu-btn');
     const links = document.querySelector('.ss-links');
@@ -257,5 +294,6 @@
     window.SS.bindLightbox();
     attachHeroFlare();
     window.SS.animateKpis(document);
+    bindParakramCopy();
   });
 })();
