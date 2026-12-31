@@ -19,9 +19,9 @@
 
   try {
     const [gRes, bRes, sRes] = await Promise.all([
-      fetch('data/gharanes_index.json?v=20261230v14', { cache: 'no-store' }),
-      fetch('data/books_catalog.json?v=20261230v14', { cache: 'no-store' }).catch(() => null),
-      fetch('data/sources_catalog.json?v=20261230v14', { cache: 'no-store' }).catch(() => null)
+      fetch('data/gharanes_index.json?v=20261231v1', { cache: 'no-store' }),
+      fetch('data/books_catalog.json?v=20261231v1', { cache: 'no-store' }).catch(() => null),
+      fetch('data/sources_catalog.json?v=20261231v1', { cache: 'no-store' }).catch(() => null)
     ]);
     const gJson = await gRes.json();
     gharanes = gJson.gharanes || [];
