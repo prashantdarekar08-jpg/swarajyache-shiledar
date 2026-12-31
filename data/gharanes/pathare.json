@@ -1,1 +1,71 @@
-{"slug":"pathare","rank":110,"name":"सरदार पठारे","weight":5,"tier":"महत्त्वाचे घराणे","tier_code":"tier3","total_records":1,"unique_persons_count":1,"all_persons":[["दुल्बाजी पठारे",1]],"unique_villages_count":0,"all_villages":[],"counts":{"सरंजाम":1},"year_range":"1723–1723","vol1_count":1,"vol2_count":0,"prev":{"name":"सरदार अढळराव","url":"adhalrao.html","rank":109},"next":{"name":"सरदार जेधे","url":"jedhe.html","rank":111},"records":[{"v":1,"d":18,"pu":"5","dc":"839","y":"1723","g":"सरंजाम","p":"दुल्बाजी पठारे","vi":"","t":"दुल्बाजी पठारे (८३९)","u":"https://archive.org/details/1_20250719_20250719/page/n293/mode/2up","lf":"293"}]}
+{
+  "slug": "pathare",
+  "rank": 110,
+  "name": "सरदार पठारे",
+  "weight": 7,
+  "tier": "महत्त्वाचे घराणे",
+  "tier_code": "tier3",
+  "total_records": 2,
+  "unique_persons_count": 3,
+  "all_persons": [
+    [
+      "दुल्बाजी पठारे",
+      1
+    ],
+    [
+      "येसाजी पठारे",
+      1
+    ],
+    [
+      "आऊजी पठारे",
+      1
+    ]
+  ],
+  "unique_villages_count": 0,
+  "all_villages": [],
+  "counts": {
+    "सरंजाम": 1,
+    "वतन / देशमुखी": 1
+  },
+  "year_range": "1710–1723",
+  "vol1_count": 1,
+  "vol2_count": 1,
+  "prev": {
+    "name": "सरदार अढळराव",
+    "url": "adhalrao.html",
+    "rank": 109
+  },
+  "next": {
+    "name": "सरदार जेधे",
+    "url": "jedhe.html",
+    "rank": 111
+  },
+  "records": [
+    {
+      "v": 1,
+      "d": 18,
+      "pu": "5",
+      "dc": "839",
+      "y": "1723",
+      "g": "सरंजाम",
+      "p": "दुल्बाजी पठारे",
+      "vi": "",
+      "t": "दुल्बाजी पठारे (८३९)",
+      "u": "https://archive.org/details/1_20250719_20250719/page/n293/mode/2up",
+      "lf": "293"
+    },
+    {
+      "v": 2,
+      "d": 47,
+      "pu": "4",
+      "dc": "628",
+      "y": "1710-11",
+      "g": "वतन / देशमुखी",
+      "p": "येसाजी पठारे, आऊजी पठारे",
+      "vi": "",
+      "t": "पाटीलकी संदर्भात येसाजी व आऊजी पठारे व शाबाजी जगताप यांना हुजूर आणविलेबद्दल (६२८)",
+      "u": "https://archive.org/details/2_20250719_20250719_1144/page/n330/mode/2up",
+      "lf": "330"
+    }
+  ]
+}
