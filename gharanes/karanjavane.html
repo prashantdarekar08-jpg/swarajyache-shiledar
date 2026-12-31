@@ -368,6 +368,22 @@
     .two-col, .branch-grid, .quote-grid, .story-grid, .inam-grid, .mini-branch-grid { grid-template-columns: minmax(0, 1fr); }
     .tab-btn { font-size: 12.2px; padding: 8px 11px; }
   }
+
+  .parakram-card{position:relative;background:linear-gradient(155deg,#FFFDF7 0%,#F9EED4 62%,#F3E2BE 100%);border:2px solid #C89B3C;border-left:7px solid #6E231B;border-radius:16px;padding:24px 26px 22px;margin-bottom:22px;box-shadow:0 8px 26px rgba(58,7,13,0.12);color:#2A1912}
+  .parakram-top{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:12px;padding-bottom:10px;border-bottom:1.5px dashed rgba(154,52,18,0.34)}
+  .parakram-eyebrow{display:inline-block;padding:3px 12px;border-radius:999px;background:#6E231B;color:#FCE39A;font-size:11.6px;font-weight:700;border:1px solid #C89B3C;margin-bottom:6px}
+  .parakram-title{margin:0;font-family:'Noto Serif Devanagari',serif;font-size:clamp(19px,2.3vw,24px);font-weight:800;color:#4A0C12;line-height:1.38}
+  .parakram-body p{margin:0 0 12px;font-size:14.8px;line-height:1.88;color:#2A1912;font-weight:500}
+  .parakram-body p strong{color:#5D1C21;font-weight:800}
+  .parakram-highlights{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:14px 0 10px}
+  .parakram-hl{background:rgba(255,253,248,0.88);border:1px solid #DCC69C;border-top:3.5px solid #C89B3C;border-radius:10px;padding:10px 12px}
+  .parakram-hl small{display:block;font-size:11px;font-weight:700;color:#7D4E09;margin-bottom:2px}
+  .parakram-hl strong{display:block;font-size:13px;color:#3A070D;line-height:1.45}
+  .parakram-body p.parakram-quote{margin:12px 0 0;padding:12px 16px;border-radius:10px;background:linear-gradient(135deg,#3A070D 0%,#5D1C21 100%);color:#FCE39A;font-family:'Noto Serif Devanagari',serif;font-size:14.5px;font-weight:700;text-align:center;line-height:1.65;border:1.5px solid #C89B3C}
+  .parakram-foot{margin-top:10px;font-size:11.8px;color:#674E3E;line-height:1.5}
+  .btn-copy-post{display:inline-flex;align-items:center;gap:6px;padding:7px 14px;border-radius:9px;border:1.5px solid #C89B3C;background:#FFFCF5;color:#6E231B;font-family:inherit;font-size:12.2px;font-weight:700;cursor:pointer}
+  .btn-copy-post:hover{background:#6E231B;color:#FCE39A}
+  @media(max-width:720px){.parakram-card{padding:17px 15px}.parakram-highlights{grid-template-columns:minmax(0,1fr)}}
 </style>
 
 <style id="ss-wrapper-style">
@@ -474,6 +490,28 @@
 </header>
 
 <main class="wrap">
+
+  <!-- ROYAL PARAKRAM STORY CARD -->
+  <article class="parakram-card" id="parakramStory" aria-label="सरदार करंजावणे देशमुख घराण्याची पराक्रम गाथा">
+    <div class="parakram-top">
+      <div>
+        <span class="parakram-eyebrow">🚩 कर्यात मावळ (पुणे) • ‘निशाणी नांगर’ मुद्रा</span>
+        <h2 class="parakram-title">सरदार करंजावणे देशमुख घराणे — २२८ वर्षांची प्रामाणिक स्वराज्यगाथा</h2>
+      </div>
+      <button type="button" class="btn-copy-post" id="btnCopyParakram">📋 पोस्ट कॉपी करा</button>
+    </div>
+    <div class="parakram-body" id="parakramCopyText">
+      <p><strong>पुणे प्रांतातील कर्यात मावळाची देशमुखी व ‘निशाणी नांगर’ ही राजस मुद्रा पिढ्यानपिढ्या अभिमानाने जपणारे एकनिष्ठ घराणे म्हणजे — सरदार करंजावणे देशमुख!</strong> इ.स. १६६८ ते १८९८ अशा <strong>२२८ वर्षांच्या</strong> कालखंडातील <strong>४७ प्रमाणित नोंदी आणि ९१ मूळ कागद/प्रतींच्या</strong> आधारे <strong>‘भालेराव’</strong> (जैतजी → खंडोजी → धोंडजी व बहिरजी नाईक) आणि <strong>‘अढळराव / अदलराऊ’</strong> (सूर्याजी → विसाजी → रखमाजी → सुभानजी) या दोन्ही शाखांचा गौरवशाली इतिहास येथे जतन केला आहे.</p>
+      <div class="parakram-highlights">
+        <div class="parakram-hl"><small>📍 मूळ प्रांत व मुद्रा</small><strong>तर्फ कर्यात मावळ (पुणे) • २८ गावे • ‘निशाणी नांगर’</strong></div>
+        <div class="parakram-hl"><small>⚔️ प्रमुख कालखंड</small><strong>इ.स. १६६८–१८९८ (शिवकाळ, राजाराम–ताराबाई, शाहू व पेशवेकाळ)</strong></div>
+        <div class="parakram-hl"><small>📜 प्रमाणित दप्तर पुरावे</small><strong>४७ ऐतिहासिक नोंदी • ९१ मूळ प्रती • १८८८ वतन सनद क्र. ११४</strong></div>
+      </div>
+      <p class="parakram-quote">“मातीशी असलेले नाते आणि स्वराज्यावरील अढळ निष्ठा २२८ वर्षे जपणाऱ्या सरदार करंजावणे देशमुख घराण्याला मानाचा मुजरा! 🚩”</p>
+    </div>
+    <div class="parakram-foot"><strong>संदर्भ नोंद:</strong> खालील संपूर्ण माहिती <em>शाहू दप्तर, पेशवे दप्तर (SPD), ताराबाईकालीन कागदपत्रे (खंड १, पान ३१९), वैद्य दप्तर, वडगाव खुर्द मोडी दप्तर</em> व <em>१८८८ ब्रिटिश वतन सनद क्र. ११४</em> मधील ४७ प्रामाणिक नोंदींवर आधारित आहे.</div>
+  </article>
+
   <section class="kpi-grid" id="kpiStrip"></section>
 
   <nav class="tabs-bar" role="tablist" aria-label="अभिलेख विभाग">
@@ -929,6 +967,9 @@
   renderRecords();
   renderVillages();
 })();
+</script>
+<script>
+(function(){var b=document.getElementById('btnCopyParakram');if(!b)return;b.addEventListener('click',function(){var c=document.getElementById('parakramStory');var t=(c.querySelector('.parakram-title').textContent||'')+'\n\n'+Array.from(c.querySelectorAll('.parakram-body>p')).map(function(p){return p.textContent.trim();}).join('\n\n')+'\n\nसंपूर्ण नोंदी पहा:\n'+location.href.split('#')[0];if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(function(){b.textContent='✓ पोस्ट कॉपी झाली!';setTimeout(function(){b.textContent='📋 पोस्ट कॉपी करा';},2400);});}else{prompt('पोस्ट कॉपी करा:',t);}});})();
 </script>
 </body>
 </html>
